@@ -1,0 +1,637 @@
+What is going on everybody?
+Welcome back to another Santex video in less than two weeks.
+It's incredible pace.
+I was really blown away by the response from the last the last video on the GLM5.2 release and just how much that has resonated with so many people.
+And I kind of just want to make a follow-up video on that, talk about some of the questions and concerns that people had and some of the like arguments and critiques people had and all that.
+And the biggest one is you don't need a $50,000 computer to run your AI local.
+I actually did make some upgrades since the last time you saw this.
+I'm sure many of you are gonna say that's the same photo.
+It's not.
+I did uh this is uh a new uh power supply, the other one's back here, but this has two of those like 12 pin rails, so I was able to cut back on a lot of cabling because that's like simplifies things quite a bit.
+Um but uh there was a lot of people concerned, one about the expense, the amount of money that you would have to spend to run AI local.
+That's just simply not true.
+You can run probably 70% at least of the your actual like compute or your your like AI like LLM coding needs, or definitely like your general QA type stuff, like if you're not doing coding, you definitely can run probably like 90% of all your needs if you're just doing regular agentic type stuff.
+Uh you can run a lot of stuff with on like a single 4090 or a 3090.
+So I don't want anybody to think that you need this.
+And if you don't, like I wanted to run GLM5.2 at 4-bit local.
+That was like my goal.
+And the other thing that I'm gonna mention a little bit here, and then probably we'll have to do in another video, is I'm currently benchmarking uh the various uh quantizations of GLM5.2 because the other day I was running the 2-bit GLM5.2 just to see.
+Um because I initially was running the 3-bit, and if you've ever run these GGUFs, um it's kind of like the norm, I think, that everyone kind of views um 8-bit KB cache to be like free, right?
+It's free context, basically, because you you like there's never really a downside.
+But with GLM5.2, there is 100% a downside that you start to see after even as little as like 1k context, but definitely after like 8,000-ish context, like the model just starts to really degrade, and the more quantization you have seems to be way more pronounced.
+But after I was using the 4-bit for a little while on like real problems, I'm like, man, this model just still doesn't feel like and obviously it's not gonna be full precision, so it's not gonna be the full model, but it should be quite close.
+Um I generally personally have found that the 4-bit is might as well be the 8-bit and the 8-bit might as well be full precision most of the time.
+Um but in this particular model, you gotta watch out with the KV cache.
+And if that doesn't mean anything to you or you, that's very confusing.
+Um maybe one of these days I'll do an actual uh how to run local models.
+But even that, that there's so much there because there's a million different ways, right?
+You can run it all on GPU, you can do a little bit of CPU and RAM offload, you could run everything on CPU and RAM.
+You could run everything on these like DGX Sparks and Mac minis, and if you do that, the rules are a little different on what you would want to run, like a uh and like a high memory, a high memory amount, but a low bandwidth, you want to run um generally uh MOEs or mixture of expert models.
+Most models are even GLM5.2 is an MOE, but you would want to run an MOE with very low activated parameters.
+Uh and so like the model that you might run is is a little different.
+A lot of times, anyways.
+But uh anyway, you don't have to spend 50,000.
+And you could run a model that covers most of your needs, and then anytime you need frontier, now you can just query out to an API.
+And these APIs are really fast.
+Uh and and it's just uh it's just that it requires you to think about things in a slightly new way.
+And but probably most of the time that you're running Opus 4.8 or GPT-5.5 are now the GPD5.6 uh and you're asking your questions, you are probably like wasting the tokens of these like true frontier models most of the time.
+Like if if we're truly honest with ourselves, it's not very frequently that we need the pinnacle of intelligence, and instead we need a way to to intelligently switch between models.
+Um so, anyways, uh long story short, I actually think the 2-bit after figuring out oh, I should be running 16-bit uh KB cache, I think the 2-bit uh GLM5.2 is more than enough, and I haven't even tried one bit, mostly because it's like so close and in the required memory.
+Like this would be you might as well let's say 217 gigabytes versus I mean 217 versus 250 is a big difference.
+So maybe I should try it.
+But I feel like the big uh memory cutoff, usually if it's gonna be anywhere in this range, it's gonna be 256 probably.
+So I don't really know, but I am currently uh testing the uh this XL 2-bit.
+Um like I I ran it for a full day and I was I didn't really notice that it's much worse.
+So really what I mean to say is I didn't notice any difference.
+So I'm currently benchmarking that on Terminal Bench V2.
+Which I think is a that's a pretty good, a pretty good benchmark.
+It's a long horizon kind of agentic codingslash terminal, obviously in the name benchmark that I think I think that's a pretty good um, at least for how I do software development.
+I think that's a good good benchmark.
+And currently I'm finding the two-bit is very close to the four-bit, and then I'm gonna try to source an 8-bit, and then I might use the ZAI API for source, or I haven't really decided how I want to do that.
+So it's gonna cost a lot of money, either way, because uh like you you have to you spend so many tokens.
+But anyway, um, so that's that.
+You don't need a $50,000 computer.
+But also, I you know, I will say, I I think most people understand it, but you know, it's like uh if a software developer goes out and buys like a $40,000 Tesla, nobody seems to really care.
+It doesn't really seem to piss off too many people, at least not in the software dev community, but but uh a software engineer goes and buys uh uh 40, 50,000 computer, and some people like really get angry about that.
+It's like, man, I just I I just love this stuff, and I'm like very I have been so for so long wanting to have Frontier at home.
+Um, and we finally have that, and I just it makes me very excited.
+But like I said, I don't I actually think I would be perfectly fine living on the two-bit GLM5.2.
+Like I'm I'm prepared to say that, and all I want to know now through the benchmarking is like how big of a difference is it?
+Because it managed doesn't feel like much.
+So you don't need four RTX Pro 6000s.
+So, like, but if you have four, I will say you can run this uh the the two-bit on one million context comfortably, like you still have some space.
+So that's pretty crazy.
+So it is nice to have one million contacts, but the only reason like you most of your problems don't need to go to a million contacts, but the nice thing about a million contacts means you can run multiple batches.
+So you can run like eight batch, and each of those could have at least a hundred K context, but some will be longer, shorter, and all that.
+So it's like it is nice to have a big context.
+Anyway, okay.
+So now I want to address uh besides like how do you get into local, and we'll talk a little bit more about local and like how I would recommend you get started.
+I want to talk about um Anthropic because Anthropic currently, right now, they are in Washington, DC, lobbying your boomer representatives about this how scary AI is.
+And I still think that um because what's what's happening right now is that there is a huge demand that like I didn't even realize like there's a lot of people just like me who want to do this at home, but then also enterprises are kind of sick of anthropic's nonsense.
+And at any moment, if Anthropic decides that you are a threat to their business, they will like open AI can't use anthropic, right?
+And um if at any point, or is it XAI?
+I you know, I I'm pretty it might even be both.
+I I can honestly can't even remember.
+But and then we have these, you know, like like Fable blocking you if you're trying to do Frontier Research, what they determine to be frontier research.
+Um yeah, that like that, if you're running a whole company and you are building on top of this, nobody wants that.
+And nobody wants to be second guessing, oh man, are they running at 1.5 uh you know bit quant because the the load is so high today, you know, because like anthropic can, even though they go down all the time, it's important that they just don't totally crash or they don't say like oh, we're at capacity today, so you can't use it.
+Instead, what they're gonna do is somehow degrade your performance, and that's not good.
+You want you want consistency, you know, and businesses require consistency.
+And now that you can have Frontier at home, I think many more enterprises are gonna be focused on running Frontier AI on-prem because we finally have that.
+So that's not gonna stop Anthropic from trying to ban um ban open source AI, or worse, probably it'll be something like ban China matrix multiplications, like or something.
+Um so I want to bring your attention to a couple of things.
+I mean, this is just this is going, this is one part of like a many part thing that Anthropic does, okay.
+But I just want to bring up one of the examples that I saw people referencing, and it was this NSA hack that uh I'm gonna I'm gonna pull this from Tom's hardware, but lots of people reported on this, and I just want to bring home what ended up happening here.
+So the the story was that um that uh mythos broke into almost and this is a quote from Rudd, and Rudd is Joshua Rudd, the head of the NSA and US Cyber Command.
+Okay, so guy who's high up, we should take what they say at least semi-seriously, because other people will.
+So uh so he's saying this tool broke into almost all of our classified systems, not in weeks, but in hours, allegedly he told the reporter Warner.
+But then the quote went viral, and then uh so then they issued uh the original author of that issued a public statement yesterday.
+So on the this is on the 21st, today's the uh much later than the 21st, clarifying that the narrative was false.
+The breach occurred during an authorized internal red team test in which mythos was paired with other defensive tools.
+Now this is the government.
+So when we say defensive tools, we mean offensive tools, hacking tools, under highly specific simulated environmental conditions.
+So Mythos did a tool call to a um a hacking tool, and it did it, the hacking tool did the job.
+Okay, it's not it would be different-ish if Mythos created the hacking tool.
+Like if you just asked Mythos, like, hey, hack this system.
+And then Mythos went out and created a hacking tool and just hacked the system and all the systems, right?
+Like that would be a little more compelling.
+But all that happened is Mythos did a tool call.
+I really want to drive that point home.
+And um, I don't think it was record reported in this Tom's hardware um write-up, but I did see it other in other places that the other little bit that was left out of the story is all the other tested LLMs did the same thing.
+They all did this because LMs are pretty good right now at doing tool calls.
+Like, that's what we're talking about here.
+We're talking about a tool call.
+Okay.
+So um so that happened, but this gets walked back, but now we have lots of people, including software engineers who believe this story and like they're not aware that this got walked back or it got walked back, but then they still believe that it did something incredible that it did not do.
+Um but then also these this includes your boomer representatives that also have literally no clue how AI works.
+They don't understand that it is just simply a next token predictor.
+That's it.
+It outputs text, it does not do things, it outputs text.
+You have to do things from that text.
+You have to you have to use that text in some way to do an actual thing.
+Um and I think even this most basic piece of information is not understood by way too many people, uh, including the general public.
+So then I do also want to point out that this is not new from Mythos.
+Mythos, or not, this is not new from Anthropic.
+So this is kind of the iconic fear-mongering Doomer story since the beginning.
+And this was when OpenAI had developed GPT 2, which many of you guys probably never even interacted with or heard about or anything.
+So this is back in 2019.
+We're talking pre-COVID, the world was a different place.
+Um and OpenAI, Dario was at OpenAI.
+Okay, he he was, I think he's one of the original founders of OpenAI, but he left, I think sometime after 2020.
+I can't remember exactly when Dario left and started Anthropic, but OpenAI built a text generator, so good.
+It's considered considered too dangerous to release.
+That is Dario.
+Okay.
+I I cannot emphasize enough that that's Dario, man.
+That's that's him.
+And if you you know, we lots of people might say, like, oh well, we can look back on that in hindsight and and and recognize that that's obviously absurd, but we didn't know it at the time.
+And so like what they were saying is like it, you know, we people could use these models for like spam and the big one, misinformation.
+That was like the big thing in this era of uh like Trump got elected ever since after 2016.
+It was like misinformation is the big uh fear-mongering term of the day, and then 2020 hits misinformation gets even more big.
+Um and it just was um that was the thing, right?
+And now nobody really cares about misinformation.
+So now it's like it's a new thing.
+Now we're hacking the NSA, or now we're gonna somehow cure cancer, or actually what's gonna happen is we're gonna take all the jobs.
+So it's just it's different.
+It's the same playbook though, it's just different.
+Um so anyway, obviously this was absurd and not happening.
+And I want to bring your attention to one more piece of research.
+Now, this is from 2024, but it came from our good friends at Anthropic.
+And so this is this isn't another example of the type of thing that Anthropic puts forth, and I just kind of want to rebut it a little bit because it sounds scary.
+And it and if and if you're having these behind closed doors being meetings with your uh with your Congress people and you're telling them all about this and not giving them the full information, then they're gonna come away like a little afraid, especially of open source.
+So, sleeper agents training deceptive LLMs that persists through safety training.
+So, what this is, one of the things in this paper is you could come up with like trigger phrases that would get the model to do certain things, or if the model would determine that you were trying to do a thing, it could dumb itself down.
+Does that sound familiar to to anybody?
+That sounds a little fably.
+Um this is from 2024.
+Um I don't see the date on here, it's probably because I'm zoomed in or something, but this is research from 2024.
+Yeah, January 2024.
+So they've been at this a while.
+Um so so the fear is that like the CCP, for example, could um you know release a GLM5-2-like thing and bury deeply.
+And it is true that this all works.
+So you could have a trigger phrase that elicits a specific behavior.
+But again, what did I say before?
+And that we all know is um these are next token predictors.
+They actually don't do anything.
+They predict next tokens.
+That's it.
+They can't actually take action until you give them a harness.
+So then you give them a harness and they start taking actions.
+But guess what?
+We have been dealing with with uh you know LLMs hallucinating some of the craziest ideas of things that the code they want to write, uh commands they want to execute, like all that.
+Like we've been dealing with that for a long time.
+So what do we have?
+Well, we have safety checks on those calls that are attempting to be executed.
+And like defending against this is really simple.
+Like first, most likely all the standard safety checks would catch this just in one fell swoop.
+But you could also have like an if you're really like if you're at a if you're working at like a high uh sensitive security place, because what they're gonna try to do is convince enterprises that it's not actually safe to run these China models, right?
+Because they're gonna have embedded stuff.
+But if you want to circumvent that, you run five, six um separate ensemble models that could be very, very small, and you feed them a small bit of context and the command that is attempting to run, and you get them all to on in an ensemble way agree uh that this is a safe command to run.
+And this kind of stuff is not going to happen.
+Like it's not really a threat.
+This is like uh it's just a story that gets wound up to scare people about like AI.
+Um so yeah, but I do want to say, I I actually think I I've seen a lot of people in the community with this like come and take it type attitude when it comes to um the banning of open source AI.
+I think that you could actually, you know, it shouldn't happen.
+And like a lot of people were pointing out that um in the past, like encryption was export restricted, and encryption is just math.
+So you know, why not AI?
+And yeah, I think encryption was just as silly to export restrict, but um but that doesn't stop it from actually happening.
+So if it does happen, no, it shouldn't happen.
+But if it does, uh, and you know, all these people with this like, yeah, I'm just gonna keep doing it.
+Okay, well, they're gonna start throwing people in prison.
+And that's gonna definitely send a chilling effect to to many people.
+Uh and also right now, like if you go to a jury trial, you know, you and your peers might think, yeah, come and take it, I'm just gonna run it anyway.
+But unfortunately, the the majority of the public, I think, is very anti-AI.
+They do not, they're not your friend, they don't like you.
+Um, and they kind of like right now, like the average person kind of is blaming AI for all of inflation right now.
+It has nothing to do with you know the straight horror moves being closed and open 500,000 times, or uh the time we shut down the economy for like a year.
+Um that's not the blame, it's it's the AI, right?
+So uh I I think that it it is in the realm of possibility.
+I I I wish it wouldn't, I wish it wasn't, and I wish it does not happen.
+I think it would be very bad for America if that happens, but I I can kind of see a pathway to where something like that could happen, led by our friend Dario Amade and uh and his sister.
+And I think that um that's just not good, right?
+And I think we want to do what we can to to avoid that that future.
+So um that's that.
+Uh so anthropic, bad guy, stop sending them your money.
+So how do you stop sending them your money, right?
+So I I do agree, and I completely understand, you know, this like subsidized subscription, 200 a month, the amount of compute that you are getting for 200 a month is insane.
+It is probably one of the most lucrative uh tragedy of the commons type scenarios I've seen.
+Because the problem is local compute is indeed so expensive.
+And so what do you do?
+Well, you buy a 200 subscription, and then Anthropic gets all this usage growth, they get revenue growth, and then what do they do?
+Well, then they take that to investors and investors, they will raise money, and then they get money, and they can either go rent more and more and more compute, or they buy the compute.
+Anthropic tends to rent there, they are not really building out as much compute as some of these other guys.
+But either way, they have to get those GPUs.
+They are taking up those GPUs.
+And so, and then when that happens, the hardware prices all rise.
+And so uh it sits you further and further from local compute and the cycle kind of repeats.
+But everyone along the way is taking that logical choice of like 200 for you know, you're probably you're probably getting thousands of dollars of compute for your 200 a month subscription.
+Like it's it's pretty crazy.
+But also you're you are getting thousands, but I might argue that the real price of like Opus 4.8, let's say API, like they charge like I want to say like $25 per output million tokens.
+I just don't think it costs anthropic anywhere near that.
+I think that is like the enterprise price.
+I think that they are greatly overvaluing that and making you think that their inference is worth that.
+I don't actually think it is.
+So again, but there who are you gonna use?
+You always want to use the best AI, and you always want to use like frontier AI.
+And so now that there is a Frontier AI GLM5.2 and it's like $4 per million output tokens, now we're talking.
+Now we have a real separate path that you could take.
+Now, again, if you if you were trying to use that over API over the course of a month, you're probably still gonna spend more than 200 bucks.
+So how can you actually move off these things?
+Oh, and the other thing I want to mention is GP5.6 came out.
+So I have canceled all of my subs.
+I actually have no GPT or Claude sub anymore.
+I'm 100% on GLM5.2.
+Um so I have not used GPD 5.6.
+I'm not sure who has actually because this also got export restricted.
+So I guess that that's just like the new normal now, which kind of sucks.
+Um, but uh it is what it is.
+But it came out, and um they have a really strong terminal bench, 90, basically 92% is kind of crazy.
+Uh terminal bench is not a huge benchmark.
+There's only like I think 90 or something.
+I forget that's what I'm using to benchmark uh all my quantized versions.
+But that's pretty good.
+I mean that's that's that's quite crazy because this is where mythos is.
+So it's it's better than mythos, which is crazy.
+And you can see the soul ultra versus soul, and I'm guessing like the only difference is test time compute.
+That's that's my guess.
+Um, which we'll talk about here momentarily.
+So this is the best chart of the uh of the release, in my humble opinion.
+Um so here you have output tokens.
+You could you could call this test time compute instead.
+And then this is basically the percentage cap percent.
+I don't even what is cap percent?
+I don't even know.
+Um, but it's on exploit bench.
+I'm gonna go ahead and say that this is uh you you got the what is cap percent anyway.
+Someone comment below.
+What is cap?
+Cap percent?
+Anyway, um maybe it's something to do with exploit bench that I just like legit don't know.
+But anyways, um higher is better.
+So the question is, you know, like so.
+We see all these models, and it just so happens that, well, you know, GBD56 soul is just not it's not better than mythos, unfortunately.
+But what you can tell is like, well, this is a hundred thousand tokens, like right here.
+So like this this point is maybe 120,000 tokens or something.
+All they would have to do is continue the tokens.
+But they purposely put themselves right underneath Mythos 5.
+Didn't matter, they still got export restricted.
+Um, but yeah, that's pretty funny.
+But clearly, Anthropic doesn't have a moat against OpenAI, and I don't think OpenAI really has a moat against um open source AI either.
+So it's very interesting.
+And one thing we are definitely seeing is um you can scale test time compute.
+Like one of the big complaints of GLM5.2 is it reasons a lot, like it just keeps reasoning.
+And for a long time, I actually thought that something was wrong because I was like, man, this model is just like stuck in reasoning.
+But the model really just wants to reason a lot if you're on like that max or whatever it is, I think there's like max and then high.
+Um, and it took me a little bit to realize, oh no, no, no.
+This the model was literally this is how the model's trained.
+That's how it wants to behave.
+So keep that in mind.
+Um, but it even 100k, like 100k tokens of reasoning, especially if you're doing that local, you sit in there for a while, dude.
+Like, that's a long time.
+Because you're looking at 40, 40 tokens per second if you're lucky.
+So if you're 40 tokens per second and you want to do 100,000 tokens, 100 divided by 40, that's how many seconds divided by 60.
+So yeah, 41 minutes.
+So just to put that into perspective uh for you.
+Um so, anyways, uh, yeah, so if like you want to have a hundred thousand and like like a terminal bench is another good example of this, where um I'll pull up another uh chart here in a second for terminal bench, where the pass rate or the success rate on terminal bench can often be very uh tied to how many tokens did you spend trying to solve terminal bench, and that is what you need here.
+I think it was like a Wolfram.
+I wish I knew somebody comment below the Wolfram one.
+There was there's like a benchmark where you can see like the score, but then there's like a depth to it, which is how many tokens did it take to reach that score.
+And that's a really important one because I actually think Mythos, again, it's like this kind of like fake impression uh impressive model where it actually the way that the way that they've achieved what is cool is actually just a ton of freaking tokens.
+It's like not actually that impressive.
+Um in fact, let's pull up the terminal bench.
+I think I have it right here.
+Yes.
+So do I have token?
+Yes, I do.
+And is this on terminal?
+Yes, it is.
+Fantastic.
+Man, I set myself up.
+Good.
+Um okay, so this is terminal bench, and this is how many tokens did it take.
+I think this is on average, right?
+Per answer.
+Output token, yeah, one task broken down by reasoning and answer token.
+So you can see who's doing a ton of reasoning and then who's doing a ton of answer.
+And he K6, that that's crazy.
+Usually you have like a bunch of reasoning and then a tiny little answer.
+So let's see if uh do we have the anthrax.
+Oh my god.
+So GBD5.
+So this is a perfect example of um and is this the that was the most tokens.
+Is that actually who who where's 5.4's answer though?
+Like, where do they rank on here?
+I don't even see them on here.
+Oh yeah, it's here.
+But this is a perfect example of you can make a worse model better if you just reason a ton.
+So GLM5.2, as you can on the grand scheme of things, it's it's at least not a big reasoner um compared to its counterparts, but it's more than uh 4.8 Opus, right?
+And so this is an important thing to keep in mind that it you know the more tokens that you're willing to spend, and that that model is has been trained to to expend, you you can eke out more and more and more performance, and I don't think the community currently knows what is the the upper bound on tr like total diminishing returns.
+You obviously get a pretty quick diminishing return initially, but it does seem to have a very long tail.
+So again, do with that what you will.
+Um but even a dumb model, if you if you get it to reason a really long time, it can do some pretty cool stuff.
+And like Minimax M3 is another example of a very long, generally reasoner, at least in my use case, but it's yeah, it's pretty far down here on the list.
+So I find that I find this chart to be interesting at least.
+But getting back to our actual terminal bench here.
+Um I thought we had Fable on here.
+I guess did Fable get removed from the terminal bench?
+I swear it was on here.
+Is it removed?
+Uh Fable.
+No, it's on here.
+Am I blind?
+Oh, oh my god.
+Okay, yeah.
+Yeah, it's because I'm running this like dark mode, I just don't want to flash bang you guys.
+Um man, how did I miss that?
+I really thought that was open AI.
+Yikes.
+More caffeine required.
+Um so that's kind of funny because 4.8, Opus 4.8 did oh no, it's it tied, Opus 4.8 and Fable 5.
+Okay, so Opus 4.8 and Fable 5 tied.
+So then coming down here, see if I can get this.
+Opus 4.8 here, and then Fable.
+Where is okay, Fable's way down here?
+That's so weird.
+But as you can see, okay, this is probably a good example.
+So with way less tokens, um, Fable 5 allegedly did, you know, scored the same.
+So there's all there's lots of little details that need to be pulled out there.
+But I uh I thought uh actually Fable 5, I was under the impression it was a long, a long horizon thinker.
+So I'm I'm super confused by some of these benchmarks.
+But anyway.
+So um coming back here, so let's pull up uh let's look at this chart.
+It's a little easier for me to read right now.
+So GLM5.2 on Terminal Bench 2.1 sits like about right over here, somewhere around 78%.
+Let me go back over there just to confirm what I just yapped about.
+Uh GLM5.2, yeah, 78%.
+Okay.
+And then I don't want to go back to that other chart.
+So as you can see, it basically compares.
+So as you can see, it basically compares with Opus 4.8.
+And but if you reason for more tokens, you will improve performance.
+So like if you are running GLM5.2, like I've been I've been doing this terminal bench, and one thing that is the case in terminal bench is you have a 900 second timeout.
+Well, depending on your hardware speed, nine like not a 900 second timeout is not fair.
+It should be like a token count timeout or something.
+It seems a little crazy, but then token count would unfairly punish the smaller models.
+So there's no really good way to come to terms with that, other than maybe maybe like energy expenditure or something could be uh could be a valid way to like that's that's probably the chart I would want to see is like the wattage score by wattage or something would be maybe the best way to think about it, but uh yeah, I don't know.
+That's a that's a really tough one.
+But anyways, okay, all the models are good.
+GBD5.6 looks great.
+I don't care about GBD5.
+Because I'm not gonna run it.
+So um and uh I've had some people tell me like I'm coping or something, like no, I can't I can definitely afford to run both.
+I actually I just don't want to.
+And then GLM5.2 came out, and now I definitely don't have to, because I can just run everything I need locally, and I'm I'm enjoying that.
+I find that to be fun.
+If you don't want to do that, that's fine.
+Like you're wrong, but no, just kidding.
+Uh but seriously.
+So okay, so next, finally, what I want to talk about is some of the I like how you could run, you could start running locally, either totally not actually running on your own hardware, but most people probably have decent hardware to run some, or many people probably have decent hardware to run some things local.
+And I just kind of want to highlight a few models just so you are aware of their existence, and then you might consider running at least those local.
+And then every time you hit a snag or whatever, okay, now you call up your your old friend um, you know, uh GPT, opus, or I might argue use op uh use GLM5.2 on open router.
+So a nice thing about open router is if you if you're trying to use GLM5.2, for example, um, it is a dollar 40 per million tokens in, and it's 440 for million tokens out.
+Now, if you pull up, like let's let's just look at um opus 4.8 because I think it's a fair comparison to opus 4.8.
+Uh fast might cost a little more, so I'm gonna just do the regular 4.8.
+So it was like one in 440, right?
+This is five and twenty-five.
+So it's a fifth of the cost, but it's the same performance.
+Okay.
+So it's just so much cheaper.
+Um but then most of the time, I think if we're honest with ourselves, we don't need Opus 4.8 performance.
+We don't need GLM5.2 performance.
+So instead, you could run a lesser model, but way quicker, way cheaper.
+So coming back over to Terminal Bench, um, I was really excited for M3.
+I have not had a really wonderful experience with M3 personally.
+Um but I now that I know what I know about the attention of um you know needing to run 16-bit attention with GLM5.2, I am coming back to I'm gonna go back to Minimax M3 and give it a fair shake.
+And then I'm also gonna run those benchmarks, and then also the 4-bit minimax M3 is about the same size as the 2-bit GLM5.2.
+The GLM5.2 at 2-bit is actually a little smaller.
+So I think it's a very fair comparison to compare GLM5.2 with M3, because my assumption is that GLM5.2 is gonna murder M3, but I want to know.
+I want to see it.
+So um so I am gonna, I'm gonna definitely benchmark that at least.
+And I will run M3 at FP16 because I'm I'm very curious.
+I find this very interesting.
+And it's almost like I'm beginning to wonder are these like sparse, is it some something related to models trained with sparse attention?
+Because that is part of the problem is you are not running the appropriate attention mechanism that they were meant to be run with.
+So the question is how do we run these models if we're not using that tech?
+So um I don't know.
+I I mean I'm literally just shooting in the dark.
+I just literally through trial and error, I came to realize, oh my gosh, that's how you get the performance.
+Um and that made a big difference.
+So uh so, anyways, the the model I would consider is uh deep seek v4 flash.
+That seems to be a very popular model that a lot of people are really enjoying right now, and that is one that if you have a little bit lesser of compute, you could still run that and you can make that model really fly.
+Um I want to say there are at least on the RTX Pro, I I don't want to say a number that's wrong, um, but I think people are getting like 200 plus tokens per second running that NVFP4 on like a VLM VLLM build.
+But um comment below if you're running Deep Seek V4 Flash local.
+But the other thing I want to bring home is the price.
+Okay, so 525 and let's do deep seek v4 flash.
+Yeah, look at that.
+Nine pennies in 18 pennies out for a million tokens.
+Like I don't think you understand.
+Like you could be slamming this all day long.
+Although this one is let's say 19.
+So let's let's fix throughput.
+Let's do a little faster throughput.
+Um, and then let's go with this guy, Novita, because allegedly they don't store prompts or anything.
+Okay, fine.
+Um so 14 pennies in, 28 pennies out.
+Okay, it's like 20 times cheaper.
+Like that's crazy.
+And 72 tokens per second, great uptime.
+And that's the other cool thing about open router, is like it almost is irrelevant.
+What is the uptime because you can you can select from a pool of providers that you want to go with, and anytime one provider is being a little laggy, that's fine, use a different one.
+And you just switch over.
+And there is just something cool about you will never hit a quota ever again.
+You will never be told come back in seven hours or three hours or whatever, come back at 7 p.m.
+It just won't happen anymore.
+And it and it never goes down because that's also really frustrating.
+You're working on a problem, and then the API just isn't responding.
+Now you just you're just like twiddling your thumbs every few few minutes you're querying to see if it's back.
+I'm so glad to leave that that crap behind.
+So this is a really good model.
+And then if you are trying to run locally, let me explain kind of the process I went through because I did not start here, right?
+I started with a lot of the backbone of this computer, but this is an old computer.
+And I started with a single 4090.
+And so I just kind of want to talk about some of the models that I was running.
+And you know, I got how I got to this point.
+So the first model I think I started running when I got my first uh RTX Pro 6000 local that I actually think is a was a pretty darn good model was Quen3 Coder next.
+Let's see if we can find that.
+So this, I believe I was running the GGUF.
+And I want to say this is a 80 billion parameter model, but only 3 billion activated parameters.
+So what that means is you need a good amount of memory to fit that 80 billion parameter model.
+And again, you can you could kind of with really rough math.
+If it's 80 billion parameters, and you're using 8-bit precision, right?
+8 bits to a byte.
+So it's actually really simple.
+If it's 80 billion parameters, you need 80 gigs of memory to stuff it in.
+But if you're running it at 4-bit, you would need half of this, 40 gigabytes.
+Now hopefully I've articulated that correctly.
+I am um probably undercavenated at this point, but um just keep that in mind.
+So like that's about what you would need.
+But then of course you need a little bit of space to run uh context and all that, but generally it's about that, and then you know, if you have a few gigabytes left over, you've got your context.
+Um I'm gonna talk a little bit about context here in a second, because I I think um this makes a big difference if you're using API or local.
+So that was the first model I ran.
+I really like that model.
+Um and then when I got two RTX Pro 6000s, the next model I started using pretty heavily was Minimax M27.
+That's why I was so excited for um Minimax M3.
+And but it just seems like Minimax M3 might be a little benchmaxed, but again, I don't think I've given it a fair shake.
+I think I need to go back to Minimax M3 and really give it a shot um with 16-bit KV cache.
+So I will, I don't want to say too many bad things about it because I I have to try it first.
+Um but this model, you could go really fast.
+People figured out a few really good recipes again to get this well over uh 200 tokens per second.
+Let's see what the people are running on open router for this model.
+Let's do uh minimax M27.
+And let's see throughput 320 from Grok.
+That's what I mean.
+It's like people figured out how to really make this model just zoom.
+So um yeah.
+So I do like Minimax M27, that's a good one to run local, and again, you could use these GGUFs.
+I there's lots of different ways you can run models, and depending on your architecture and all that, you gotta run them different ways.
+I'd find myself continuing to come back to GGUF because I don't mind a heavy quantization usually.
+I have historically found that you can get away with running models that you have no business running if you just use GGUFs with uh llama.cpp.
+But the fastest models tend look like they're way more often, obviously coming from VLLM or SG Lang, especially these some of these NVFP4 builds that is like Nvidia's four-bit uh precision that are coming out of I think it's VLLM, um is pretty crazy, but you have to have an RTX Pro 6000 for sure, and um, and a lot of times you need way more memory compared to what you would need to run the 4-bit on GG like with through GGUFs with llama.cpp.
+Um, so and again, I understand like a lot of people watching are probably like, what the hell is this guy's talking about?
+Um so hopefully, maybe one day I will cover at least running probably llama.cpp gg UFs because I that's how I tend to run models.
+Um but yeah, there's just so many different avenues that you could go down.
+But anyway, then after M27, I was running M3, and then that's when GLM5.2 came out, and pretty much the same day that I was running, trying to run M3 and figure out why it sucked.
+But if you're running local, a really good one, probably a good starter model is these Quen3.6 35B A3B.
+What this means is the whole model is 35 billion parameters, which means at half precision, it would be, oh dear lord, uh eight, what, 18, 17 and a half gigabytes of memory.
+So you could fit that 4 billion 4-bit precision on a 4090, for sure, a 5090, like you could fit them on those kinds of cards, and it's only 3 billion parameters.
+Oh, this is the uncensored one.
+So either one of these.
+Um but let's see, is there a GGUF?
+Uh Quen 3635B.
+There's gotta be.
+Okay, multi-token prediction and just the regular.
+So MTP is another way that you can get a little faster, right?
+You can use uh like these like draft models that help you pick the next token quicker.
+Um and so you can usually get a lot more performance out of these.
+And so you can usually get a lot more performance out of these.
+Dude, I need to try this one.
+I bet this model goes fast.
+Because it's only 3 billion activated parameters.
+So it makes a huge, huge difference.
+Like I bet on RTX Pro 6 out or even on a 4090, I bet you're doing well over 100 tokens per second.
+And especially with MTP.
+I bet that that's a probably a very enjoyable model to use.
+So if you're on a 4090 or even a 3090 or better, definitely check out these two right here.
+I would probably skip this and go straight to the MTP, because I bet he's got an install.
+I always say he, but I'm quite certain it's a team.
+But yeah, you can get oh so fast.
+Oh man, I bet this one's fun.
+I'll have to pull this up at some point and try this.
+Uh but usually they uh they usually have a guide.
+Yeah, how to run Quen36 on our MTP guide.
+Boom.
+So you check this out, run it through this stuff, and uh yeah, I think if you have 24 gigs or more of memory, you are going to love that model.
+That's a very good one.
+So what you could do is run these for you know 60, 70, 80% of your compute needs, and then whenever you need something a little better, your model is stuck, isn't figuring out what you're trying to get it to do, then you run GLM5.2 through an API.
+I've been really enjoying you could use open router.
+I've been enjoying going direct through together AI.
+I've been feeling like the performance is better if I go that way.
+I'm pretty confident.
+Like what we like open router is just like a middle band.
+So I don't know.
+Then the together API definitely has good moments and bad moments.
+Um I if together people are listening, I think you should refund credits or like refund tokens or whatever when your API is slowing down so much.
+Uh so like sometimes like when I'm getting like the full 70 plus tokens per second, I'm happy, but they advertise 200 tokens per second, then you gotta give 200 tokens per second, man.
+Um but definitely if you're falling down to five tokens per second or whatever because it's hanging or whatever, like you should refund just my two cents.
+Um but anyway, uh for the most part, everyone's getting hammered.
+So I get it, like GLN5.2 is very popular, so I understand why that's happening, but FYI.
+So the last thing I want to talk about is how to run these local.
+What are you gonna use?
+So I like two different coding agents.
+One is or or um harnesses for your LLMs.
+One is Hermes.
+I really like Hermes.
+If you've used OpenClaw or you know what open claw is, Hermes is very much like that.
+It's a general purpose um agent framework that does pretty much everything.
+And then I also have Minion, and Minion is like strictly coding, and I'll show you why Minion.
+So I'm gonna open up a terminal, I'm gonna come in to Hermes, and I love Hermes.
+I am not poo-pooing on the Hermes folks.
+I I still I use the Hermes agent daily, still for like general purpose stuff.
+But here's my complaint with Hermes.
+So I'm gonna say, hey.
+And we'll see how long this takes, and if I do any lagging, at least I'm not lagging out.
+We wait for it.
+Still waiting for it.
+Oh, now I'm lagging out.
+I can hear my GPUs clicking.
+We are still waiting.
+Oh my god.
+How are we still waiting?
+This is this is so long.
+Oh my goodness.
+Was that like I don't that this model is a bit it it was warmed up.
+I don't think that that was unfair.
+Um I'm gonna run that test one more time though, because maybe that's an unfair test.
+I almost like feel like that was not fair.
+Well, we're gonna find out.
+Oh my goodness.
+I want to prove a point, but I I want to make sure I prove it fairly.
+So I'm gonna close that other one.
+I'm gonna say hey, one more time just to see, because that was that was so long.
+Okay, that was a little better.
+Okay.
+Um there's two two issues I have.
+One is how long it took for that response, but then also um it's this context.
+17,700 context.
+Well, some of these models, like I can only fit 100,000, maybe 200,000 context.
+And then if I'm running um parallel, then it's like we really we're context is getting really, really tight.
+You can't even fire up Hermes with less than 64k.
+I'm sure you can probably change a parameter somewhere and make it do that for you, but it's a little harder.
+But whereas Minion, I can say hi, and before it's even slower, uh 27.
+Okay, so they're both about two seconds.
+But the difference is um, and then also doing one and one, like the 20, like normally I'm getting 40 plus on the two-bit, so I'm not really sure.
+Like the two-bit, usually I get about 48 tokens per second.
+So that's actually kind of surprising.
+I wonder if I do I have a tokens?
+No, I don't even see a tokens per second on here.
+Is it because of the size?
+Huh.
+First of all, I really thought I got a tokens per second on Hermes.
+Okay, anyway.
+Um, but the big thing is that context.
+So in my case, I'm only using 659 context.
+And for me, that makes a huge difference.
+So anyway, that's that.
+And I just like so I like that for coding.
+But the thing I've really come to enjoy with Hermes is like you can do anything.
+So like, and then if you can't do it on the model that you're running, you can tie in like low uh cloud models as well.
+So like for example, one of the things I'll do is I'll leave a long like an agent here, GLM5.2 doing some long running task, and then I will use my messenger app to message my Hermes agent and literally just send me either some of the latest output from the terminal or actually just take a screenshot of the terminal and send it to me.
+And then I'll read the terminal, I'll see what's going on, and then I'll tell Hermes, like type the following, send it, and then send me another screenshot in like five minutes.
+And like that is just so funny, and it's so cool.
+And I'm not using any official like computer use.
+It's just literally Linux and X dot tools, and it's it just does it.
+Like it just works.
+And like that's cool.
+It's all like I love Hermes Agent for that, or for like doing like web search and like all those things.
+It's very useful.
+And I was very tempted to add web search to Minion and then stop using Hermes, but then I was like, why would I do that?
+I actually I wanted to keep Minion as simple and fast and low cost because like what blows up context is like tool calls, um, stuff like that that gets like all these tools have to be registered and capabilities and the so the system prompt just starts to get really really long.
+And so, and and 177 is not terrible.
+Like some I've seen agents that are coming up to like 50,000 context.
+So anyway, I I like them both, and that's what I would recommend.
+And both of them are super easy to set up.
+You can pick your models, you just you're basically editing like environment uh and config files and stuff.
+So very easy to get going on the on both of these.
+Um and here, yeah, you can just like clone this, download it, whatever the setup's all instructed in here, use an LLM, have it set it up for you, fork it, make it your own, whatever.
+Okay.
+Um, so that's my follow-up on the previous uh the previous video.
+I hope everybody's doing good.
+Uh hope some people are going to if like five people start using local AI, I'll consider this a win.
+Um and again, you don't need a crazy computer.
+You literally kind of just need a 3090, and you can do almost everything you need to do, and then on the edge cases, query the cloud.
+You will not spend more than 200.
+Well, I can't say that you won't because you probably, you know, there are gonna be some people, it's really easy to get lazy and just keep querying the frontier model for your basic stuff.
+Um and like when I'm running GLM5.2 local, I can't fit another model anyways.
+So I'm just I'm uh I'm hitting 5.2 constantly.
+Although I might, I really might start using the 2-bit GLM5.2 because that leaves me uh it leaves me like about 120 gigs of VRAM left over.
+And so yeah, I could stuff a simpler model and I probably will stuff Deepseq um that flash, Deep Seek uh V4 flash, most likely.
+But I'm also very tempted to stuff that 35B uh Quen model because I bet that oh man, I I think I can make that go so fast.
+I bet I could get like 200 tokens a second out of that thing.
+Um yeah, so and then I'm uh I'm kind of curious.
+What is uh let's see, what was it?
+Quen Quen 35B, A3B.
+Let's see what other people are giving.
+Yeah, see, like I you could you could you could do better than this.
+Like weights and biases, what are y'all doing?
+They must be running a huge batch size.
+That's probably what's going on there.
+Um okay, anyway, um, yeah, so that's it.
+Uh if you have further questions, if y'all want to see, I think what I would probably do is a local llama.cpp guide.
+Because llama CPP is really cool.
+Uh you can do uh oh boy, I'm blinking on the name.
+You can do pretty much everything though.
+So like you can run all on GPU, you can run mostly on GPU with a little bit of CPU offload.
+You can run CPU and RAM only.
+You can run you're like your unified, so like if you're on a uh Mac Mini or a DGX Spark or the Dell GB10s, you can run on those with Llama CPP.
+You can run um, you can run distributed compute through RPC.
+Uh you can do so many cool things, and it and like there's like a million configurations for a llama CPP, so I just I really enjoy because I can do so many crazy stuff.
+But um one of these days, I'd maybe with GLM5.2, I'll finally figure out the best way to use like VLLM or SG Lang or something.
+I just I don't think I have enough.
+I think I would need more RTX Pro 6000s to to really get the best performance out of VLM with GLM5.2.
+So and then again, you're you're running NVFP4, so you can't do a 2-bit.
+To my knowledge, correct me down below if I'm wrong, or if you have any other suggestion.
+Um so anyway, yeah, a lot of information.
+You don't need $50,000, you need like $1,500 GPU to get started.
+I actually don't know what a 3090 is nowadays, but I think they're probably at least accessible.
+Um so anyway, uh that's all for now.
+Stop sending your money to somebody who's lobbying against you, and uh, I will see you guys in another video.

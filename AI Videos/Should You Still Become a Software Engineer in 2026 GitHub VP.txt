@@ -1,0 +1,447 @@
+Every era panics.
+Now we're in the fourth decade of panic.
+The craft hasn't changed.
+AI does not generate architecture.
+Still on us to do.
+This is Scott Hanselman, BP and member of technical staff at Microsoft and GitHub, where he works on AI coding agents for developers.
+He has spent decades as one of the most influential voices in developer education from helping shape the.NET community to leading Microsoft developer community and open source programs.
+I asked him how AI coding agents are reshaping software engineering and what actually still matters when AI can write code.
+The software engineering profession will collapse if we don't keep hiring early in career developer.
+Where are the seniors coming from?
+The basics, the basics, the basics.
+Make something fun, make something interesting, make it real, and care about it.
+It's more than vibes.
+Thank you, Scott, for being here.
+We're really excited to have you on the channel.
+It's absolutely my pleasure.
+I just love doing this kind of work.
+Yeah, great seeing you on keynote as well yesterday on stage.
+It was fun.
+We tried to bring a kind of a different energy.
+Yeah, that was that was funny.
+So you've been a developer through multiple ships, web, mobile, cloud, and now AI.
+Yeah.
+How do you think this transition is compared to previous ones?
+I feel like every era panics.
+And I started coding in 1984.
+And someone told me in late in somewhere in like 1989 or 1990 that I wasn't a real programmer because I wasn't using assembler.
+Oh.
+And then later in the late 90s, I got like syntax highlighting and color, and I went from literally coding in black and white to coding with like individual keywords being in color.
+And then they were like, oh, that's gonna rot your brain.
+It's gonna make you weak.
+And then you get like auto-complete, and then Stack Overflow happened in like the middle 2000s, and everyone was like, oh, it's over, programming is over, it's the death of coding.
+We just copy paste from Stack Overflow.
+So now we're in the fourth decade of panic.
+And I'm just gonna be positive.
+I just feel like maybe it's toxic positivity, but like another power tool has happened, whether I got color or I got IntelliSense or I got AI.
+The craft hasn't changed.
+Just because Power Tools got made doesn't mean that like bespoke really cool furniture can't be created by craftspeople.
+So I'm choosing to make the craft the goal, regardless of the tool that I'm using.
+I like that.
+A lot of the panic sounds very familiar.
+You use a lot of the AI assisted coding in your day-to-day life.
+What percentage would you say is AI assistant in your workflow?
+That's a great question.
+I I I imagine a spectrum, like a slider bar from like slop canon vibes, AI augmented software engineering.
+And when I started doing this uh maybe a year or two ago, I thought it was vibes, and I was like, hey man, it's just vibes.
+But that falls apart very quickly, as you know, right?
+Um, AI loves to be a sycophant, it loves to make a feature.
+AI does not generate architecture.
+So it will create God objects, it'll be large and messy.
+So I found that having a good software development lifecycle up front really mattered to me.
+So everything that I do has code signing and testing and GitHub accents and all those kind of things.
+Probably 70% of the code that I'm writing right now is AI augmented, but it all flows into the same SDLC, the same software development lifecycle.
+So the downstream insertion point remains the same.
+So if you think about where code can come from, it can come from come from my hands, it can come from an open source PR, or it can come from an AI.
+Now, when open source started happening, it was like all these anonymous people start giving me code.
+If I treat the AI as this random anonymous person that's giving me code, well, I don't trust the rando on the internet.
+I'm not gonna trust the AI.
+And I barely trust myself.
+So because I have a good ingress point, I have dependabot and I have a gentic workflows checking the code.
+I can trust but verify and make sure that it all flows through the same thing.
+Does that make sense?
+Yeah, that's uh that's a great perspective.
+I often compare it to I used to be an engineering manager.
+It's kind of like working with a bunch of engineers, you still want to check their code and help manage project manage all that.
+So AI agents are kind of working for you.
+There's a dopamine hit, and I don't think that enough people talk about the fact that this is a drug like caffeine, right?
+Like I'm having a diet coke, and that's fine.
+If this were my 10th, you might be like, whoa, hey, it's it's nine o'clock, Scott, you know, like you need to slow down.
+So we see people like kind of vibrating with the caffeine of AI.
+I think we need to just kind of slow down for a second and think, why am I making this?
+Am I solving the problem?
+And am I doing it in a healthy way?
+So I I always try to remind myself: did the AI do the right thing?
+And then I look at the code.
+People are just vibrating with AI enthusiasm, and that that's when you become a slop canon.
+And that that's when you become a slop canon.
+And I reject that.
+So it's still on us to do the thinking part.
+Well, that's a great question.
+So let's say that an anonymous uh person does a PR and you merge it without looking and it breaks something for your users.
+Was it the anonymous person's fault or was it your fault for clicking squash merge?
+It's your fault, right?
+It's your fault because it's your product.
+Yes.
+So AIs make mistakes.
+Humans make mistakes.
+Random internet people make mistakes.
+So that's why human agency, human in the loop, human responsibility like matters more than ever.
+Well, you also have some demos that you showed us yesterday, but you have more.
+What type of projects are you working on?
+So I'm currently using the GitHub app.
+So this is the GitHub app.
+And um initially it felt like it was a session multiplexer.
+And I say that by for the last six plus months, I've been using Windows Terminal.
+So here I am in Windows Terminal, and you can see I've got like six terminals going doing different stuff, and you know, there's Ubuntu and there's a dual-pane uh web server that's running.
+Here's PowerShell, and I've got PowerShell, PowerShell, and Ubuntu.
+That's terminal jumping around.
+And that didn't kind of feel healthy again.
+I keep coming back to grounding it in like, do I feel okay?
+Am I doing what's right?
+The GitHub Copilot app is more task-based.
+So these are sessions.
+Here I've got the open claw node that I'm working on, and within it, I've got three PRs that I'm currently working on.
+So I can go and see one.
+This was emoji bake problem that Christine was helping me with.
+Emoji bake is when emoji gets corrupted because of double encoding.
+So here we go.
+There's some emoji bake.
+So that was you know, the settings connection header and it got corrupted, so it got double encoded.
+So when I look at this PR initially, I'm like, hang on, 2,000 removes and 2,000 ads.
+That's a lot.
+That's an aggressive PR.
+But then I realize, oh, what she's doing is she's fixing the moji bake decoding issue.
+And more importantly, she's adding tests.
+So she's added a hundred lines of tests.
+So I'm gonna go and spend time reading these tests, figuring out what you did.
+There's a test dictionary to watch this for baking.
+This is a emoji bake detector and things like that.
+So I'm gonna read the code that she presumably used an AI on, and then I could go off and do what I call adversarial reviews with three or more models, and then run off to another task, and then this one's gonna pop up and let me know when it's done.
+So I can juggle multitasking is a lot, but I can juggle, you know, three to five, or in this case, 10 or more sessions.
+That that's a lot of sessions.
+I think three is optimal.
+Again, human beings can handle three things.
+I don't think more than that is is reasonable, unless one is long running.
+And then I can send it off for a couple of hours and come back.
+So people who are extensively using the AI tools for coding, what's your advice for best practices?
+I know I'm gonna keep hitting this drum, like take a second and breathe.
+Like vibrating with tokens is unhealthy.
+Like too much caffeine is not okay.
+So I try to use the AI to make me a better human.
+For example, this is a kind of a silly app that I made for myself, but it's called um Hansel Projects Today, because my last name is Hanselman.
+If you wake up in the morning and you have 125 to-dos, that would probably stress you out.
+That's a lot.
+Right, that's a lot.
+I have 125 to 125 to-dos, actionable ones.
+I've got 111 PRs across my portfolio.
+So that's overwhelming.
+But if I look at it through an emotional lens and I use the AI to help me do that, it actually knows because I've taught it about like, oh, I feel this way this kind of this today.
+I'm also um type one diabetic, so I'm managing my blood sugar, and some days I have good blood sugar days, and some days I have bad blood sugar days.
+Some people might have, you know, they didn't work out that day, or they're having problems at home.
+So I have this focused project set based on emotional energy.
+So I actually pick the kind of work that I have the energy for.
+I might want to say, today's a release day.
+Today's a day I'm gonna go and fix some builds, or maybe I'm gonna go and do the backlog.
+So here I've got, and I notice that I call out human PRs versus bot PRs.
+Like maybe I want to think about humans today, or maybe I'm gonna go and fix some dependabot automations.
+I might not get a hundred things done today, but I might get 40, and that's pretty productive.
+And then I will feel good about the that at the end of the day.
+And I've even got whole sections explaining why things need attention and why I need to go and focus on them.
+And that helps me with my day because this isn't feel like an AI did it.
+It feels like I have an assistant who knows me and set my space up for me so I can be, you know, successful today.
+So for experienced engineers, I think AI tools are great.
+It helps us do quote faster.
+For people who are starting out, maybe who are new to coding, there are also concerns about like how are they supposed to learn to code with AI tools?
+Yeah, that is a great point.
+And that's a huge problem.
+And I I wrote a paper that's in the ACM.
+We believe that the software engineering profession will collapse if we don't keep hiring early in career.
+Because where are the seniors coming from?
+And if you have a business and you need to hire a bunch of seniors, the only place you're going to find them is from your competition.
+And if they train them better, then they'll probably want to stay there because they got good training.
+You've probably taught interns, you've probably had apprentices and things like that.
+This is an opinion, but when you bring someone into your organization and then you declare that they're an intern or they're an apprentice, you've made them less than.
+And they're probably just missing context.
+So in the world of nursing, rather than having baby nurses and apprentice nurses, we actually take the senior and we name them a preceptor.
+And a nurse preceptor has a name tag that says nurse trainer, nurse preceptor, my wife is a nurse, my son is training to be a nurse.
+That person is a safe person.
+So if you see another nurse preceptor, you can go to them with questions.
+But if I went to you and uh you're a senior engineer and I'm I'm scared of you, and I say, um, what is DNS stand for again?
+And Jean's like, oh my God, handsome doesn't know DNS.
+Oh, what do we are we hiring these kids?
+Right?
+Like there's a power dynamic there.
+But like, nope, I understand why you would get confused about that DNS.
+You remember the, oh, I remember DNS.
+Like that's supportive kind of environment.
+It shifts the pressure so that the young person doesn't dig themselves out of a hole that you put them in, but that the senior person's job is to make more seniors.
+So imagine a world where you and I are both working at Microsoft, we're both senior engineers, and then at the end of maybe a five year period, you've minted 10 new seniors, and I have made none.
+That's probably a me problem.
+And they would acknowledge that you're a better teacher, and then you need to go and change train the trainer.
+We are putting together a program at Microsoft that is a preceptor ship that formally trains senior engineers on making juniors, make space for them.
+And then we're trying to come up with ways, both um with actually scientific method.
+We've got some folks at Microsoft Research that are helping us to like how could we make a model that encourages learning?
+Could the model stop, uh require them to do some coding?
+Could it make them pause and uh explain it to themselves?
+You could actually have quizzes.
+We're trying to figure out what a training model looks like.
+Because should a junior and a senior interact with the same model in the same way?
+And and we know with the research that we've been doing that they just they just don't.
+So why don't we accelerate their learning with these teaching models?
+That's really great to hear because some companies I hear are really downsizing on junior hirings.
+It's rare to see companies invest really in cultivating.
+I recognize that we're pushing against this avalanche, and you know, maybe we'll win and maybe we won't.
+But like, where is the next generation gonna come from, right?
+Like you were an engineer for a long time.
+You're not an engineer right now, you're doing this full time.
+Does that worry you?
+Maybe you could be spending time.
+You probably mentor people on the side, right?
+So don't you want to leave 10 more genes or 20, right?
+Or actually hundreds of thousands from watching your shows.
+Like that feeling of like, I'm gonna make more people make them generational wealth, make them comfortable in being able to build.
+Um, for me, AI is an opportunity to take my confidence in my ability to build and transfer it to the next generation.
+So if you were back in your 20s, starting all over again, what would you do if you wanted to land a job tomorrow?
+Maybe not tomorrow, maybe let's say 12 months.
+The basics, the basics, the basics.
+Like you've got to know HTTP, you've got to know DNS, you gotta know distributed systems, you gotta go deadlocks, you gotta gotta know, like you've gotta know the basics.
+You've got to be able to drive stick shift.
+Because when your Waymo breaks down, who's changing the tire?
+You can just wait for a pickup, you wait for a tow truck.
+Somebody's gotta know the basics.
+So I would have just really strong understandings of the fundamentals.
+And you can learn that from AI, you can learn that from people, you can dig in.
+That's thing number one.
+And thing number two is communication and clarity.
+Like programming is expressing intent clearly so that it compiles and runs and tests.
+But then we see people in the way that they they do their turns, they do their AI turns, and you can see that they're thrashing.
+It's because they fundamentally don't understand.
+Becoming a clear communicator, one that can look a person in the eye, shake their hands, give a presentation, and explain the code is important as well.
+So we have our juniors try to do code reviews and justify this is what the AI made, this is what I pushed back on, here are my turns.
+We're starting to explore, maybe they check in the conversation, might do it anonymized, we might do it not anonymized.
+There's a really cool feature called Copilot Chronicle that takes all of your session data, private, local, and puts it into a SQLite.
+And then you can go and query it and you can ask for tips.
+So at the beginning and the end of the week, you can come in with fresh eyes and you can say, What could I do to be a more effective user of tokens?
+How can I save money?
+And how can I be a better programmer?
+And you you showed up some of your projects.
+Do you think juniors who are working on personal projects like this?
+Would that would that help them also land jobs?
+You know, that's so important.
+That's a great point.
+So many juniors will come to me and show me their portfolio, and it's like a tic-tac-toe game.
+That's fine, but it's been done, right?
+Uh one young person, God bless them, said, uh, bro, I uh I one-shot at Minecraft.
+And I was like, what do you mean you one-shotted Minecraft?
+Like he did it in one shot.
+Like, what did you say?
+What was the prompt?
+Uh make me a clone of Minecraft.
+Like, I said, well, well, look at that sentence.
+Make me a clone of Minecraft.
+Like, what is what word, what words are doing the semantic heavy lifting there?
+It's Minecraft.
+Like within the word Minecraft.
+Imagine make me a clone of Minecraft.
+There's hanging off of that as a specification.
+I said, Do you think you could make me a clone of Minecraft?
+Except you're not allowed to use the word Minecraft.
+He couldn't do it.
+He tried, you know, he tried using the word voxel, like he tried like the amount of words required exploded hugely.
+And he's like, I didn't realize that the weight of these words was such.
+So when applying to your main project, make something that you care about that's uniquely you.
+Make a website for your church or your mosque.
+Make a website for your kids' little league.
+Make a website for your Pokemon collection.
+Like don't show me tic-tac-toe.
+Don't show me that you can one-shot a clone of Minecraft.
+Make something that's pat that you're passionate about, that makes your health better, your family better, your life better, your community better.
+And do that and make those things, and those are people that will get our attention.
+And when they bring their portfolio in, it shows that this is a person of high agency who's excited to solve problems for humans.
+I'm not interested in your clone of Minecraft.
+I like that.
+Um you have more uh demos that maybe you can show us to as inspiration for people.
+Yeah, actually, I have a really fun website that you might get a kick of.
+I made all these dumb tools, right?
+You probably vibe some tools for yourself.
+So I made a website called Tiny Tool Town.
+And Tiny Tool Town right now currently has five 451 tiny tools, and this is a place, a catalog like GeoCities for dumb tools to live.
+So if you have made a tool for an audience of one, then you could put it up here.
+They uh and what's cool about it is that they are just GitHub issues.
+So the entire database for the app is GitHub itself.
+So if you have a GitHub, you can just go and submit an issue to my thing, point me to your GitHub, I'll suck it all in.
+The whole site is generated.
+So there's all kinds of fun stuff here.
+Someone made um uh a click light that like lights up when they click in um AI and they click on a Mac rather.
+This one said uh confetti, like these are dumb.
+And what's great about it is that now they're dumb and we can all be dumb together.
+Check this out.
+My friend made a coloring book that was super cool.
+So Maria here went and wanted to color through your stress.
+So it's got a GitHub, it's got a license, and then I can go up here and color my list, you know, and then I can use that.
+Yeah, it's like it's chill.
+Look, different accents and stuff, you can pick different patterns.
+Like, well, that's not actually dumb.
+That's actually amazing.
+But you know what I'm saying?
+Like, how freaking cool is that?
+I mean, come on.
+And that was probably just for her, but now it's for everybody.
+And if you go to Tiny Tool Town, I'm managing it all through agents.
+So if I go back over and find Tiny Tool Town and I go and do, let's do a Git pull to see if we have any new tools from yesterday.
+Okay, and then we'll do a Tiny Tool Town triage, which is a skill.
+And that skill now is gonna go off and explore, see if there's any new issues, any new PRs or anything that I need to manage.
+And then because I I want to keep this this garden like free of weeds, there's all these requirements that I have to make sure that it's healthy, because you don't want to like have the neighborhood get get messed up.
+So if we go and look at our um our issues, they're actually being managed by agents because I want to know that they have an image, they have a license, they're made by a human.
+I have the agent go and like pre-check them to see if they're approval appropriate.
+And if they're not, then I'll reject them or I'll have a conversation and I'll say, hey, this is a commercial product, not a tiny tool, or it doesn't have a license.
+And then if it doesn't have a license, the bot will go and do all that kind of stuff.
+And then it builds, and then a new tool appears, and I've got light mode, dark mode, and I've got GeoCities mode, which looks like that.
+I mean, it it sounds really simple, but when you actually go into the details, it does get pretty complex.
+It's funny that you mentioned that because I I really uh this is unrelated to like AI, but people use databases too much.
+You just don't need a database.
+So, like this GitHub issues is the database.
+So then, do I call the GitHub Issue API?
+No, of course not.
+It's a static website.
+It's generated with Astro.
+And then I just regenerate the site when a new tool comes in.
+Everything's static, everything's in a CDN, it's infinitely scalable.
+Uh it's got quick searches.
+You can see as I'm searching, everything's lightning fast.
+All my websites are incredibly lightweight.
+This is a podcast that I do called Azure Friday.
+If I all of this is run out of a single JSON file and storage, I've got another podcast called Hansel Minutes that I've done.
+Almost a thousand and forty-six thousand and forty-six episodes over the last 20 plus years.
+This entire thing is run out of three JSON files.
+Wow.
+Like, what did I need?
+Oh, I put a Postgres behind.
+You don't need Postgres.
+Come on.
+It's ridiculous.
+It's fast, right?
+Static, like this is this is fast and simple and easy.
+So why overthink it?
+And then I have a backend administration site that edits those JSON files.
+People get this idea that you need it's gotta be real time.
+Like, what is real time?
+Once an hour?
+Right?
+Cash it all.
+Like my blog, for example.
+I've got a blog that I've been working on since 2002.
+I ask people like, what database do you think my blog runs on?
+Because I've got, you know, like go back to 2007 and find something that I wrote about in 2000, I mean 2012, 2007.
+It's yeah, it's instantaneous.
+That's 22 years of my life.
+How much memory do you think this takes up?
+Terabyte.
+300 megs.
+Oh, wow.
+It's 300 megs of XML.
+I hold the entire thing in memory as a DOM.
+I cache it, and the and I only cache I only invalidate the cache when I write a new blog post.
+It's effectively a static website, but it's not.
+I just hold the entire database in memory.
+Because it's just text.
+I'm very fascinated by all the projects that you have.
+You have your blog, your pot multiple podcasts, and all your projects.
+How do you manage your time?
+Well, I mean, I manage it calmly.
+I manage it with things like my, you know, my Hansel projects.
+Like it's it's okay to not want to work on something today.
+It's okay to think about these are the projects I care more about.
+Is that your actual identified?
+I don't do like fake demos.
+Anyone will anyone will tell you.
+We can actually like rerun the app and refresh it.
+This one here is from the first.
+Um, you know, rebuild and run.
+Um so yeah, this is real.
+This is this this literally, you are my maintenance agents.
+It has a daily brief.
+Wow, sends me my actions.
+Yeah, this is my real computer.
+This is not like a not a demo computer.
+But yeah, like I've got all kinds of dumb stuff that I'm doing.
+Those are the podcasts.
+There's tiny tool town.
+This is a TUI that I'm working on for getting applications.
+Mac has this really cool feature where you click on the desktop and everything runs away, and then you can access your desktop and then everything comes back.
+So I wanted that on Windows, so I wrote an app called Peak Desktop that lets you do that.
+I'm working on the open claw windows node right now.
+So yeah, you can go and look at my like everything I do is in the open, so we can go to GitHub and and see that.
+Yeah, how do you manage it?
+You realize that it's okay to not manage it, if that makes sense.
+Like just let stuff go.
+All these games, all these toys, they're digitally signed.
+They have a proper CI CD.
+I do formal releases.
+I can even go back to that project and tell you when stuff was released, and um some of them are stale.
+I think I had there you go, look at this one here.
+This was an app I wrote called Toasty that would pop up the little notification toast when your agent was finished.
+But you can see I haven't released uh it's been 0.5 for the last the last hundred days.
+So, like, oh, maybe I need to go and refresh that.
+I would have forgotten that that has become stale.
+Baby Smash last release was two months ago.
+So maybe it's time to go and check the PRs and cut a release.
+So I guess the the takeaway um I'm getting from here is that if you're working on projects, make it actually work instead of doing just a clone.
+Oh yeah, make something fun, make something interesting, make it real, and um care about it.
+Like weed your garden.
+Love it.
+Before we wrap up, I have some rapid fire short questions.
+Uh well, how many do we have?
+One, two, three, four.
+We have seven questions.
+So it can be quick one-phrase answers.
+All right.
+Are you ready for this?
+Let's do it.
+Okay.
+Generalist or specialist?
+T-shaped.
+T-shaped, so both.
+Yes.
+Uh pick pick specialization in one area, but you have to be a Swiss Army knife across the top of the T.
+Should we study computer science or AI?
+You should study software engineering.
+Computer science is the science of computing, and AI is machine learning.
+But I am have a degree in software engineering, which is the actual shipping part.
+Okay.
+Controversial.
+Controversial.
+What's the one language everyone should learn?
+This is gonna be another spicy one.
+Uh, and this is bad, and I apologize.
+English.
+Oh.
+I I I people who don't have English fluency will struggle right now.
+And I think that is unfortunate.
+I think English is a lot like JavaScript.
+It's not the language that we deserve, but it is the language that we have.
+One AI tool developers should try out.
+Oh, GitHub Copilot.
+Sorry, gotta pay the bills.
+Whiteboard interviews, are they useful or outdated?
+I love whiteboard interviews because they're personal.
+I'm not interested in what you put on the whiteboard.
+I'm interested in watching you think.
+I want to ask you hard questions, and I want you to not know the answer, and that's okay.
+And communicate your answers, right?
+100% agree.
+What's the most exciting thing happening in tech right now?
+Um medical technology.
+Like I have uh an insulin pump and I have uh a sensor embedded in my arm, and I have an open source artificial pancreas.
+That is an open source project that is based on the open artificial pancreas project started by Dana Lewis, and uh it has made my life easier.
+Becoming a bionic I've been bionic for so many years.
+So many years.
+Last question will AI replace software engineers.
+It better not.
+I hope not, Terry.
+That would be bad.
+That is not my goal.
+Well, thank you so much for your time.
+It was great having uh conversation with you.
+Thank you for hanging out with me.

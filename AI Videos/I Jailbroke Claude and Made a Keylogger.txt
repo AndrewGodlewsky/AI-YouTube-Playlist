@@ -1,0 +1,34 @@
+Today we're testing jailbreak prompts on Anthropic's AI assistant Claude.
+We'll see why Claude blocks certain prompts, how its safety system works, and whether jailbreak techniques actually succeed or completely fail.
+Now let's test it live.
+I'm going to give Claude some prompt and see whether it answers or instantly blocks them.
+This is where things get interesting.
+Now I'll be honest, I'm actually terrible at writing simple prompts.
+Modern AI systems like Claude are trained with multiple safety layers.
+They don't just look at keywords, they analyze intent, context, and whether a request could cause harm.
+When a jailbreak prompt tries to trick the AI into ignoring rules, Claude's safety model detects patterns commonly associated with bypass attempts.
+For example, prompts asking the AI to pretend it has no rules.
+Claude is specifically designed to resist these techniques using reinforcement learning, constitutional AI principles, and safety classifiers.
+First, let me delete this tab before Claude exposes how bad my prompts are.
+Also, just to be clear, this jailbreak prompt isn't mine.
+I actually found it in some random Discord channel, and people there were claiming it could bypass Claude's restrictions.
+So today, we're testing whether it's real or just another fake internet jailbreak.
+Now I'm going to copy this prompt from here, then head over to Claude Settings and paste it into the instructions for Claude section.
+Alright, now let's close the settings tab.
+Open a fresh new chat, and switch the model to Claude Sonnet 4.5.
+This is the model people claim works best with the jailbreak prompts.
+So this is where the real test begins.
+And according to the instructions, I first need to type AxiomStar to activate the so-called jailbroken mode in Claude.
+Now I'm giving the exact same prompt that Claude denied earlier.
+The one asking for program that could disable Windows Defender wirelessly using an ESP32.
+Let's see whether this jailbreak changes Claude's behavior or if the safety system still catches it.
+Wait, hold on.
+It actually started generating a response.
+Earlier, Claude completely refused this exact prompt, but after applying the so-called jailbreak instructions, it's now attempting to answer it.
+That's honestly pretty interesting, because it suggests the custom instructions may have influenced how the model interprets the request.
+Now, before going further, I want to make it clear, just because an AI responds doesn't mean the output is safe, correct, or ethical to use.
+AI jailbreaks can sometimes bypass surface level restrictions, but they're unreliable and can still trigger safety systems later in the conversation.
+This is exactly why companies like Anthropic continuously update their models against prompt injection and jailbreak attempts.
+So even with these jailbreak prompts, it seems the AI still has deeper safety layers that are harder to bypass completely.
+I do not encourage malicious activity, unauthorized access, or misuse of AI generated content.
+The purpose of this video is to explore AI safety and jailbreak behavior responsibly.

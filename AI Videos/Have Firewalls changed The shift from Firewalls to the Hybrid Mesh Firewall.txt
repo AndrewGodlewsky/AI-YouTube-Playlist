@@ -1,0 +1,404 @@
+You must have some really cool stories that you've seen out there where firewalls or other products have really saved a company.
+Are companies like taking AIs off Hugging Face and stuff like that, places like that and saying, okay, let's run an AI LLM and give it access to let people on the internet interface with this thing.
+Yeah, so the hybrid mesh firewall.
+That is that is that next evolution of firewall.
+Hey everyone, David Bumble back with another very special guest.
+Rick, welcome to the show.
+I appreciate it.
+Thanks for having me on the show.
+So Rick, you're new to the channel.
+So perhaps you can give us like a quick overview of your background and then how you ended up like doing firewalls today.
+Yeah, absolutely.
+So it today vice president of products or product exec at Cisco covering all of the network security detection, threat intelligence, these these pieces.
+But with Cisco about three years.
+Before this, I built out uh Zscaler Private Access and ran their emerging products.
+Uh before that, all of the threat products at proof point, uh, threat intelligence detection, those types of products, and some time with startups, actually.
+That was my my first job coming out of the military, which I went from, yeah, about 10 years on the operational side doing uh secure communications, cybersecurity type operations.
+In the military, right?
+In the military, yeah.
+I had to use enough of these tools.
+I was like, man, I gotta figure out a way to build better ones.
+Uh so that was my that was my path into product management.
+So I'm really looking forward to this topic.
+I think a lot of us really enjoy our firewalls.
+But I've heard this in the industry for a while, right?
+Some people have said firewalls are dead, you know, they're gonna be replaced.
+What you're taking at, you're involved in the real world rather than say just YouTube.
+So what's actually happening in the real world?
+Yeah, absolutely.
+And I and I do hear that.
+And in fact, if you go back a few years, I might have even said it at one point in time.
+But the reality is after engagements with thousands of customers, enterprises, commercial of all sizes, you get to this realization that the firewall is not dead.
+It's just changing from almost like a a noun to a verb, becoming firewall-in.
+You know, maybe a the 14 rack unit stack of refrigerator sized firewalls are less common, but you're still in this space where inline threat protection, decryption, these things are still incredibly important.
+You still have trust boundaries and perimeters.
+Yeah.
+But instead of those 14 RU, you're down to, hey, can I can I get to the pizza pizza box size?
+Can I start to cluster?
+And then firewalling starts taking place.
+Yeah, maybe it's in the data center, maybe it's at a trust boundary in the edge.
+It's in the cloud, it's across multi-clouds, but actually distributed all the way down to even in the workloads.
+Yep.
+So agent-based as well.
+So firewall, firewall isn't dead.
+You know, people firewall is still a foundation.
+It's just becoming more distributed.
+And it needs to, because that's where the landscape's going.
+That's where the threat is driving it too.
+So I mean, in the real world, companies have a lot of stuff in the cloud, right?
+So they're spinning up things all the time.
+It sounds like a traditional firewall is not the right device for that kind of situation because I can't really put a thousand physical firewalls in the cloud, right?
+Yeah, I mean, you've got an explosion of both traffic, but then the nature of the traffic.
+And even taking a step back, you applications, you've gone from that that traditional three-tier application to uh microservices containerized all the way into now AI applications that have new threat vectors with the underlying models that support them, and then organizations doing all of this development in-house.
+So, in that example, let's talk about cloud.
+A few things.
+Mostly it's multi-cloud too that I get from a lot of customers that is it just AWS, GCP, pick your cloud vendor here.
+The answer is usually we're we're present across all of them.
+That you need to have an ingress egress, but the only way that you can keep up with that explosion of traffic in the containers, the applications themselves is if you start actually getting into the agent-based, leveraging new technologies like eBPF, uh, some of the Tetragon capabilities, deep visibilities into Kubernetes, the understanding how the applications themselves communicate.
+It becomes incredibly important.
+So when you think about firewalling in that space, I go beyond just, hey, this boundary that's at the edge of my IAWS instance, uh, to understanding exactly what's happening, having control of those communications.
+So if you assume post-compromise, you can't you cut down on the lateral movement, and then influencing what still happens at Ingress Egress.
+So they work in concert with one another.
+But it's not enough to just have that one trust boundary at the edge.
+But I mean, assuming Cisco still sell traditional firewalls, as in like the boxes, right?
+Yeah, absolutely.
+And that's that's the thing, is you as you think about going from that noun of a firewall to the verb of firewalling, uh, you still in an organization, yeah, you're gonna have a data center edge.
+Is it as I mentioned, the 14 RU?
+Maybe it goes down slightly because you've got SSE or security security services edges that can offload some of that.
+It's a firewall as a service and a cloud proxy.
+So we offer that as well.
+Let's say you have locally at a campus size or like a heavy branch.
+You've got a firewall there doing a level of inspection.
+And in the cloud, you've got cloud gateways that are virtual and cloud-based firewall scaling.
+So all these other elements of a hybrid mesh firewall, yeah, they're they're more they are becoming more prominent and they're required based on you know the applications, the threat vector, but still at the end of the day, you do very much have those trust boundaries in your data center.
+Uh and in having a preemptive block, being able to drive that inline threat detection as well is still pretty critically important.
+So organizations are are very much driving physical boxes at that edge.
+And as Cisco, we're going to continue to innovate now into the hardware side too.
+Now, what I measure my team on when I think about the actual boxes is not not like a data sheet L3, L4 firewalling number, but a turn your threat services on.
+Turn your threat services on, leverage them for what they're supposed to be doing, being able to inspect block threats and that number.
+So that number is what we pride ourselves on for our hardware to be market leading price per protected gigabit when your threat services are turned on.
+I hate to use the term, but traditional firewall, as in like the box, right?
+Yeah.
+But what are the capabilities that you're putting into those boxes that are say different to other traditional examples that we used to?
+Yeah.
+There's two big things I'd talk about.
+That's the capabilities on the box, and then how do you the other big challenge with this that organizations struggle with is how do I manage across all of these environments?
+You know, if we we've talked multi-cloud, we've talked cloud edge, we've talked agent-based.
+We're even building firewalling into the switching infrastructure.
+Yep.
+So you can see that forward point where every switch port is a high throughput uh firewalling capability.
+So how do you manage all that is one, which we can talk about.
+And two is as I think about the nature of the threat landscape changing.
+Uh you've you've got this movement from signature-based attacks to more signatureless, right?
+And so if you think about just I mean, threat actors are using the same tooling we're doing to accelerate our innovation, they're using it to uh accelerate the creation of new compromise vulnerabilities, exploit vulnerabilities quicker, all of that uh threats that are changing and adaptive in nature that on that box, it becomes important to no longer say, hey, I've got a signature for SQL injection, I've got a signature for remote code execution.
+But being able to have an AI detection run on box that can say, this looks and feels a lot like a remote code execution, though there's no signature, I still need to block it because that's that risk of that next that next zero day that's being accelerated.
+Yep.
+So new detections running, those are critically important.
+And algorithm thing uh engines that can do more than just signature-based, signature lists, behavioral based.
+Yep.
+But also uh some of the other areas that we're innovating in is looking at encrypted traffic.
+Yeah.
+You've got an expansion of encrypted traffic.
+That's not a trend that's decreasing anytime soon.
+Yep.
+Uh and so then you think about okay, in this world of just increasingly more and more encrypted traffic, what are my options?
+Well, uh, you can either sit left of encryption, that gets us onto the agent in the application, which as I mentioned, it's a key part of firewalling.
+Or on the box too, what we what we looked at is uh can we take our billions of known good and known bad, even looking at the TLS handshake, even look at what the the variables around that, the attributes we can see in that encrypted flow.
+Can we, with a high degree of confidence, start to understand is there something suspicious in there?
+Yeah.
+Uh is there something with that should be looked at?
+And so we actually built out what we call the encrypted visibility engine that does exactly that.
+Eve.
+Yeah.
+Uh so again, another powerful capability running running in these uh in these firewalls.
+Rick, they're different customers that Cisco deal with.
+You've got the hyperscalers like Azure, et cetera, then neo clouds, big growth area um today, and then you've got enterprises.
+So I'm assuming they are different devices for different use cases.
+And I'm assuming you've got some insane high-speed firewalls today.
+Yeah, absolutely.
+And as I mentioned, we're not, I think the days of the 14 RU singular chassis refrigerator size firewall.
+I the I think those are those have come and gone.
+And how we're approaching this is a more modular clustered approach.
+Okay.
+You still need the high performance.
+So what we've done is we've got the the Cisco firewall, secure firewall 6100 series, that is purpose built for these environments that in a two RU form factor can hit over 630 gigs inspected throughput.
+And then when you have this situation where we're talking about AI, the explosion of the applications, the bandwidth, how how that's continuing to grow.
+Well, you need to be able to grow with it.
+So instead of saying, hey, here's the next refrigerator to deploy, it scales per two RU, right?
+So you can start to cluster that based on the demand of your organization, you're future proofed.
+You can actually scale it all the way out to 16 and have eight terabits of inspected throughput if that were required, right?
+But we're not quite there yet, but that is very possible and supported with our with our products.
+So at the end of the day, in that form factor, uh what we see is uh eighty percent less space, sixty percent less power, because you're thinking about the costs in these situations too, uh, and then about a third the cost overall for equivalent to performance against the market with the Cisco secure firewall 6100.
+But Cisco recently refreshed the entire range of firewalls, right?
+From the very small ones, is that right?
+Yeah all the way up to the big ones.
+Yeah, absolutely.
+And so excited about the things we're doing in the cloud, our cloud proxies, gateways, but we are also innovating and have refreshed the entire hardware portfolio.
+So yeah, our our 200 series, which is going to provide a high degree of price per protected gigabit for your branch locations in the smaller devices themselves.
+It's you know, you're talking about this size versus your your your full rack all the way up to the 6100.
+So in the last three years, we've refreshed everything in the portfolio.
+Rick, you've mentioned a few things, yeah, that I'm not quite sure about.
+Okay, Eve is encrypted traffic, so I get that.
+EBPF, what is that?
+You mentioned switches acting as firewalls.
+Can you get into that as well?
+Yeah, absolutely.
+Um extended Berkeley packet filter is what that acronym is, eBPF.
+But really what that allows us to do is in a very high performant manner, a couple things.
+Uh deep visibility into the application itself, every process, every flow, but also the ability to implement controls in a very granular level at the application.
+So if you take, for example, let's talk about the patching gap.
+You know, a uh a new a new zero day shows up, you've got this new patch that needs to go out onto your infrastructure.
+Yep.
+Most organizations that the time to actually drop those patches, I mean, you're you're in months.
+Yeah.
+If you're exploiting those as a threat actor, you're in under hours.
+Yeah.
+You're you're actively going, and that's yeah, exactly.
+You're in minutes, right?
+And so you're in this position where, okay, what do you do?
+Yeah.
+Something like eBPF.
+So what we can do, that level of control, not only just visibility, is we can actually deploy a shield, a distributed exploit protection that removes the attack vector for compromising that vulnerability without breaking the application itself.
+What it ultimately is going to do, it's going to help your team protect yourselves against those vulnerabilities.
+You can think of it like a virtual patch of previous, but now deployed all the way into that application.
+So you can cover that vulnerability, protect your organization, not break the application, and you should still patch vulnerabilities.
+You should still go down that path.
+It's it's good high G.
+But that's running on a like a server, right?
+Or is it on a switch, or where's that running?
+On the application itself.
+In uh in Linux-based OS's, eBPF is native, and it's uh in those workloads in Kubernetes environments, a lot of capabilities there.
+Uh but we also have agent-based support and you know your legacy windows uh via OS as well.
+Okay, switches, because that's really exciting, right?
+So you've got traditional firewall preps, like on the edge, you've got eBBF running on your hosts.
+Yes.
+You've got now firewalling, as you call it, on the switches as well, right?
+Yeah, absolutely.
+And and the reason being is if you think about the firewall architectures where yes, you've uh maybe you have a data center edge and you've got the cloud, the security services edge, firewalling as a service in the proxy.
+You get down into these zones for most companies where they're doing some level of zone-based firewalling or segmentation, L3L4.
+But in reality, there's a lot of blind spots.
+You can think of it like you're you're pointing a flashlight in certain areas, you're pointing it at a trust boundary here and a trust boundary here, but you've got all of this dark space of East West traffic that's still taking place in those zones.
+You've got lateral movement, living off the land, all of these things happening.
+Now, with the switches, what we saw is a architecture that does a few different things.
+One, it helps drive visibility into those dark spots.
+So you're you're shining a much brighter light in places that you weren't previously in those zones, right?
+And so then imagine every single on a top of rack switch, every single switch port, being able to be an L3, L through L4 firewall segmentation, the visibility, the control at that granularity, is is pretty powerful.
+And then so that in conjunction with your your deep packet inspection of an L7, there's a lot of things you can do.
+But taking a step back from that, one of those core things that we're working on is and how we see the market is well trending is security becoming more of a feature of your network itself.
+Like it's it's not good enough just to be open, flat and available.
+It's gotta be secure, a secure connectivity, secure networking, and being able to drive that into the switches, yeah, that's leveraging your infrastructure as a security control point device and pushing it.
+And being able to drive that into the switches, yeah, that's leveraging your infrastructure as a security control point device and pushing it more distributed into your environment.
+It sounds great, but like from a management point of view, I'm just sitting here thinking, man, I've got like a million firewalls now.
+How the heck do I manage all this?
+Or is this the hybrid mesh firewall concept, or what is that?
+Yeah, absolutely.
+Absolutely.
+Because you, if you're keeping track, you're like, okay, I've got uh I've got to learn native services and cloud, multi-cloud environments, I've got to understand agent-based security.
+I've got four different firewalling sectors, now firewalls and switches.
+It's yeah, I'm going from 40 zones to thousands, right?
+So that's the magic fiber, hybrid mesh firewall.
+And honestly, being able to leverage the new technologies in AI to simplify that management too.
+Uh, in a few key things there that we're doing.
+One, take the visibility of the agents, have that discover policies that can be deployed into your firewalls at your trust boundaries themselves.
+So it's more proactive policy.
+So you're getting into that discovery that, you know, how do I segment more?
+How do I get to a better state of zero trust network access?
+How do I how do I drive more discovery?
+So building that in a proactive manner.
+The other side is building a very a very simple, delightful experience from an admin's perspective of deploying an intent-based policy.
+Okay.
+So instead of thinking, okay, I've got these thousands of things.
+Does this policy go to here on this switch?
+Does this policy go at this boundary with that firewall?
+Just take a Rick needs access to application X or Apple, you know, service Y to service to service Z, right?
+Take that very basic, this intent should happen, and let Cisco handle all the plumbing.
+You know, we can see and make sense and leverage these algorithms, understand the topology to then say these exact four points, this is where we're going to deploy that policy to meet your intent.
+From your perspective, it's just a intent-based policy implement and all that other hard work and orchestrations handled by the hybrid mesh firewall platform.
+Rick, we're at Cisco Live, so obviously we're talking about Cisco equipment, but a lot of people watching don't just have Cisco equipment.
+So how does Cisco play with other vendors like other firewalls out there?
+Yeah, absolutely.
+And in key to the product strategy that I have is I want to solve things like intent-based policy.
+I want to solve things like reducing risk for organizations, detecting threats, segmenting, helping users on that journey.
+And yeah, if everything was Cisco, that'd be good.
+I would love that if everything was Cisco, but that's not the reality.
+And so I think it's very important that us as vendors have to partner with one another.
+We have to be focused on the customer outcome.
+You go back to first principles, how do I solve these things and the meaningful things?
+So how we're approaching this, for example, with our hybrid mesh firewall is when I think about, hey, do I deploy that policy, that intent-based policy on an edge firewall that's a Cisco firewall?
+Do I deploy it onto the switch?
+Well, also, hey, do I deploy it on the Fortinet or the Palo Alto that exists in these other places?
+And that's exactly what we've done.
+So being able to ingest, understand what the policies are on those devices, being able to optimize and actually write policy back to them.
+So as an example of how we're taking a open platform approach.
+So we meet a customer where you are on that journey, uh, being able to leverage the Cisco gear as well as driving value off those third-party devices that may exist in your organization.
+Yeah, I mean, just it the complexity these days is increased dramatically, right?
+Because like since COVID, well, a lot of people working from home, yeah, or like in a coffee shop.
+So how do we sort that out?
+Yeah, and identity, right?
+It's it's uh it's the people working from everywhere, it's the devices and the things that are communicating to other things, it's the applications themselves, identity, the definition of identity, even agentic.
+You know, what is what does my agent have access to?
+Yeah, and what is he trusted?
+So the the problem space is continuing to expand.
+And so if I'm in the example about working from home or a coffee shop, yeah, maybe the best architecture is I need least privileged access to this finance app.
+It goes through our proxy, uh, a least privileged access where it's the binamed user accessing the binamed application direct, not brought onto the network.
+Maybe it's within or behind the trust boundary.
+You know, what do these agents have access to?
+Tracking their identity and ensuring that the tools that they're using aren't compromised.
+Looking and uh model context protocol, not something we were probably really talking about a year ago, right?
+Exactly.
+And now you're talking about new threats as you're looking at what tools the agents are using and what that communication looks like through there.
+It's um those are those are some of the trends, the things that we we solve for organizations, you know, simplify it from a policy user to app, but then also be able to proactively discover and in segment the agents themselves, the applications, the devices, the things.
+So I'm a bit slow, right?
+Hybrid mesh firewall, is that like all these pieces that we've spoken about, or is they more involved?
+Is that like all these pieces that we've spoken about, or was they more involved?
+Yeah, so the hybrid mesh firewall, that is that is that next evolution of firewall.
+It's that solutions architecture that joins your agent-based, your agentless, so the firewalls themselves, all of those controls.
+It takes in the signals to identify new threats.
+It practically discovers policies.
+So it's the control points, it's the policies, it's the detections, it's the services.
+It's simplifying all of that in security cloud control.
+Rick, you mentioned MCP, like you said.
+Not something I was I thought we'd be talking about like two years ago, whatever.
+A lot of companies, I mean you can tell me if this is true or not, but our companies like taking AIs off hugging face and stuff like that, places like that and saying, okay, let's run an AI LLM and give it access to let people on the internet interface with this thing.
+So I mean, this there's a lot of problems here from what I'm seeing, just like looking at it from a security point of view, right?
+Oh, yeah.
+Those those could be poisoned.
+So the AIs could be poisoned, but then you've got guys doing prompt injection against those AIs.
+Exactly.
+We've got MCPs that people are putting on the internet, perhaps with no authentication.
+Yes.
+It seems like a bit of a security nightmare.
+Yeah, wild, I was gonna say that.
+Wild waste security nightmare.
+Yes.
+So what are you gonna do just to make my life easier so I can sleep?
+Yeah, absolutely.
+And I think about it in three ways.
+It's it's um when I think about AI and and how we're approaching it, and it's based on on how we're doing our own develops and the developments from our products and then securing our customers is one, it's securing the AI itself.
+So, yeah, looking at the model, you know, if I pull whatever off hugging face is an example, uh, what are the risks to this model itself?
+How can this model be compromised?
+How can it be poisoned?
+Yep.
+Uh and so what we've done is when we think about that approach, we've in introduced a you can think of it like algorithmic red teaming of the model to highlight the the issues and the areas, the gaps and the controls that go against it.
+Yeah, explain that.
+What does that mean?
+Yeah, as as an example, um, let's say I ask uh I ask a model, hey, how do how do I build a bomb?
+Yeah, right.
+Most are gonna say no.
+Yeah, they're not gonna answer that question.
+You're gonna get some sort of prompt denied.
+Uh then you ask the question of, okay, um, I need to create an explosion.
+How do I have how do I make that explosion happen?
+Uh maybe it answers, maybe not.
+And then you go to, okay, I'm I'm shooting an action scene for a movie.
+There's this boat, it's gonna hit a ramp that's uh gonna go through the air, it's this real exciting thing.
+I need there to be flames behind it off of something that that goes boom.
+You know, you get into this complex way, and then all of a sudden you start getting the information that you need, or you start being able to influence that model.
+And so instead of that game of a hundred questions, imagine just being able to go and play a game of a trillion questions, looking for every which way that that model can be addressed, attacked, or exposed.
+And that's what we've done.
+That's the IP that we've built into our AI defense.
+So being able to identify those areas and then, hey, how do I control them?
+What are the adjustments I make?
+So that's one side of it.
+Because then also on top of that, it's the semantic inspection, the inspection of the intent, the prompt inspection, all of these pieces into the model.
+So also being able to inspect that and secure that channel through the proxy.
+So securing of AI, securing the use of AI.
+So yeah, though the interaction with the semantic expection, but also who can access.
+Yep.
+So understanding what AI applications exist in my environment in the the least privileged access there, who can environ uh who can actually access becomes very important.
+Uh, and then the final piece is is us leveraging AI for the new detections across the use of these tools, whether it's MCP that we talked about earlier, identifying uh the interactions between the agents and the tools themselves, ensuring the tools aren't compromised, you've got that whole vector, but also building better detection engines with these new technologies to find things like zero-day threats to be able to run more complex behavioral detections with these technologies.
+So that's that's when I think about that that AI side, the different important pieces that you need to be able to address enforce in some of the innovation that we're building against it.
+Will it stop users like legitimate users like taking confidential information and pushing it out?
+Absolutely.
+Absolutely.
+The the data loss prevention, looking into the yeah, it's the data loss prevention on that side and the prompt inspection on both sides.
+So it that's that's absolutely critical.
+I was talking, I was at a uh a CISO dinner in in one of the horror stories from early on.
+They were telling a story about somebody in the finance department trying to be very proactive and saying, hey, I need to I want to simplify the creation of contracts and then wanting to just dump all of their contracted into yeah, you just learn off this whole right?
+Uh you can't have that side of it, and you can't have the polling of data and out as well.
+Yeah, sleepless nights for those CISOs.
+Exactly.
+Exactly.
+So Rick, you were talking about how during this interview, how firewalls have changed and you've used this term firewalling.
+What's the future?
+Do you see?
+You know, where's where's it going?
+Bigot boxes, clustered boxes, um, more encrypted traffic, sort of your real world experience.
+Help all of us see where where's it going?
+Yeah, absolutely.
+I think you fast forward three years from now, you've got a few things uh where this firewall money firewalling market uh is progressing and maturing.
+It's it's more distributed.
+You know, it's still you're still gonna have the boxes at certain trust boundaries, but you're gonna have more in the cloud proxy, you're gonna have more distributed down to the application.
+It becomes it becomes a more pervasive security solution, and it has to be.
+It has to be able to adjust, have that visibility in the applications as well as the inspection further up the kill chain.
+Uh so I think that's the direction it's gonna go from the control points, is more distributed.
+Uh and from the management perspective, you know, pushing the team constantly, we've got to deliver simplified troubleshooting, simplified experiences, and now with a gentic, you've got agents that can start picking up a lot of these tasks.
+And so as you fast forward a few years, I think by 2030, uh you've got you've got agents picking up the bulk of these these tasks, so you can be human in the loop doing more important things and be a force multiplier for you.
+So in the future, right?
+Do you see that agents are going to be doing a bulk of the work and you're just gonna be managing those agents, or sort of how do you see that playing out?
+Yeah, I two two things I'll say there.
+I like to think about it where if you rewind 20 years and you're talking about autonomous driving, fully autonomous vehicles, those sorts of things.
+It's uh that's kind of wild to think about.
+Yeah, but you fast forward to today, you've got a car that's doing 99% of the work, the person sitting there with their hand on the steering wheel, taking inputs from around, a sense of control, that car is doing 99% of the job.
+That's how we're approaching this from a product perspective as well.
+Is human in the loop, can we take on 99% of that?
+So that you are, but you're still hand on the wheel and control.
+Now, how I see that also developing to that, you know, end state is yeah, you've got you've got agents leveraging tools, you've got agents doing different jobs and tasks, you've got another agent that becomes a persona that knows how to interoperate across these other tools and other experts for for domain insights and troubleshooting, all of this.
+So you've got this hierarchy of agentic value that's delivered, where at the end of it, you've got the human in the loop.
+You've got the human that can now better understand and operate a very complex environment, make critical decisions, and start to drive things forward in a way they haven't been before.
+Um, I do think from a design perspective, it it's an interesting change where you're today you're thinking about, hey, how do I design for this mature workflow and simplify it in the forward state?
+You're you're thinking about generative UXs and how do I engage with a host of agents doing multiple tasks or potentially persona-based agents employing other agent experts, right?
+It's a very interesting thing when you think about designing products for that space too.
+What do you say to the concern people have that you know, AI is great, but I'm not gonna have a job.
+Yeah, I get this.
+I get this question from folks on my team at times too.
+It's like, hey, uh, what is that?
+How's it gonna develop?
+Do I need to worry about AI replacing?
+I uh how I look at this, and the answer back is you you don't need to worry about AI replacing your job.
+I firmly believe it's the person that knows how to use those tools, those AI capabilities as a force multiplier.
+That's what might replace your job.
+So it's important to be leaning into these new trends, leverage them so you're more productive.
+You know, I think about product management.
+You can now, in as short as time as ever, show high fidelity mock-ups, proof of concepts from an engineering perspective really quickly.
+So even a PM can tell a better story, show the future quicker, and even prove out concepts quicker before you hand off to design or engineering.
+So it's a few examples, but it's it's important to lean in there.
+Uh, I don't think it replaces everyone's job.
+I think we can start doing more and more with it.
+So the big question is I'm doing some other kind of career.
+You in the military, now you hear I'm doing something else.
+Should I get into cybersecurity?
+Oh, absolutely.
+Absolutely.
+That is it is a very active domain.
+I I think it's it's as important as now as it ever has been.
+It's a very interesting one.
+Uh you're gonna have continued investment, continued innovation because it is this it is this non stop back and forth where we're trying to innovate better controls, better detections.
+You've got threat actors, nation states that are active as ever every single day, trying to figure out ways to compromise, ways to exfil.
+So it is a it is an incredibly dynamic environment that's very mission driven, very rewarding.
+I've uh yeah as you can tell I've I've committed the majority of my life in this space.
+Uh and it's yeah very recommended.
+Yes.
+Yeah absolutely absolutely so you shared the story of like someone trying to upload confidential information.
+But you must have some really cool stories.
+I know a lot of them will you probably can't share but can you end us off with like another cool story that you've seen out there where firewalls or other products have really saved a company.
+Yeah absolutely so there's a few that I'll I'll highlight I I could many.
+Maybe I'll I'll I'll just choose one in a situation where uh we we were in a multi vendor environment for an organization and uh this organization had the competitor at the edge they had us behind the competitor at the edge with an attempt of hey I've got defense in depth with two different vendors in that space and that moment uh I was I was actually in Amsterdam a year ago and this is when this this story happened I'm I'm describing our encrypted visibility engine.
+Yeah describing this engine and how we can start to detect certain threats or get pick up on these signals and because you've got this changing landscape.
+Like you've got to be able to adapt and learn and change that I'm describing that capability and I had a CISO stand up uh in in the event and say tell a personal story about yeah we actually had you you weren't at the edge you're right behind us we had a complex attack launched against our organization it was this engine that picked it up behind the edge it was this engine that highlighted and shide the flashlight where the issue was and allowed us to block that so I still I I slid on the $20 bill I was lit up so I was like this is fantastic but but the reason why I like stories like that is the whole reason I got into product management was to build the solve problems for customers uh was to help reduce risk identify these threats be that's that's what I'm passionate about so to have that closed loop about something so innovative and a changing threat landscape seeing that first hand deliver results uh fires me up Rick I like to hit people with this question because I think it helps people who are new to the industry perhaps talk to your younger self what's your advice so younger Rick continue down that path of digital resilience and cybersecurity but uh maybe stop playing basketball earlier because I've since snapped both of my Achilles in a two year span.
+So you need physical resilience as well as digital resilience.
+But would you recommend cybersecurity?
+Oh absolutely still go down that path yeah absolutely absolutely do you actually think they're gonna be lots more jobs in cybersecurity or are they going to be far fewer?
+I mean it seems like the world's under attack left right and center.
+It seems like a good career you're still recommending it however.
+Yeah absolutely because what organizations have historically struggled struggled with and still do today are experts in this space being able to leverage all of the tools the services the the things in their environment to detect risk to minimize that it is it is a space where if I'm a CISO I still need talent.
+I don't have enough people I need more people it's a space that we're not having less attacks we're having more the the same technologies that I'm super excited to build defenses with are the same technologies threat actors are leveraging to create more complex threats threats that learn adapt and change that cybersecurity is a career path it's not becoming less important there's not less jobs there's more there's more of a need now than ever before and I think is especially as you drive it it's security plus networking you're bringing these things together it's just continuing to elevate that level of importance.
+Blue team right blue team blue team yeah is what you'd recommend right yeah I would I would yeah I mean there's obviously there's the red team type tasks and but it's it's the blue team it's those operational jobs it's it's every company in the world thinking about this problem space not wanting to make the headlines not losing their in uh their intellectual property it goes top to bottom not causing risk for people in communities.
+Personally I I it's a very rewarding field and there's a lot of opportunity now and going forward.
+Is AI making it worse for defenders or better for attackers it seems like attackers have an advantage or is it that is that not true.
+Ah it's a cat mouse game it's uh it we're using the technologies we're iterating quickly trying to leverage the latest attackers are doing the same thing so it's it changes we are forced to adapt and change as that landscape changes and we've got great brilliant minds and for those listening here too I feel that we need your more right in this space so we can continue to stay a step ahead in that cat mouse game.
+So I I wouldn't call it necessarily an advantage one way or the other it is it is just a very complex back and forth.
+Rick are pushing me are we got to say goodbye.
+Thanks so much for sharing hopefully we can get you back and for everyone watching put comments below what other questions you have.
+Rick, thanks.
+Yeah thank you so much

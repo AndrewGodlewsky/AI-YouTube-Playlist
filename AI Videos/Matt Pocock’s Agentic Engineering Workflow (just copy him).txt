@@ -1,0 +1,752 @@
+Everyone's obsessed with the uh model and I think they should be more interested in the harness.
+What you can do to get the most out of the harness, giving it the right prompts, giving it the right skills to work with, and improving the environment in which the model runs.
+As I sort of said with Fable, like I the model is useful, but I think the harness has an equal amount of work and you have much more control of the harness than you do the model.
+People are focused on the wrong thing.
+They're looking at the big, shiny new thing.
+When in fact, just focus on the stuff that's been working for 30, 40 years, you know.
+And it really does work.
+Like people ask me all the time, how do you optimize for tokens better?
+Have a code base that's easier to make changes in.
+Right, Matt.
+So what's gonna be the main difference between people who use AI to get insanely ahead and the majority of people who only get a small boost from it?
+So in his book, uh Philosophy of Software Design, John Austerhout talks about the difference between tactical and strategic programming.
+So I find this distinction so useful when thinking about AI because tactical programming is all about the on-the-ground day-to-day stuff, the actual writing of the code, the actual messing about with the syntax, figuring out bugs as they come up, and actually creating the code, creating the commits.
+Strategic programming is winning the war, not the battle.
+It's longer term thinking, it's the general sitting right at the top.
+How does the code base need to look?
+What um strategies can I use to improve our velocity?
+And for me, strategic programming has always been the most interesting, the most exciting.
+That's how I was thinking, even when I was a junior, how can we increase our velocity?
+How can we do more with less?
+And AI is basically eaten tactical programming.
+It's gone, right?
+It's all gone.
+So AI is just better at doing tactical programming than you are because it can do it for cheaper, right?
+And so you need to be great at strategic programming in order to get the most out of this infinite fleet of tactical programmers that you now have access to.
+So does that mean knowing how to orchestrate these agents plus some like fundamentals of software design, code-based architecture?
+Like how would you break that down into like these specific skills that people can learn?
+Yeah, great question.
+So strategic programming really hasn't changed in AI, right?
+AI is just um all we're doing is instead of delegating to junior or mid-level programmers, we're delegating to AI instead.
+So the things that you need to do good delegation are still the same.
+You need to design the hard parts up front.
+You need to make sure those tasks are really, really well scoped.
+You need to be thinking about the interfaces between all of the modules in your code base.
+You know, you need to be thinking about test scenes and good tests.
+You need to essentially design a code base that's easy to work in and have just enough documentation that can point AI to the right places where it's gonna make those changes and make them effectively.
+I think everybody at this point agrees that the AI progress is very fast, if not speeding up.
+So I think a lot of people also miss the part of upskilling themselves, right?
+Because the like, yeah, you can pay for subscriptions, you know, you can get the latest tools, but ultimately anybody can do that, but there is still gonna be people who use these tools to massively grow their business, you know, to ship more and better software than ever before.
+And it's gonna be people who like try it a bit and you know, maybe use the free version or a cheaper model.
+So how would you advise people to start teaching themselves to be better?
+Yeah, um, people ask me all the time, like, because you know, I sell developer courses, right?
+So I'm sort of, you know, you can take my advice here with a pinch of salt, but I personally feel that my skills are a multiplier for AI, right?
+I if I'm able to oversee a code base and think about how like things should be built and just tell AI how to do it, then AI just has so much richer context to work with.
+And I think of this I mean I see this everywhere, and people uh like CTOs and like people I talk to at conferences tell me this all the time is that AI makes senior developers just ten times better.
+And it sort of doesn't make sense to hire that many juniors anymore because juniors get a little boost from AI, but seniors just get this ridiculous huge boost from it, and they can do so much more with it.
+So your skills are the ceiling on what AI can do.
+And if your skills are low, then AI is not gonna be able to go past that, you know.
+So getting good with AI is really about getting good at your domain, getting good at what um AI is going to be doing for you.
+So a better teacher can use AI to teach people better than uh a random can, you know.
+So I think skills are more important now than they used to be, because again, you just have this multiplier available to you and you can delegate more.
+So you recently shipped the new teach skill, right?
+Can you tell us more about that?
+If you've ever tried pulling search data from the web at scale, you know it's a nightmare.
+You write a scraper, it works for a week, but then the layout changes.
+Then you hit captchas, your proxies get blocked, rate limits everywhere.
+And suddenly you find yourself maintaining scraping infrastructure instead of building the actual project.
+This is where a SRUP API comes in.
+It gives you clean structured search results from Google, Bing, Yahoo, and more through a single API call.
+You sent a request and you get back a clean JSON object with exactly the data you want.
+No capture solving, no rotating proxies, no broken HTML.
+They handle all of it.
+And for AI work, this is huge.
+Say you're building an agent that needs live information.
+Just use their Google search API.
+Or maybe you're training an AI model that needs a data set.
+Their Google Images API gives you preclassified titles, URLs, and thumbnails ready to go.
+A ton of production agents already use Surp API as one of their core tools.
+And you can get started with 250 free credits, no credit card required.
+Just scan the QR code on screen or click the first link below the video.
+Oh, and a huge thank you to Surp API for sponsoring this video.
+Yeah, I know a lot about teaching.
+I've been a teacher for 10 years actually.
+So I was uh teaching uh singing and voice when I was uh just straight out of university.
+Then I became a developer, and now I teach developers.
+I've been doing that for the last four years.
+So I know a lot about teaching, and I I thought, okay, what if I take some of the teaching principles that I know about, such as the zone of proximal development, such as the difference between knowledge, skills, and wisdom, encode that into a skill, and essentially use it to create a course on the fly about any topic.
+And that's what I've done.
+And it's extremely effective.
+I've actually been learning, I'm teaching myself Rubik's Cube from this.
+I can solve a Rubik's Cube now from memory thanks to this skill.
+And I've been using this for all sorts of stuff.
+So yesterday I was I was messing about with what it might look like to ask the teach skill how to become a senior developer.
+And it basically went on this big journey looking at a bunch of trusted resources, getting a big sort of curriculum together and just produce something that was gorgeous.
+And so it is absolutely.
+Let's give it a go.
+Definitely.
+Okay.
+So uh David, what do you want to learn?
+Let's do like systems designed.
+I tell you what, I mean, I I I I've got an idea here, which is that a lot of people come to me.
+I I teach courses for engineers, really, people who already know how to be an engineer.
+I'm intrigued by if this skill can teach you basically the basics of engineering.
+You know what I mean?
+To fill in the gaps that you might have if you're a vibe coder, you know.
+So I'm gonna pretend that I'm a vibe coder.
+I'm gonna invoke the teach skill.
+I'm inside an empty directory here, and I'm just gonna let it roll.
+So I'm gonna dictate something out and let's see how it goes.
+I am a vibe coder, and I want to fill in my knowledge gap so that I can ship better software.
+I know some very, very basic CLI commands, and I know just about enough to read some code and use the terminal, but that's about it.
+What do you think I should learn to um develop my skills next?
+So I'm gonna put that in.
+Very simple prompt, plain English, anybody can ask for this.
+Exactly.
+I mean it's just a uh a very, very simple request.
+And I'm not really talking about the subject that I'm trying to learn.
+I'm talking about my mission, the thing I want to get out of this, the reason I'm coming to this session with the teacher today.
+And you can think of this really as a collaborative effort, basically.
+I am talking to a teacher and the agent is my teacher.
+And it should know how best to teach me.
+It's good that you you brought it up and you created the skill recently, because literally I was thinking about this yesterday, right?
+Especially when Fable ki came out.
+I was like, how can I upskill myself to get the most out of it?
+Because like I I I know I'm not where I can be.
+You know, there's people much better than me, much more skilled than me.
+So like it's it's great timing that you have the skill now.
+Good.
+Well, this um so it's basically saying, okay, I've checked the workspace is a blank slate.
+The teach skill, you need to run it in a workspace because it saves a bunch of information in that workspace.
+Okay.
+And so for a vibe coder who can read code and use a basic terminal, the highest leverage gap is almost never more syntax.
+It's the stuff around the code that lets you ship without fear.
+That's 100% true.
+So git, reading errors, debugging, how software actually ships, testing, totally.
+Git is where we start.
+Okay.
+But first the mission.
+I don't want to guess.
+Three quick questions.
+The first thing the skill does is it's basically aligns with what you want to do.
+I think of teaching and learning as not getting information into your head, but orienting you in the world, putting you in a new place in the world.
+And this is kind of a bit abstract and a bit, you know, spiritual almost, but it's not really.
+I mean, essentially, you need to learn these skills in order to do something into the in the world.
+Yeah.
+And that's your mission, right?
+So it's like, what are you building?
+What does Ships better software mean to you right now?
+What's a concrete project you're working on?
+So let's imagine I answer this.
+Let's imagine I was a I'm a voice coach wanting to learn how to be a better coder.
+You know, that's how actually who I was back then.
+So I'm a voice teacher and a singing teacher.
+I want to build a scheduling app to help me schedule my students, to help me retain notes on my students, to teach them better, and to you know, build something that they can help practice with.
+That's the kind of app that I'm looking at.
+So probably a full stack application with a database with some kind of authentication, but that's way beyond my abilities right now.
+By the way, I'm using WhisperFlow for dictation.
+It's really good.
+Yeah, so there's going to be also the game, like how fast you can output your tokens from your brain and input them back into your brain.
+Totally.
+Yeah.
+I mean, like dictation is uh if we do a little sidebar on dictation, anyone who's not doing dictation, it's just so much faster, right?
+It's very fast for me because I'm like quite a fluid speaker, so I can translate my brain into words quite effectively.
+But it's a skill.
+You know, it's a skill at the end of the day, and people can uh learn to verbalize faults better and faster.
+Exactly.
+And it's a skill that is actually overpowered if you're do if you're a developer, it really, really is.
+Like uh I found that being able to communicate and being able to speak was something that was just ridiculously overpowered in the development world, and so it has proved.
+Um so it has created a mission.md here.
+So it's basically saying, okay, who is this person, what do they want to build, why it matters, what success looks like, being able to ship that app, not break it, get it live and trust that it works for real students.
+This is now going to orient everything about this skill and what it does next.
+So you can see it's doing some um searches here.
+So it's searching for some trusted resources.
+How does a full stack web app uh front-end back end, blah, blah, blah, blah, blah.
+Let me set up your resources, a learning record, a reference cheat sheet, and your first lesson.
+So it's going to start churning out some material that's running locally.
+And this is going to the idea of this is I think of there as skills as stateless skills that don't need any state on the local system or any kind of like um memory about what was done before.
+And then there are stateful skills.
+So skills that rely on information running locally.
+And this teach skill is a stateful skill because if you think about working with a great teacher, a teacher remembers what you've done before.
+A teacher knows about where you're sort of need to go next, knows what your mission is, all that stuff.
+And so it's saving a bunch of states locally so it can remember everything.
+And it's first of all created a reference.
+So we've got a reference cheat sheet.
+It's now going to create the first lesson.
+And these are created as HTML.
+This means we can open it in a browser and have like a really rich thing to look at because learning stuff in the terminal is just brutal.
+Yeah.
+So you're using uh clothed code with Fable, right?
+I'm using claw code with Opus 4.8 with medium effort.
+So I'm not using Fable, not quite yet.
+I haven't decided whether I want to get into Fable yet or not.
+Um, I mean, yeah, I uh I I don't I don't really believe in all the kind of like yes, that was it yesterday when it was released.
+It's just so much unbelievable amount of noise, people saying they've one-shotted this, one-shotting that.
+And yes, it does seem to be a step change, it does seem to be uh slightly better.
+But then you've got to weigh that against the cost of the tokens and how available it is, the latency of it.
+Um I prefer to essentially not try a new model when it comes out and wait about a month just to see how things shake out.
+That's what I did with um Opus 4.5, which was the like the last time I really had a massive um new feeling about a model, and it worked fine.
+You know, you're not you're not losing that much by just waiting a little while to see how things shake out.
+All right, so this is the file it created.
+This is lesson one.
+Get your project's undo button.
+So we can see that it's using a more rich um like actually seeing this in the HTML is a lot richer and nicer than doing it in the terminal.
+This is saved locally, so you can always go back and reference this.
+And it's giving you actual things you can do in the terminal, giving you proper exercises to go and do it.
+So you make a folder, go into it, start getting it, create a file, check the status, stage it, save the snapshot.
+And because of course it's running like on my system, it knows what my setup is.
+It's probably already checked whether I've got Git installed, that kind of thing.
+So it's you know, it's perfectly personalized education, you know?
+Exactly.
+Totally personalized.
+So which command saves the snapshot of your stage changes?
+David, do you reckon you can answer this one for me?
+Uh git.
+Go on, say snapshot of your stage changes, get commit.
+Get commit.
+Bam.
+So again, it's using techniques that are well known in education for increasing um storage strength, right?
+So quizzes are such an awkward thing.
+Like I sort of hate quizzes, but quizzes are just unreasonably effective for uh increasing the strength that something is stored in.
+Uh what command shows what has changed right now?
+David?
+Get status.
+Get status, yeah.
+Oh bugger.
+I pressed the wrong thing.
+Uh what does git add do to a change?
+Stages changes.
+Stage changes.
+A commit is best pictured as a save point.
+Save points.
+You broke a file but haven't committed to restore it, you run.
+Um I think it's git restore, isn't it?
+Yes, there it is.
+Very good.
+And so it then sends you off to read a primary source if you fancy it.
+So the um pro git book.
+Um, and then invites you to ask your teacher follow-up questions and create the next lesson.
+And so the idea of this is you I think of knowledge as like a graph, right?
+It's like a big forest through which you're exploring.
+And what this is doing is it's creating a linear path through that graph.
+It's basically going, okay, you've learned this.
+Now that's I I know that you've learned it.
+It's in your learning record.
+We can see it's retaining a list of learning records in the top right here, which is your mission and your starting point.
+So it's captured your mission, a decision to start with git, zone of proximal development, current estimates, you get the idea.
+So it's great.
+I freaking love it.
+And I that's what I would recommend to anyone starting with uh, especially development, because it's sort of I mean, I'm a developer, I know what developer education is, and so I've sort of put that into this teach skill.
+And I think I've always thought coding was quite easy to learn.
+Like I didn't have that much trouble when I was learning it myself.
+And I I think this is a great way to do it.
+So is this a life on GitHub somewhere?
+Where can people find us?
+GitHub MapPoco skills.
+And if you head there, you just run this uh CLI command, npx skills latest add mappokot skills.
+You can choose the teach skill, and it will just save to your local setup.
+So whether you're using claw code, whether you're using codecs, it will work, and you'll be able to then just invoke teach inside a fresh workspace.
+So you have you know, perhaps the most, at least one of the most famous and popular skills repos.
+What separates a good agent skill from a bad one?
+It's such a deep question.
+It's such a deep question because it depends what you want.
+Um you can think of there as being two types of skills.
+There are skills that are procedures, skills that you intend to uh run yourself.
+And then there are skills that are more like abilities.
+Those are abil like things that you intend the model to invoke itself.
+And so a uh good ability, for instance, might be uh your coding standards, let's say.
+So let's say your agent is sort of doing its own thing, kind of working along, and it needs to check uh how you like your React code written.
+So it's going to write some React code, you it pulls in the ability uh great React coding standards, let's say, and then it reads it and it understands, okay.
+I shouldn't use use effect, I should use something different.
+A procedure is more like something uh this is how I prefer my skills written.
+It's something that you invoke yourself to get the model to behave a certain way.
+It's something I love is my grill me skill.
+That's one of my most popular skills.
+What it essentially does, it turns the model into an adversarial interviewer.
+So this is under productivity, under grill me.
+It's incredibly short.
+And you can see it's this read just uh four sentences, I think this skill, maybe five sentences.
+And it's unreasonably effective because it just turns the agent into an adversarial interviewer asking you questions, interviewing you, and popping up with ideas that you might not have considered until you reach a shared understanding.
+I've been using this for coding, first of all, just like as a replacement for plan mode.
+So before you actually go and implement some code, you go, okay, here's my idea.
+Uh interview me about it, let's reach a shared understanding, let's flush out any weirdness or any unexpected stuff before we get in as much as you can.
+And it's just unreasonably effective.
+But this is a procedure.
+This is not an ability.
+I tend to prefer my skills as procedures.
+I like to be the one in control.
+I like to go, okay, we'll do grill me, and then we'll go, let's write a product requirements document.
+So we use two PRD, for instance.
+Then let's take that PRD and turn it into individual issues so that we can work through them.
+That's just personally how I like to do it.
+But other skills, such as superpowers from Opera, which is probably the most popular skills repo out there, it takes the opposite approach, and it prefers things to be more like the model is in control.
+But I've always preferred to me personally be in control because I know my skills, I know my abilities.
+I don't want to delegate my thinking to the model.
+Yeah.
+I mean, that I think is one of the See, I I'm like playing with this idea of the list.
+It's like a list of abilities, you know, knowledge.
+Basically, something that like if you could take the average, you know, hundred X developer that uses AI, versus uh, you know, one X developer, whatever, what would be the list of the differences, right?
+You can say, like, okay, some of these are like raw intelligence, you know, blah blah blah.
+But most of them are probably teachable, most of them are some skills, some knowledge, something like that.
+So I'm obsessed with this idea, and I think one of them is kind of knowing when to have the AI ask you, right?
+Like kind of this grill me uh style of skill.
+Because personally I found out like the biggest difference instead of like saying one shot this app, I describe my vision for this app and say, like, list out the ten most consequential decisions, right?
+The software design decisions, architectural decisions, product decisions that will shape this project, and ask, interview me until you understand 98% about it.
+Right?
+So kind of that is like one of the things I would put on the list.
+What are some of the things you think are on the list?
+Well, can we um can I challenge the idea that this is possible?
+Is all right if I take this question in a different way?
+Because skills are really hard to write, uh, especially because every single skill that you write, it leaks a description, this description here, into the context window, right?
+Yeah.
+And you can disable this.
+So you can uh there are some skills in here, I think in my engineering zoom out, I think, which has uh disable model invocation true.
+So this one, uh, this skill can only be invoked by the user.
+And this means its description is not leaked into context.
+Every single ability, uh, let's say we have the list, let's say we have a hundred different skills, you're gonna be leaking 100 descriptions into the context window, right?
+Okay, maybe let me rephrase.
+I didn't mean it for the AI.
+I meant the list is the person, right?
+Like if you had to say like I know it's uh difficult to like it's maybe a reductionist to take someone who's like really insanely productive, you know, maybe like so some of the top people at OpenAR on Ephropic who are like worth hundreds of typical developers, right?
+What would be the list of their abilities, skills, knowledge that compare them to an average developer?
+Yeah, got you.
+Well, this I mean the you're kind of heading in my direction, I think, which is I prefer to hide most of these descriptions from the AI itself and keep all of that knowledge inside the human, right?
+Inside the developer.
+And so I prefer that's how I prefer my skills to be used, is you essentially are the driver, you know, you take the steering wheel.
+And so I do think that this is such an exciting time to be a senior dev and to be able to share and like procedurize, proceduralize maybe um your work into reusable chunks, right?
+Like in the inner code base, you have a function that's repeated three times, you take that function and you pull it out into a shared function that is then, you know, um you reduce the duplication, basically.
+And we're able to do that now with our own procedures, with how we build software.
+We're able to take these, like, okay, I've uh you know made this plan a hundred times, I know how to make good plans, I can turn that into a skill, distribute that to my team, and everyone can be planning in the same way, contributing back to that same skill, making everyone on the team better.
+So you're raising the flaw really on what engineers can do.
+It's such an exciting time.
+And what I would say though is that skills like there's like knowledge it I'm gonna sort of confuse our terminology a bit.
+I think of there as being three things that you need to be good at anything, which is you need knowledge, you need the fundamental sort of uh what is that thing, like understanding it in your head.
+You need the skills, you need to be able to have done it a bunch of times to like um you know in muscle memory, and then you need wisdom.
+You need to know when to do it.
+You need to know how it fits in in the real world.
+And wisdom is almost impossible to obtain without actually having done the thing in the exact context where you need to do it.
+So if you want to be like someone at anthropic, sure you can gain the knowledge, you can gain the skills, but then how are you gonna gain the wisdom, right?
+Like you need to probably go to anthropic to gain the wisdom to actually understand how to do the thing, you know.
+But I think it's like being able to bundle the first two, knowledge and skills into something that's reusable is such a fascinating um outcome of this weird age we're living in.
+So currently we talked about skills.
+What's your agentic engine next setup?
+Like what tools do you use, what models, how many agents.
+Yeah.
+Um so my setup is um I use clawed code essentially for planning and for um some implementation locally.
+So I'm using Opus 4.8 with um medium effort is kind of what I've landed on, and it works fine.
+I do most of my uh development and a lot of my work now AFK.
+So with me away from the keyboard.
+And the way I do that is with something I built, which is uh a tool called Sandcastle.
+And Sandcastle is essentially a way to run agents inside sandboxes.
+Okay.
+So you can um inside like if you don't run an agent in a sandbox, then it's gonna do weird stuff.
+So it might you know randomly delete your home directory or um you know exfiltrate your um environment variables out to um bad sites, etc.
+With Sandcastle, you're essentially able to plug in things like Docker or Podman and run agents, run either uh this is what it looks like, run clawed code uh inside some sandbox, which is extremely cool, extremely effective.
+And it means that you can parallelize a bunch of agents at once, either on your own machine, or you can use like Versell sandboxes, for instance, to just ping up a remote agent and then pull the commits back into your local workspace.
+I've been doing that, and I've been combining it actually with GitHub actions.
+So we can see inside, for instance, here, inside the actions tab of MapPocot Sandcastle.
+This one, this was an agent review action, which happened uh a little while ago, which checks out the branch, this runs on on a PR, it uh runs the review agent, which is just a prompt to have locally.
+We can see all of the um things the agent did, it's checking various things, blah, blah, blah, blah, blah, uh, type check round clean, and then it replies saying, cool, it all looks good to me.
+So that's mostly how I've been doing things, is running uh agents using Sandcastle on GitHub actions and essentially just telling them to do things.
+And that has been extremely unreasonably effective because it you just get to parallelize as much as you want.
+You're not worried about constraining the resources on your local machine, and yeah, it's just very, very quick to just spin up an agent and get it to do something.
+So in terms of models, are these 5.5 extra high?
+Are these another clawed codes?
+What do you prefer?
+These are, I think, uh again, just claw code, uh Opus 4.8 medium, I think.
+I don't think I've varied it too much, to be honest.
+I mostly don't worry about models that much.
+I mostly just use um like I think Yeah, this is my sort of hot take, I suppose, which is that everyone is obsessed with the model.
+Everyone's obsessed with the engine of the Formula One car.
+Whereas in fact the engine is really only a part of the whole system, right?
+You've got the entire chassis, you've got uh how it um how it moves through the air.
+Everyone's obsessed with the uh model, and I think they should be more interested in the harness.
+What you can do to get the most out of the harness, uh, giving it the right prompt, giving it the right skills to work with, and improving the environment in which the model runs, improving the code base and all that stuff.
+So, yeah, as I sort of said with Fable, like I've the model is useful, but I think the harness has an equal amount of work, and you have much more control of the harness than you do the model.
+That's true.
+I would maybe challenge you a bit on this because I don't see why you cannot do both.
+Because like obviously I I agree that you need the right skills, you need the right setup, all of that matters, but then if you swap in a better engine, all
+All of that matters, but then if you swap in a better engine, all of that is instantly better, no?
+Yep, it totally is.
+But I think they you need to think of them as 50-50, right?
+So instead of um the model being like 90% and sort of the 10% optimization of harm, like everyone's so focused on the model, people are not so like intrigued by so let's go back one step.
+There's a famous idea in ML, which is the bitter lesson.
+You heard of the bitter lesson?
+Yes.
+Yes.
+The bitter lesson is the idea that whatever you do in machine learning research, compute, raw compute will just beat you every time.
+Because computes is increasing at such a high rate that you can just essentially trust that the underlying thing will get better, and that will uh beat any optimizations you put on top of it.
+And there's a sort of idea here that maybe I'm falling into the bitter lesson that instead of like like optimizing my setup, optimizing my harness, I should just wait for the models to get better, wait for the engine to get better, and then my car will be faster.
+I don't know.
+I still think there's a lot to be gained by just optimizing the harness and focusing on creating like good code bases that the agent can do well instead of hamstringing the agent before it even gets started.
+I would say probably I I agree that you shouldn't wait.
+Like that's that's that was a very stupid idea of people just waiting around for AGI or not doing anything.
+Obviously, I completely agree with you there.
+I would say I'll somewhere in the middle.
+I would say like I'm actively trying to improve my setup every single day, trying to, you know, get faster at using these agents, figure out okay, should I be using C Max here?
+Should I be using, should I put this on VPS?
+Should I be using TLScale here?
+Trying to like actively improve everything else except for the model, but also trying to use the best model possible because the fundamentally, like you said, you might be falling into that.
+I would say maybe if it's 50-50 now for the simplicity of this argument, what if like the model really becomes a lot better, right?
+Like let's let's assume the next generation, right?
+Like Opus 6, Fable 6, GPT 6, whatever, 7.
+Like, don't you think these models will require less steering and like less hand holding as they become more competent, or or no?
+I'm not a pundit, right?
+This is what I say to every single one of these questions.
+I'm trying to do the best with what I have right now, and I don't I don't have the insight to know whether these things will get better.
+I don't really want to make predictions about the future.
+I think that if I try to keep my um workspace in my harness agent agnostic as much as possible.
+If I try to apply good software fundamentals to what I'm doing, if I do stuff that's always worked, then it will probably continue to work in the future.
+You know what I mean?
+So if I try to overoptimize around a model, if I get too focused on the model, I will lose focus on um the fundamentals.
+That's that's that's my point of view.
+Yeah, so basically you're focused on like, okay, what has been true for the last 10, 20, 30 years, you know, the the the really best principles of great software, and it's likely gonna hold up with the next model rather than people going from the model first and like, okay, this model maybe requires shorter prompts, this model you know sucks at that part, let me patch that part.
+Like building up you know properly, proper foundation rather than like starting with the model, maybe.
+Exactly.
+People are focused on the wrong thing.
+They're looking at the big shiny new thing when in fact just focus on the stuff that's been working for 30 years, you know?
+Yes.
+And it really does work.
+You know, if you have a code base that's easier to change.
+Like people like people ask me all the time, like, how do you optimize for for token spend, right?
+How do you optimize for token spend?
+Have a code base that's easier to make changes in, because then you can employ a stupider model.
+If your code base architecture is better, then you can get a cheaper model to do the same work because it your guardrails are better, it's easier to explore, it needs to spend fewer tokens banging its head against the wall.
+If you're hamstringing your model from day one, then you will need a smart model to get the most out of it.
+Um But yeah, so I think thinking from the model first is the wrong way to do it.
+Yeah, so basically I would say like the exact opposite of you is like the quintessential vibe coder who like switching tools every single week, right?
+Like there is a new replic update that goes to replication, switches to lovable, switches to this and that, constantly switching and never learning any programming principles, anything about software engineering, nothing.
+You're like your approach is basically the difference is in approach.
+It's not like you don't believe in AI.
+Obviously, right now you you're heavily trying to be at the cut age of AI and educating people how to use it.
+It's more about the difference of approach.
+It's like, listen, guys, learn the fundamentals, learn how code works, how good software looks like, and this is going to be valuable no matter what, no matter if open AI is ahead, Enthropic is ahead, Gemini is ahead, versus the exact opposite approach, which unfortunately I think most of the people who are new to AI take is like jumping on the latest trend and like switching everything the moment you know some new update or tool comes out.
+Totally.
+And I think yeah, that's you know, you can do that, and that's exciting.
+Um but you're not really increasing your skills that way.
+And it's your skills, I firmly believe that are the ceiling to what AI can do.
+You should be focused on yourself, you know, upskilling yourself for this new world instead of thinking, um, right, how do I delegate my thinking?
+How do I delegate more?
+No, you should be pulling more into your own domain and delegating only the tactical stuff.
+Keep the strategic mindset, keep thinking about you know the next uh months and weeks ahead, the roadmap of where you're going in your code instead of just um trying to delegate that to, you know.
+People are obsessed by the idea that you know you can just delegate everything to AI and you can't.
+You really can't.
+And I don't see I mean, again, I'm not a pundit.
+You know, I'm just looking at what we have right now and it doesn't I am the person in the real world that's driving this stuff.
+I need to be the one making product decisions.
+I know where I'm going.
+And I think me as a developer, I should be in control, and I need the skills to be able to do that.
+I agree.
+One note I'm gonna share on Fable is that happened yesterday, which was a bit scary, and it definitely doesn't follow security practices, is that I was setting up a new um like a new agent for for like Twitter, and basically um the Twitter API was bugged, the developer console was wasn't loading some buttons, and I tried it on a different browser, it still didn't work, I disabled other extensions, it still didn't work.
+So I gave it like a few solid minutes to try to debug it, and I failed.
+I mean I didn't it wasn't the main thing I needed to get done, so I didn't really try as hard as I could, but I gave it to Cursor powered by Fable.
+It used the built-in browser inside of Cursor.
+You know, I had to log in, obviously, to the console.
+But apart from that, it started clicking, it created API keys copied and move.
+Again, I do not recommend this for production apps.
+This is just a simple thing for me.
+And then it figured out when it did the testing that those API keys were in a different like app in the console, and they actually weren't uh using the credits I charged up.
+So then it moved the app, again, using the built-in browser inside of cursor, and like for me, I really felt like what am I doing here?
+Like obviously I described what we're building, what we're building it, some of the you know, kind of my version of grill me at the start, but then I felt like okay, I just logged in into the console, and I just charge up a few dollars, but like everything else the AI was doing.
+Right?
+So like I felt like my value in this project was a lot lower than with previous models.
+So what's your thoughts on this?
+I mean, if you think about the AI's output, right, what it what it was doing at the end there, um it needed like how does the AI know at the end that it's done a good job, right?
+What it is the theory here that you can disappear from the project completely?
+No, you're still needed, right?
+Like all we're doing here is we've just given the AI a set of tools and we're we it's you know, we've given it a scoped task and it's performing that task, right?
+You know, it we've given it a goal and we said, you know, do blah, blah, blah, blah, blah.
+I don't think of that as that particularly magical.
+You know, that's something that uh agents can do now.
+You just give them the tools and they go and do it.
+But to decide whether that's the right thing to do to um uh security test that at the end of that, that's something that you're needed for, right?
+You, David, are needed for that to know whether it's done a good job.
+And so, yeah, we can delegate more, but I don't think that's a reason to start thinking um you know, or have AI psychosis or anything.
+It's just yeah, it's a reasonable thing that the AI can do with computer use.
+I've also seen a lot of people report like they they were you know, maybe looking for optimizations or doing some feature, and then again, I'm talking about Fable because it just came out, it's topical, right?
+So it's on top of my mind.
+But a lot of people reported that it found like deeper bugs that they didn't notice at all, whereas other models completely missed those.
+And that I I I would like, again, I would challenge you slightly that that's a sign of like AI being able to do more.
+I'm not saying we need to be completely removed from the loop, but like if the AI is you know redesigning the front end and it finds an issue in a lot of the like backend API endpoints, like a major security issue, I would argue that that's like AI being more involved.
+It's not a 50-50 at that point.
+Yep.
+So you're saying that the better A the better the engine is, the more value you can bring to the business just by having the engine, and those effects are emergent.
+You don't know what you're gonna get by increasing the power of the internet.
+Yeah, it will still know the vision, right?
+It will still know what you're doing here.
+Like this is an educational repository for my students in my paid community.
+Or this is something just for my team, it will be used by roughly five people.
+The purpose of this is XYZ.
+It will still know the core idea, the initiative that comes from you.
+But in terms of the actions and like what happens, my argument would be that as the models get more powerful, more and more of these is going to be done by the AI, but not only that, the AI will spot what needs to be done.
+Such as the example with the you know deep bugs that the user wasn't even debugging.
+Totally.
+But I I think that we think that the model is the only way to get there, right?
+What you could be doing is in your repository is you could run an uh a cron job that runs every single day, let's say, and does a security review, and every day it checks a new part of the repo, right?
+And you could use a relatively simple model for that, and you probably get some decent results.
+I mean, this idea that there are deep bugs that's um, you know, or deep sort of security things inside your application that uh the model could spot and others cannot, you know.
+Like, sure, that's like it sounds attractive, but you could probably also uncover those bugs with cheaper models if you just looked in the right places, you know, and you gave it the right prompt, let's say, for want of a better word, or the right harness.
+So I don't think there's something that's necessarily special about the model that does those things.
+Or you know, and I think that's again 5050.
+If you had a harness that sort of was looking specifically for those things, then you would find them.
+And I think we're lagging behind in our practices.
+This is and expecting the model to just pick up the slack.
+You can absolutely just run opus and get it to do that stuff.
+You know, people were talking about this like uh when opus 4.5 came out.
+Whoa, all these security things that opus it's just like sure, it's found them.
+And you can just get that with a harness and just get it to do it again and again.
+I'd like to understand.
+I understand.
+Like you're basically pushing against the hype wave, you know.
+You're you're trying to like implement some sense, some wisdom into this, say like, guys, okay, the models are getting better, yes, but at the same time, let's not lose the obvious you know optimizations, the obvious things that has always always been true.
+Maybe like if you had a better hardness, you could spot it even to the previous generation model, or maybe you didn't have to spend two thousand dollars on API tokens, maybe only two hundred, you know, stuff like that.
+So yeah, I I completely agree with you there.
+You're trying to be like one thing just to finish there, which is that what is this what is this thing that you've learned from Fable looking at your code and spotting a security issue?
+What you've actually learned, sure, you've learned that Fable is good, definitely, but you've also learned that there are security issues in your code, right?
+Yeah.
+And you should probably have something that runs and checks for more security issues in the future.
+We need to build loops into our um loops, of God's sake.
+Um we can talk about that as well if you have some opinions there.
+Um you need to build these uh systems that just check your like you need.
+What am I trying to say?
+You need to figure out why it happened, like why it even got to this place.
+You know, it's like if someone keeps stealing your bike, maybe buy a lock.
+Yes.
+Exactly.
+Maybe we need to uh be designing systems that are self-improving over time, right?
+And this is something that we've been doing as software engineers for a long time.
+We write test suites so that we can test our own code.
+We do human reviews so that we can make sure things are looking the way they need to.
+We refactor so that we can change code better in the future.
+And sure, a model has uncovered that we need to do a bit more of that, so let's do a bit more of it.
+But we don't need to use the fancy model in order to get those insights.
+See, that's what uh one of the things I would put on the list is like the the thing that really separates the people who are gonna go super fast with the AI and build better and more software versus people who are not.
+Like most people in that situation, they would just say, oh yeah, Fable is great, fix the bug, it fixes the bug.
+But like the the people, I don't know if it's like 10x developer, it's almost like 10x AI builder, you know, because i everybody's becoming more of a builder, but it's a designer background, a developer background.
+It's like that person would look at the underlying issue.
+It's like how did that even happen?
+How did I have this bug for so long that I didn't notice it, and try to patch the underlying issue, you know, whether it's a new skill, a new system, better staging process, whatever.
+That I think I would put as one of the things on the list of your human capabilities or things you should have to get the most out of AI.
+Totally agree.
+Alright, so you mentioned loops.
+This was super viral on Twitter.
+Maybe it still is, but like you know, a week ago.
+Um I think it started with Peter Steinberger, if I'm not mistaken.
+But basically, people are like obsessing over agentic loops.
+Uh half of it I would say is like the research labs selling more tokens.
+You know, basically you should be running loops to pay us more endless tokens, stop prompting your agents, figure out what loops it can run forever permanently.
+Half of it could be useful.
+What's your thoughts?
+So what we're essentially talking about here is the difference between human and the loop work and AFK work, right?
+Human and the loop work being the human, you are there with the agent talking together and like uh figuring out something.
+So really useful for planning, really useful for some kind of more complicated implementations, uh really useful for unscoped work, you know, stuff that you just need to uh figure it out locally with the agent.
+And then we're talking about AFK stuff.
+So AFK away from keyboard, you ping off the agent and it goes and does something.
+Now I think that I mean the moment that I discovered AFK was the moment I really got into AI coding, and the moment I was really able to massively increase my output.
+Because then instead of me having to sit in the loop, handle all the permissions requests, handle all of the you know anything the agent needs to ask me, the moment I can just remove myself from the equation, I've parallelized myself.
+Suddenly there are two of me, you know, or three of me, four of me, five of me, able to go and produce so much more code that I then go and review.
+This idea that loops are the only way to do it is crazy.
+You know, like we're essentially talking about the history of this goes back to Jeffrey Huntley.
+Uh, where is it?
+G Huntley Ralph.
+Uh goes back to Ralph.
+You remember Ralph?
+Yeah.
+I was talking about Ralph in uh January, I think.
+Um the original article comes from 14th of July last year.
+And essentially it's a loop.
+So this is the idea where you have a while loop that says, okay, pass this prompt to clawed code, and then um eventually you'll be done.
+Now it's essentially just uh running clawed code again and again and again.
+That's the idea of the Ralph loop that I was talking about for a while.
+And what I realized is I don't really need to run this as a loop, right?
+The only thing I need out of this is the AFK agent to take on a specific task and do that task.
+The way I mostly think about these things as cues.
+Okay.
+Okay.
+Cues, not loops.
+The queue is really the backlog of tasks that I need to complete.
+I'm looking at the sandcastle issues right now.
+These are bug reports coming in about uh sandcastle, feature requests, things like that.
+I need to scope the item.
+Let's say it's this, for instance.
+So I've done a bit of triage here.
+It's um sort of explored.
+Okay, is this trivial?
+Is this possible?
+This uh we're done AFK, right?
+So this item has been picked off the queue, it's been explored, been put back on the queue.
+I might then need to go and actually implement this.
+Uh looks like, yeah, this looks pretty good.
+I'll actually add the agent implement label, and I'll go and implement this in my GitHub Action Sandcastle setup that I was talking about earlier.
+Now, this isn't a loop, really.
+Like it's sort of just uh it's a queue that eventually gets resolved.
+This will come off the queue once it gets um uh once the pull request gets merged.
+And that's all development is really.
+You just have a queue of tasks that you need to get done.
+Project managers add more stuff to the queue, you complete the tasks in the queue, like that's how we've always done it.
+And there are multiple nodes picking stuff off the queue, multiple developers.
+And so an idea that there's a single loop that just sort of goes and completes all the tasks doesn't really match with how like you developer teams generally work.
+When it's all sort of inside GitHub actions like this, uh anyone, any developer can add one of these labels, can trigger something, and can just get work going.
+So yeah, I I think the idea of the loop is useful, but it's not the whole picture.
+And I think an idea of a queue where you're picking tons off is is better.
+But mostly it's just sort of nonsensical, really.
+Like when people talk about you need a loop prompting your agent, we're really just talking about AFK agents.
+Yeah, I guess uh when you talked, I don't know why, but the well, the image that came to my head is like a medieval king managing a kingdom with like some ministers or whatever.
+And basically uh assuming you know the king knows the best, has more the most context, not like a king that just like randomly got inherited, right?
+So if you deployed a minister into some region, far region, and you never heard from him, never gave him commands, he would be running on a loop.
+And that could go wrong or could go right, depending on how complex the issues are in that region, how smart the minister is, whatever.
+But ultimately, as as the king in that medieval kingdom, you want to do the Q approach.
+You want to have people come to you and say, like, we have a problem, upcoming invasion, you know, or there's a famine in this region.
+And like you have this queue of problems, and you are still in charge.
+So that would be the equivalent of a human here with you know a bunch of agents, bunch of AIs.
+Still, you would be prioritizing, okay.
+We have these 50 bug reports, only three of them are critical, let's fix those first.
+Okay, we have these resources, um this brand deal, this company wants to work with us, check their uh reputation first.
+Is that the good way to think about it?
+Totally.
+And what we're doing here is like you're still able to build tons of automation into here.
+Let's say that I had some kind of telemetry set up for sandbox uh for Sandcastle, or like an observability tool like Sentry or something.
+I could get a bug report from a live application, uh, create an issue from it, immediately tag that issue as like explore the issue.
+Maybe the agent could return some structured data from the explore saying, can we fix this immediately, or does this need a human in the loop?
+It goes and implements it, it goes and reviews it, and then maybe it has a little tag on it saying, can we automatically merge this, or does it finally like um ping the user to go and do it?
+Like I see these systems as you need human in the loop checkpoints, and you need to push those further and further right, further and further towards the final thing as as or the final output as you can.
+So you would essentially get these like in instead of like seeing the bug reports, you would see the bug report, you would see the um exploration of the code base, you would see the fix, and you see like um can we review this?
+Yeah.
+Just like that's that's what you get as the human instead of seeing the bug report.
+And it's just so much richer, yeah, and it means it's one button click away instead of a whole debugging session away.
+So that's I mean the question is where yeah, yeah.
+So the question in that situation becomes because it's not a loop, right?
+It only runs when the bug comes.
+There's no point for it to running infinitely, just paying OpenAI or entropic infinitely.
+But my question was like, you know, again, as the AI gets more powerful, where because you mentioned you push yourself further further to the right to like m last step is pushing to production.
+What are the like when does it cross the threshold where like these type of things, whether it's like a small UI change, you know, user requests a new color scheme, whatever, like it could be approved automatically, right?
+And then maybe we go more and more.
+So how does that look like?
+Do you see what I'm what I'm getting at?
+Oh, how do you remove human loop checkpoints is what you're doing.
+Yeah, like where do you decide basically where it's it's trivial enough for you to not even look at, right?
+Like maybe maybe all the agents you have, which again you set up the harnesses, they have your skills, you use a good model, and all the agents are like, okay, this is a small bug, it was just a misaligned UI element, there is no you know harmful intent from the user, the user isn't trying to hack the application.
+We're just gonna merge it into prod right away.
+That will presumably grow, like the scope of things that could be merged to prod right away.
+So how would you think about that?
+Well, what I'd say is like what do you gain from review, right?
+Sure, you gain, okay, like you gain the ability to gate things, gate dangerous things from going into production.
+So prevent um security bad stuff happening, you know.
+Yeah.
+Uh prevent, you know, uh, let's say uh clawed code source code being leaked to the world.
+You know, you you prevent that bad stuff.
+Um, but you also gain uh insight into your own system, into the into the plumbing, right?
+So you're watching the thing do its work and you're assessing did it do a good job.
+And so that second one, you don't want to lose that because you like again we're talking about the harness, right?
+You want to improve your harness over time and you want some observability into it.
+Now you could remove some human in the loop checkpoints.
+So you could say, okay, this uh this PR is just an internal refactor, it just moves some code around, it doesn't actually change any behavior.
+And you could have an AI that kind of says, okay, you don't really need to review that one.
+But then who reviews the AI that's doing that, right?
+How do you give feedback to that over time?
+You probably do need to check some of the PRs that the agent says are fine to review to check if they are actually fine to review.
+And then you improve that over time.
+And so we need to think about this.
+We're not just reviewing the code, we're also reviewing the system that produces the code.
+And that is important and useful.
+But I agree the goal is to remove human and loop checkpoints where possible, definitely.
+So maybe the better way, rather than like, okay, let's say in an average day for this application, AI autonomously fixes 20 things and pushes to production.
+At the end of the day, instead of you like reviewing all these, because that would be boring and slow, maybe you get a custom, you know, teach skill HTML file and say, like, okay, this is the common patterns in the bugs that were fixed.
+Right?
+So like instead of you having to go through all of the uh GitHub commits, uh PRs, whatever, which is not really optimized for this agentic era.
+I mean, again, GitHub was created a long time ago.
+It would be a custom software, a custom HTML file, whatever.
+That's you know, knows you, your learning style, your common mistakes.
+It has a history of the bugs in the past, you know, whatever.
+And it would be more optimized to helping you improve yourself and the system.
+Totally.
+I mean, one really cool, like what we're talking about here is in making reviews seamless and taking um taking the human effort out of review.
+One thing that I've seen people do, uh which is crazy, is on any front-end change, it gets the AI to record a video of itself walking through the code and like the the thing that changed.
+It then calls a text-to-speech API and overlays some speech on top.
+So it's like the AI is talking to you while it walks through the code and you just have a video on the PR of the thing working.
+Like that sort of richness is something that we should be building into everything that we do and trying to optimize for human review and make human review faster.
+Because everyone's sort of moaning about, you know, like, oh man, we've got so much code to review.
+But probably you could be using AI to help you review the code, right?
+Like in in all sorts of interesting ways that I think we're just scratching the surface of.
+Absolutely.
+So a lot of people want to build something with AI, right?
+Whether like you could start with some personal tools, some you know something for your team, but a lot of people want to build a like business, whether it's AI startup, whether it's some other business, how would you think about that?
+Like, you know, a lot of people there's there's a group of people who say, like, oh yeah, SaaS, you know, subscriptions, they're gonna be more valuable than ever because you're gonna be adding more seats for the agents.
+There's a group of people who say like SaaS is dead.
+How are you thinking about building a business, building software in the age of AI?
+Well, I don't think that much has changed about it, to be honest.
+Um like again, I'm not a pundit, I don't really watch markets, I don't really like care whether SaaS dies or thrives.
+Um if you're building a business, what you need to do is the fundamental stuff.
+You need to go and talk to customers, you need to figure out what they need, and then you need to build stuff um like you need to build prototypes that look like what they need and solve their actual problem.
+I don't think anything has changed there.
+And I think you can learn to do that and be better with it.
+But I don't think AI gives you any particular advantage there, because what you need to do is go out in the real world and have conversations and figure out what it actually is people need.
+So I think all of the classic product design books will still make sense here.
+It's just you have a massive leg up when it comes to actually implementing it.
+And the procedures they talk about, you can start delegating them to AI too.
+So mostly though, it's just about having the right idea and building the right thing, and that's not something that AI can help with if you're not also talking to actual people and figuring out what they want.
+As soon as you figure out what people want, um you're good to go.
+Yeah, I think that's actually the thing that AI is notoriously bad at is like the original ideas out of the box.
+And uh yeah, like that that would be probably one of the main uh pieces of advice I would give to people is like you need to be choosing the features that get added, right?
+If you see somebody who's like delegating all of that, it's like what's the next big thing we should add?
+It's like no, you should be in charge of the product.
+You can't, yeah, obviously you don't have to like learn the exact syntax or whatever, you don't have to read every file, but like you cannot be asking the AI to build your app.
+Like you need to have the vision, you need to know why you're building it and like what problem it's solving.
+Absolutely.
+You should be asking AI what thing you can remove from your app, basically.
+You should be asking, how do I make this simpler?
+How do I improve the UX?
+How do I actually focus in on what people want instead of ending up like you know uh one of those dreadful uh VC funded apps that we've all seen where there's a thousand features and uh you can't find the thing that you want to do.
+So again, this is just product design fundamentals.
+We mentioned that senior devs get like 10x uh improvement and you know, speed up.
+How do you f because for my experience that's true, but only if they actually use the AI tools, there's a group of still developers still that are kind of refusing to believe it, or you know, AI is not that good.
+They tried it a year ago, two years ago, they were you know disappointed.
+But obviously tools, harnesses, models are much better.
+But my counter argument, or maybe it's not a counter-argument, is like what about just hiring the true if you were hiring, hiring young people who are true believers in AI, who like know these tools inside and out.
+And obviously they need to have some technical fundamentals, but like how would you reconcile this tension of like these are seniors who have 10, 15, 20 years of experience and they get a TEDx, versus these are like true AI believers who might not have as much experience as the seniors, but like are better operators at using the AI.
+Well, hiring great juniors has always been the goal of any company, basically.
+Because if you find a great junior, then anyone who's enthusiastic ha will do a better job than someone who's more experienced, basically.
+Like enthusiasm beats experience just in pure output and because they develop so much faster and they learn so much faster.
+And so people who are really uh excited about this new age and know a lot about this stuff, if you can just pair that with a little bit of software fundamentals, with because what we're talking about here is I think of there as being a difference between DX, developer experience, and AX, right?
+Agent experience.
+And so agent experience is the experience that the agent has working in the code base.
+And anything you can do, whether that's um better skills, um, you know, increasing the power of the model works, of course, um, you know, improving the harness and improving the code base as well, is like that's amazing.
+Often people forget about improving the code base, actually, for better AX, you know, improve about uh they forget about all the edges you can get with like good software fundamentals.
+And so that's where the senior will be useful because the senior knows how to build good DX, right?
+They know how to, if they're a good senior, they know how to build a code base that can work well with humans.
+And there's a huge overlap between good DX and good AX.
+But they're just coming at it like the junior who's greater AI, it's just coming at the problem from a different point of view from the um senior.
+Um what was your original question?
+How do they get hired?
+Or like how do you or like who would you hire out of both of them?
+Sure, but not not like who would you hire, but like who will maybe get more alpha, who'll be more valuable?
+Like, is it like the senior who has a lot of these experiences, you know, the right way of thinking about software, but maybe isn't as true of an AI believer, and versus somebody who's like fully embracing AI to the maximum and knows how to use it to the fullest.
+I think if you have an experimental mindset and you're excited about AI, then you're gonna get a ton out of it, whether you're junior or senior.
+And I think again, if you're intrigued by the harness, first of all, and intrigued by improving AX everywhere that you can, then you're gonna you're gonna thrive and love it.
+Now, there's obviously a lot of like good reasons that people have for not wanting to get on the AI train, you know, they might um just be a bit you know, squeamish with the ethical stuff, you know, anthropic stealing everyone's um novels and just sort of pumping them into Claude.
+Um But like it is here, and it's that's how the job is now, you know.
+If you're just a tactical programmer, just plumbing away, doing your work, you're gone, right?
+Like, that's how, you know, you can't be a code monkey anymore.
+You need to think strategically.
+And so seniors can absolutely make the most of that, but juniors can learn that too.
+Alright, my closing question is gonna be practical for the people watching.
+If you could take the average AI enthusiast and give him like one or two action steps to do today to either improve his setup, improve his harness, learn something, what would those one or two things be?
+First thing I would do is I would delete every single skill, every single plug-in, every single MCP server, I would go back, I'd delete your claw.md, delete your agents.md, go back to absolutely nothing, and then observe the agent, see what it does.
+In my experience, everyone bloats up their context window with too much stuff, with too many instructions, go back to a blank slate and see what the agent does.
+Once you're seeing what the agent does in that basic um sort of mode, then layer things on top of it and make sure those things are procedures, procedure skills, not um ability skills.
+Layer things on that you yourself decide.
+And my skills repo is is a great place to start then.
+If you really miss something, if you really miss like brainstorming from superpowers, then bring that back.
+If you miss this, if you miss that, and make sure that you install them in a way that you can customize them, you can play around with them and experiment, you know.
+Um if you're noticing problems, then try to find solutions to fix those problems.
+And try as much as you can to delegate the implementation to an AFK agent.
+AFK is just an incredible way to work.
+It's just takes a little bit of setup, but once it's set up, it's just goes crazy.
+All right, Matt, appreciate your time.
+Where should people find you?
+Uh find me on Twitter, find me at aihero.dev, and I've got a newsletter where I post about all this stuff.
+So AIHero.dev.
+Especially if you want to learn about my skills and learn about updates to them, then go to AIHero.dev forward slash skills.
+Alright, I'm gonna link all of that below.
+Once again, thank you for your time, Matt, and have a great day.
+No worries, David.

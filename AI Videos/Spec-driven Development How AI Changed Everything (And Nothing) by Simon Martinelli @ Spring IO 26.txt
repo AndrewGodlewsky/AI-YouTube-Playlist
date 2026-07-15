@@ -1,0 +1,358 @@
+Okay, hello everybody.
+I like to talk to you about spec-driven development, but first I like to tell you a story.
+So I'm in a sports club and did track and field.
+I know you can't see it anymore.
+But we have great runners in Switzerland.
+One of them is Ditachi Camponci, who is the world champion in 100 meter hurdles.
+And if you are in a sports club like me, then you have plenty of requirements for software.
+So I'm doing software for my sports club for already 30 years now.
+We are organizing competitions for kids, and there I do software.
+But we also do other um activities, like we have uh beach party at the annual Swiss holiday, and there we need volunteers.
+And uh in 2004, during that party, someone from the club came to me and said, Hey Simon, uh you're a software engineer, you did software for us, and we need a new volunteer management system because the old one is very old, it has a lot of bugs, and it will be discontinued.
+And I heard that there is AI, and I'm certainly sure that you can do that.
+And I did that.
+So I started 2024 doing something called vibe coding.
+And uh who did wipe coding already of you.
+Who get lost during wipe coding at some point?
+Yes, and exactly that happened to me.
+I had no clue what I did.
+So I had kind of a volunteer management system that worked more or less, but I wanted to add in more features, but I had no clue if they were already there or not, and I had a lot of code, and I lost somehow track on what I'm doing.
+And so I said, hmm, I may have to shift, and then I heard about something called Spectrum Development.
+That was around Christmas 2025, 2000 uh 2024, and then I said, okay, that's a cool idea.
+I want to do that.
+But what are the specs?
+And so that's the topic of the talk.
+I will show you how I did it finally.
+Maybe some words about me.
+I'm doing software engineer for a very long time.
+I'm also teaching, I'm self-employed in Switzerland, I'm working for companies like insurance companies, wholesale, retail, government, um, you name it.
+And I heard first about spec-driven development on a page.
+It's called AI Native Dev.io.
+It sounds like something official, but in fact it's a website from a company called TESL, and TESL started during that time with spec-driven development.
+Currently they're doing more like skill management and stuff like that.
+But what they said was something that I really liked.
+So they told that you have three pillars.
+So you have uh spec-centric development, you have something called context-aware development, so you need some context that the AI agent knows what you really want to build.
+And then we have something called agent experience, so like developer experience or user experience.
+So you should have tools that work quite well or seeming seemingly, and you don't have to do a lot with that.
+And I was attracted by the idea that I should write specs and not code, because I didn't write code.
+So I in fact I don't write code for more than a year now.
+I just work uh with that process, also with my customers.
+And um, so I was really wrapping the head around what could specs be.
+And back then there were no tools, right?
+So we will come to the tools.
+So spec driven development, maybe what's important is you start always with the specification, not with the code.
+The question is who is starting with the specification?
+I will try to answer that uh as well.
+And the idea is that uh the specifications will be the intent of the application or the system that you want to build and serves as a contract between the business and the AI.
+And me as a software engineer in the middle, I see myself more like an enabler and not like someone that really does something.
+Then uh specs should be source of truth, so we don't change the code.
+That doesn't mean that we don't touch the code, but we really don't change the code if we think something is wrong.
+We always go back to the specs and figure out why the code doesn't reflect the specs, for example, and this helps to redo guesswork and probably may improve the quality.
+But there is also a warning, because when I started talking about spec driven development like more than a year ago now, uh people always compared it to something that we already had.
+Who remembers model-driven development or model-driven architecture?
+I did as well, so it's like more than 20 years ago.
+We had some tool called Open Architectureware, for example, where we created UML models, and then we created code from the UML model, and this was not working very well.
+Sometimes it worked very well, sometimes it doesn't.
+The problem was it was very difficult to define the whole model that the code was like you wanted to have it.
+But the warning here is it's not model-driven.
+So model driven, you could remove the code, regenerate the code from the model, and you get the same outcome every time.
+But AI is non-deterministic, that means you will not get the same output every time.
+So that doesn't mean that it doesn't implement the spec each time you do it.
+But it may do it a bit differently.
+And that's the same as you would have two developers, and you give an assignment or a task to one developer, one developer will create it like this, and the other will create it like that.
+As far as the outcome works, and works, it defines a bit what works means.
+For example, it passes the tests, then that's fine, right?
+So it really defines the um depends on what you mean by non-deterministic.
+Um, but here I really mean that the code doesn't look or may not look the same if you do it twice.
+And the last sentence is very important to me, so you're responsible for everything AI generates.
+So there is no way that AI could be responsible for what it does, so it's always you that have to be sure to make sure that the code works.
+Now, if you look at uh spec-driven development in practice, there are various tools.
+So, first of all, there's a process that's the process that I created.
+It's called the AI Unify Process.
+I will show you that.
+Uh, does someone remember rational unified process?
+I think all the people with the same haircut as I have, probably.
+And do someone have positive memories about the rational unified process?
+Sometimes, yeah.
+The problem with the unified process or most of these unified processes is that they are too big, right?
+Too many artifacts, too many roles, too many whatever, too many processes.
+But uh mine is lean, I will show you that in a minute.
+And there are tools.
+So there are, for example, Amazon Kiro or GitHub Spec Git or BMAT, that's very popular.
+But my problem with all of these tools is a bit I'm not working on Greenfield projects usually.
+So I'm working for big companies like government or insurance companies, for example, and there we don't do really new development.
+We add features or we modernize applications, but we don't start from scratch usually.
+So the specs should come from somewhere, maybe.
+And on the other hand, most of the tools, especially the BMAT tool, is very restrictive on how you have to do it.
+And uh I have a bit another take on AI-driven development, and that's what I like to uh show you.
+There's a website, it's called Unify Process Umai, and here you will find uh a process.
+So, my process that's for a greenfield project, by the way.
+Most often it starts with some kind of a vision.
+So some business people or whoever has an ID and want to build software, and then the regular requirements engineering process starts.
+So people are gathering requirements, um, they manage requirements, there's the international requirements engineering board, for example, uh, where most requirements engineers work along uh how they define the speci uh the certifications, for example.
+And then you have something like a requirements catalog.
+This could be user stories or documents or any other kind of specification or requirements that really doesn't matter.
+Uh what's important in my process is that from that you can also use using AI and derive
+What's important in my process is that from that you can also use using AI and derive two artifacts that are very important.
+One is a domain model, so you need to know here it's called entity model, but uh most often it's uh a fully domain model uh that you can maybe create using DDD practices, and then you have kind of a glossary and all the entities that you will have in your system.
+And on the other hand, uh I use system use cases.
+I will uh talk about that later on, that give you kind of specification that you can use to generate um tests and code from that, and very important everything that is generated will be reviewed, hopefully by someone, either by human or AI, it depends a bit on the process you do.
+But we also have other artifacts that we usually produce.
+I don't uh talk about that today, but software architecture is something that also can be derived from the requirements, so that's something that we usually do.
+And on the other hand, we have something called acceptance tests, and there we more or less test workflows and not just single use cases, right?
+So that's kind of uh split, and uh at the customer we work like this, so we as software engineers we are responsible for the system use cases, so we have uh high coverage on the system use cases, but we don't test the workflows, that's something that the test engineers do, and they work with uh workflow specifications that they use to test.
+That's uh the idea now.
+The question is why use cases.
+Um very old, um, Ivar Jacobson and other people, they were working on UML in 1992 around then, so I was 20 back in 1992, so it's a very long time.
+I didn't even work in software engineering back in the days.
+And the use cases that they created, and they are still more or less the same template, is that it adds a lot of context.
+Because a use case has a main flow, it could have alternative flows, it could have error flows, and it has precondition and post-conditions and business rules.
+And this perfectly works fine for certain types of applications.
+So, as I said, I work mostly for enterprises, so I'm doing business applications, and business applications are more or less always the same pattern, right?
+They have a lot of CRUD, so create read update, delete stuff or managing the master data, and they implement business use cases or they implement processes that have to be implemented by you.
+So these are more or less these applications also the in the keynote today where we were talking about um software in enterprises.
+And these system use cases I found they could work, so they are kind of uh unit of work, and this could be this specification.
+And so I started with uh with use cases, and it turned out that this really works.
+And uh the good thing about this form of specification, you can give the use case documentation to the people from business, you can even give them to the end users, and they will understand what's written there because this should reflect what they do with the system, right?
+And that's why I use uh these system use cases.
+We will see uh examples in a minute.
+So if we have uh greenfield project, you usually have two roles that are involved.
+So you have the requirements engineer that um or the business analyst or product owners, it depends uh how you name that role, that is working together with end users, with uh people from the business, and they create an entity model and use cases.
+And they may also use AI already to do that, by the way.
+So as I mentioned, the International Requirements Engineering Board, they have uh so called micro credential, it's called called AI for RE.
+So they have guidelines and prompts and stuff like that for requirements engineer, how they could work on requirements engineering and the requirements management with AI.
+And then we we get these use cases, and then we can use the AI agent to generate code and tests.
+We have the software engineer here who is responsible for the output.
+He can review that.
+So he will review the use case.
+So what we usually do in the process is we go ahead and first thing that we do, we let AI review the use case if it's ready for implementation, for example, and then we generate test and code.
+Depending on what you're doing, you could use also test driven development.
+So for example, if you're doing a REST API or a library or something, then test driven development works very well.
+If you're doing UI development, then test rim development may be kind of hard because you don't know exactly how the UI may look like before you start.
+But that's the green field flow.
+But usually we have a different flow.
+And the different flow is called, I call it brown field workflow.
+And in the last like seven years I was more or less working in modernization projects, and I'm currently working in two modernization projects, one for Covenant and another one where we kind of recreate the ERP system for the largest wholesale company in Switzerland, and we use that workflow.
+So here we don't start with the use cases, we start with what we have.
+So that means we take the code, we take uh documentation, we take Jira, we take confluence, everything that we can find and feed it to AI and let AI extract the use cases.
+We also have sometimes business processes that we can take to uh get an idea what use cases we could have in the system, and this will recreate the missing pieces that we have currently, and from there we can uh generate the new application.
+So we don't do something like Cobalt to Java transformation that Anthropic was talking about a few uh months ago.
+We really just reverse engineer the specification and then create the code.
+The reason for that is uh when we started with the modernization project three years ago, uh we were doing it manually, so without AI more or less.
+And then uh the guideline was don't create new features.
+We are we were not allowed to add new features because we want to to transform the old application, which was Eclipse RCP together with uh J BOS and DJBs to Spring Boot and Vadin as a front end, right?
+And uh when we finally went to into that uh process here, we realized that now we can do whatever we want.
+So as long as we can uh describe it in the specification, it really doesn't matter if it's an existing feature or a new feature.
+And this gave our project a huge boost because now the end users get new features that they were waiting for many years already because in the old system it was probably not so easy to implement, and we can do that now, and that has a very positive effect on the modernization project because usually modernization projects are not uh very well received because they change a lot for the end users and they prefer to stay with the old system.
+So that's kind of a benefit.
+Now for this talk here, because we are at Spring AO, I created something for you.
+I created a brown field approach for you.
+You may all know Spring Pet Clinic, right?
+If you haven't seen it, I can uh just code it.
+Does it run?
+No, then I start it.
+So Spring Pet Clinic is uh called Spring Pet Clinic, by the way, because for um Java E or J2, there was the PET store.
+That was like kind of the demo project for J2E, and Spring also was looking for kind of a similar project, and they created uh pet clinic.
+So that's the reason why.
+And what we can do here, we have a home screen, we can find owners by name, and uh then we can edit the owners and we can add pet visits, so we have something like that, and we also can list all the veterinarians that are working in our um pet clinic.
+So that's the idea of of this project, and it has an error page.
+So that's it.
+And what I did, I uh recreated the use cases for uh that project, but this time as uh use cases, and I want to create that as a new modern application.
+That was my idea.
+And what was created in fact was the entity model.
+So as you can see here, everything is code.
+So also the diagram here that's a mermaid uh ERD diagram that was created here that has just the names of the entities because you don't need the attributes here, that's just to visualize the dependencies between the entities, for example, and then we down here we have kind of tables with the attributes, description, uh tape, um precision lengths, and some validation rules, and that was extracted from the old code.
+And uh this will be then used for sure to create uh the data model and also the domain model.
+And on the other hand, we have recreated the use cases, and these use cases here.
+Let me make that a bit bigger.
+Um are grouped.
+So I didn't tell AI to group that, so that's something that it did.
+And uh we have a welcome page, we have the Federalist view, and we have the owner management and the error handling, more or less.
+So that's uh pretty much what we uh wanted.
+And uh then I uh told AI to also recreate the use cases.
+And here you see a use case for cloud code.
+I have a marketplace, so marketplace is kind of a way how we can distribute plugins for cloud code that can may contain skills, sub agents, uh, and MCP definitions.
+And um there is also a use case template, that's why it always looks the same.
+We also use, by the way, uh status tracking on the use case, so we don't do in all projects that I'm currently working, we don't use scrum anymore, so we don't have any sprints left.
+So we really work use case by use case, so to say, and that's more a combo flow and not uh uh uh scrum flow with fixed time boxes because that doesn't make sense.
+And to give you some numbers, so that's a very small use case, you know.
+So we can go through it.
+So we have the use cases, who's the actor, what's the goal, and then we have some uh preconditions.
+I mean, the first one is a celly precondition, you can delete that, that doesn't make sense, and then we have uh the main success uh scenario user clicks on a link and then it displays um the grid.
+Um here we don't have any requirements for the UI, but usually you have maybe UX designer who uses Figma, for example, and Figma is uh quite well integrated because it has an MCP server, that means also AI can generate Figma designs, but AI can also read to the MCP server the Figma design.
+So you don't need to export that somehow the AA can directly use that.
+That's a way to go.
+Or in another project in the government one, we don't want to change the look and feel of the UI, so we just use screenshots as the input for AI, and that's good enough to know the structure of the code.
+Here we have everything in text, so that means uh it tells that the grid has uh first name, last name, and then a comma-separated list of specialities, for example, and then we have some alternative flows because there must be a REST API, and we have some postcondition that uh what happens when it's when it works, and then we have some business rules.
+I mean the first one is not a business rule, that's more a constraint, that would be in a kind of a nonctional requirements documentation, and then we have other things that that may go here.
+And in practice, this use case could be very long.
+So we have use cases around 26 pages, for example.
+So if you would export it in in Word, and in the Government project, the relationship between requirements engineering and me as I'm the only developer currently for that proof of concept, and I work uh one day per week for them, and they have two full-time requirements engineers working on the specs.
+So there's quite a shift from uh software engineering to requirements, but this time it's uh for them it's a big chance because replacing the old system is quite difficult because no one knows what it actually does.
+So we have code and we have a lot of bugs and we have a lot of missing features in the existing application, and now we're trying to rewrite.
+So that's like a two phase thing.
+So we recreate the use cases that works pretty well from the code.
+And then they spend quite a lot of time, first of all, to go to the application and verify if the use case is correct.
+And then secondly, verify if the use case does what it should do, because in some cases that's not what the application currently does.
+So that's a lot of work on the requirements engineering side.
+On the ERP modernization side, we don't have that much effort because we just can recreate the use cases.
+And we as developers, because we are exports in the system, can re do the review by our own.
+So we know the existing system, or not I, but the other people working with me know the system so well that they can review the use case.
+So we are not uh having requirements engineers on that side.
+And that's it.
+And uh I already um started the application or created the application for you.
+So some advice um do the scaffolding of the of the application by yourself.
+So go to start.spring.io and uh create your application, maybe also follow what Daniel was talking about before.
+So create your security configuration by your own, maybe with the help of AI, but don't use, for example, cloud code to create your application.
+Because if you do that, the next step that you have to do is to modernize this application, because cloud code will probably create the Spring Boot 3.7 application and not a 4.05 or something, right?
+So it's better to do that by your own.
+And you can also use uh guidelines for I will show that for testing and and for uh for the application.
+And that's the first view that I already created because that's just displaying the picture.
+The design is a bit different because I didn't tell how the design should look like.
+Um but uh what I like to show you is if we want to implement the use case too.
+So this uh let's go back to the old application here.
+So we want to uh view the list of uh the Fed errors, uh we can just go here and as I said I have uh some plugins for uh cloud code and I just can type implement use case 002.
+So that means I don't do any prompting here.
+So the question is where's the prompt?
+This uh slash but in uh AI up what in JUK implement is a skill.
+So in the beginning, Cloud Code does distinguish between commands and skills, now everything everything is a skill, and you can directly call skills.
+And if you go to uh the marketplace, for example, that's simple GitHub repo, then we can find this skill somewhere here.
+That's the implement skill, that's just the skill uh markdown.
+By the way, that's more or less the agent skill standard.
+And uh could also be used with GitHub Copilot or any other tool.
+Just the marketplace and the plugins are uh specific for um cloud code.
+And here you see a skill.
+And the skill has a name, obviously, that's how you call it.
+And then you have description.
+So this part here is called the front matter, and this tells AI when to use the skill.
+So in my case I don't it doesn't have to figure out to use it because I directly call it.
+But if I would say just implement use case zero zero two without the slash in front, then it will probably find that because here in the front matter says if I the user wants to implement the use case or build a UI or something like that, use that skill.
+And there are tools like Tesla, for example, where you can validate your skill.
+So they can evaluate your skill if the skill is is okay, if the skill is used or can be used.
+They even work on testing tools that they use or execute the skill somehow and then uh monitor the output and give you advice how you can uh improve the skill.
+And that's what I also did here for that skill.
+And what we have here is we have some uh don'ts and to's and the workflow and stuff like that, right?
+And this skill here is specific because I'm using VADIN and Chulk as uh libraries.
+I'm also working for a customer that is using.NET, so we are modernizing um also kind of uh an ERP system that is uh in forms with uh direct access to the database, so a two-layer application or a client server application, and we are creating something new with the React and the.NET framework, and there we have specially created skills for that stack.
+So the skills should match the stack that you're using or the things that you use.
+There are also um skills that are not relevant, uh not uh related to a stack.
+They are in this AA up core.
+And here, for example, we have uh use case, not the use case diagram, but the use case spec skill.
+And here in this skill um we have instructions as before, and we also have a template.
+So that's why the use case description in my example pet clinic project looks like that, because it used the template from here.
+So you can feed a lot of things, but you should be careful because skills, if you don't know where they come from, and you don't review the skills, can be dangerous.
+So skills can be used to do prompt injection or a lot of other bad things.
+Um, and that's why you should really take care which skills you want to install and and use by the end.
+A lot of companies or people are working currently on skill management because somehow you have to share them.
+As I said, it's uh here it's it works out of the box because it's uh integrating cloud code.
+But if you have different uh agents, then you may have uh centralized agent skill management something, but we don't have yet something that I would call um a perfect solution.
+So that's here.
+So here I get asked for something, and we let it run.
+It takes around uh usually three minutes or something to create that.
+Now I already talked about skills, so you can use that to um have repeatable skills to find that all the people working in the project have the same skills, so that means either you have company-wide skills or you have puppet skills, but you can also have skills that are for the project, then you can just uh put it to the Git repo and uh everybody can use it.
+Another thing that uh is also in my opinion quite uh useful are MCP servers.
+For uh Java, there are, for example, from James Ward, who is also here.
+Uh he has uh created a Java doc MCP server, so the agent can use the Java doc uh directly.
+Um then we have, for example, a Vadin MCP server that was created by the Wadin team who is here.
+Um and I created one for JUC and one for Caribou testing, that's um a testing framework.
+And these are very helpful.
+And there is a debate if you want to use MCPs or skills.
+A lot of people say you don't need MCP anymore, just use a CLI and the scale, and but that's not the truth because most of the time if you have MCP for documentation, they use a vector store, and then you can do vector search for similarities search, for example, which is more efficient, and that's why I still prefer MCP server for them.
+And there are other guidelines.
+So, first of all, if you're doing Java development, uh you already have guidelines, and the guidelines is the POM XML or the Gradle file, where you define how the application should look like.
+I most often also use SpringModulit, so this already gives some structure in the application.
+And finally, in my example project, I created two guidelines, one for architecture, so it says, for example, package by feature, and then we have UI and the domain package inside and stuff like that.
+And we also have the testing, we don't do testing today, but um Vadin is special, so Vadin is server-side, it's not server-side rendering, but server-side programming model.
+That means you can test Vadin application, so-called browser-less.
+So, like you use a mock MVC, for example, you don't need a Tomcat to run a Vadin application, and these tests then run as fast as unitests, more or less.
+And so you could have many of them, and uh then we also have um uh for example, in in that example I will show you later on.
+Uh you have a use case, annotation that helps AI to drift to do the drift management, because sometimes you have a drift between implementation and specification, or specification and test, and you can use AI to fill.
+Okay, let's see how far we are here.
+That's done.
+So let's go ahead and restart that.
+So we have our FedRAIN table here, right?
+And obviously that was a very simple case, right?
+It can't fail, it even produces more or less similar results every time I run that.
+As long as I stay with the same tool and with the same model, then it produces kind of more or less deterministic results.
+So let's go to the main branch.
+Like this.
+What I created here for you is an example project, and you can see here that it has some tags.
+There's an initial tag where you can start with it.
+So that's kind of the reverse engineered project.
+And I also have a full implementation that you can see how this looks when it will be done.
+And this one for the last like five minutes, I like to show you the testing part of that.
+We go to the FED, for example.
+You see that the tests in that case here have the same name as the use case.
+So as I said, we really test use case, or we implement use case by use case, and we test use case per use case.
+So even if you have two use cases using the same view, for example, we have two tests, two separate tests.
+And these are regular Spring Boot tests with test containers.
+And these are so-called browserless tests.
+So that looks like this.
+So we can navigate to a view, we can get a grid from the UI, we can uh check the size, we can do assertions, we can get the first row, we can assert on the row content and stuff like that.
+So we have selectors, like you would do end-to-end testing.
+And as you have seen in my process, we also have the acceptance test, so the acceptance tests in my projects are done with play, right?
+And these are real black box tests, because these here are all white box tests.
+That means AI to create the test not only sees the spec, it also sees the implementation.
+And that means it tests what's implemented and specified, hopefully.
+And it hopefully finds out if there is a drift between implementation and specification, right?
+But these tests are just for us and are more kind of regression tests.
+The more important tests are the workflow tests with uh as end-to-end test because that's the truth for the user that he sees.
+But here to show you I created this uh annotation just for me that I have reference between an ID and the business rule, and I also have kind of a beta IntelliJ plugin where I can navigate from the business rule to the test and to the implementation and stuff like that, right?
+So that's that's kind of of the idea here.
+Now something that I also like to talk to you is about the impact of the architecture, because if you're doing spec driven development or AI-driven development at all, you should reduce the context.
+We heard about uh SpringModulate, which is great if you want to build a monolithic application, but if the monolith became big, so for example, DRP system that I'm talking about, we have over a thousand database tables in that system.
+So that's quite a big system.
+I also modernize the bigger one which has double the size in database tables, and that's simply to pick.
+It's not too big for AI, but it's also too big for humans.
+So you have a huge load if you're looking at the whole system, so it's probably better if you split it, and my preferred way to split that this self-contained system, because I try to keep UI versus logic and database in silo in a vertical slice, and that's also very very useful for AI.
+And what's also very useful is if you have kind of a full stack framework.
+So this may be VADIN, as I do, this could be timely, for example, or JT or something, or server-side render it, but you could also, we are here on a Java conference, but you can also use like React full stack, for example, and then you have a single JavaScript stack.
+The reason for that is that you just have to create the card rays and guidelines for one ecosystem.
+So in Switzerland, it's very popular to have Angular in the front end and Spring Boot in the back end.
+So that's called the government stack, or I call it the government stack.
+And there you have a problem, right?
+Because everything you do, skills, MCP servers, guardrails, guidelines, all the files, has to be created for both stacks.
+And that's kind of more work, let's say it like that.
+But it really depends on what you really build.
+Microservices, on the other hand, may also be a problem or not a problem, but you have to find a way how to work with that.
+Because if you work with AI on a use case, for example, you need all the code that is involved in the use case locally, or wherever your agent runs, right?
+This it can also run on a pipeline or on a build server or something.
+But you need kind of, I would say, probably a monorepo where everything is included to work efficiently with AI.
+Or you need, if you use microservices, a very good open API documentation, that AI can figure out which API must be called depending on the use case, right?
+So that's kind of a trade-off.
+I would say uh modular monolith probably, as uh Oliver said in the morning, is probably the best starting point also for AI.
+Cool.
+So uh to conclude, in my opinion or in my experience now, specs help to reduce the non-deternism.
+So if I would do wipe coding, I would get something.
+But I would have to read the code and to reprompt, and so I can really rely on the specs and and uh check them out.
+So we have uh very good results.
+Um to be honest, we don't do everything like that.
+So this spec-driven thing works very well for this business application types, right?
+So if we have complex business logic, for example, this is very often done more in a test-driven way, where the tests are written first or generated first, and then the code is generated last, but not based on a use case, probably, maybe more on an interface specification, so to say.
+Then what's also important for me as someone working on software modernization projects, spec driven may become way more sustainable.
+Means if we have now the ERP system fully spec, we could go ahead and recreate it in 10 years, maybe, hopefully.
+Because AI will be better and faster, I assume, and then we can just uh generate that in another stack.
+But currently, uh, and that's very important, you should review, understand, and test everything by euro.
+So you should really look at the code, and there it's beneficial if you know the stack very well.
+So because I know Vadin and Truke for many years already, I just can scan the code.
+So I don't need to read every line, because if I look at the code, we can maybe do that the last minute or so.
+Uh what it created here, or let's switch back, or no, let's use that, it doesn't really matter which one.
+We have uh repository, and uh I know that that works or looks good because I know Juke, right?
+We also have uh record here, that's also probably a good thing, and that's it, right?
+If I would do the same uh demo with uh JavaScript, for example, which I also do, so I do workshops on spectrum development and also had a customer who said you must do JavaScript with React and React server components and stuff, and I looked at the code and I didn't really understand what's going on.
+It worked, but that's the dangerous part of that, right?
+So you must understand the code.
+And on the other hand, architecture and domain knowledge is yours, or the companies, and not AI.
+So you really need to understand the domain, you need to understand the architecture.
+You should do also with the help of AI, the architecture work, and then you will get much better outcome when you do that like this.
+So that's it from my side.
+I think we have maybe one question.
+Someone has a question.
+No?
+All clear?
+Okay.
+Thanks a lot for coming.
+And I'm here tomorrow.
+If you have any questions or want to see a demo or something, just uh approach me and we can do that together.
+Thank you very much.

@@ -1,0 +1,1061 @@
+Well, let me ask you a question to see if you really believe what you're saying.
+If if you have a car and you know that when you get in the car, there's a point one percent chance that you will crash the car.
+If crashing the car destroys all of humanity, the world, Earth is gone the instant you crash the car.
+Are you gonna drive the car to work every day?
+Okay, fair fair enough, I wouldn't.
+Then why are we talking about this car analogy?
+You keep bringing it up.
+Welcome to Doom Debates.
+My guest today, Casey Muratori is a video game developer, writer, and one of the top programming educators on YouTube.
+He is responsible for developing software that's been used inside thousands of games like Destiny, Gears of War, and Age of Empires.
+He helped make The Witness, a game that's been regarded as one of the top releases of the 2010s.
+He posts programming interviews and insights on his channel, Molly Rocket, and is a regular guest on the stand-up podcast hosted by The Primogen.
+He recently started waiting through AI, a podcast he co-hosts with AI engineer Dmitri Spanos.
+It's a grounded hype-free tour of AI and what it means for artists and programmers, but for an AI doomer like me, you know there's a big topic I'm dying to hear about.
+So I'm excited to talk to Casey and see what a world-class coder makes of the AI Doom claims.
+Casey Muratori, welcome to Doom Debates.
+Thank you.
+It's great to be here.
+You've had an amazing career in software and video game development.
+What do you consider to be the core skills that have led to your success?
+Gosh, I don't know.
+Uh I mean, I guess I would say just being around a long time.
+That kind of is the main thing for software development and games.
+Uh a certain amount of intellectual curiosity, just learning about things you don't know.
+I got into it a long, long time ago.
+I mean, I started programming, I mean, back in the early 80s when I was just a little kid.
+And ever since then, I've just liked working on games.
+I've liked learning things about how games are made.
+And so, you know, eventually you stick at it long enough.
+Uh you you get good enough to contribute, right?
+At least that's the way I look at it.
+Totally.
+I caught up with you uh in in the crypto arc, right?
+This is a few years ago, right now, right?
+So you did the series where you tried to figure out like what the heck is going on with crypto, right?
+You remember that?
+I I do uh because I I felt like so obviously the technical aspects of crypto are easy for me to understand because that is in my domain, meaning understanding technology, I read a lot of research papers.
+Uh, you know, I I understand the technology behind things like cryptocurrency, but the technology is only one part of it, much like AI now, right?
+Uh the technology, like literally how the thing works is something that I can understand because that is something that I normally work with, right?
+It's it's within the domain I normally work with.
+But what people think it's going to do, how it's going to affect society, what they're going to try to encourage or other people to do with it and all that is a completely different question.
+And so with the crypto side of things, I just wanna like I look at the technology as like this is not very interesting technology to me.
+Like the, you know, I assess, you know, the technology based on what it does, and I was like, this is not how I would want this stuff to be.
+You know, if we were designing a new way of doing payment processing, I'd be like, this is probably not how I do it.
+And so what I wanted to do is just hear from people in that space about like, you know, what what why do they think this is good or you know, whatever.
+And so I, although it didn't really change my mind on cryptocurrency, I didn't come away from that thinking it was great or anything like that.
+I still really enjoyed doing that.
+Like I enjoy hearing from people.
+I enjoy hearing from people I disagree with.
+I enjoy hearing from people who have different uh opinions than me anyway.
+So I I'm happy I did it, even though um I would say in general, I came out of it still going like, yeah, I still don't like this technology very much, but at least now I kind of understand the the um the goals of the people who do and their mindset and so on, and I think that's valuable.
+Yeah, well, I think you came out of that looking really good because now it's been what, four years already since that whole bubble, and you know, the Bitcoin price is like lower than it was three years ago, right?
+It's had a negative return while the SP and the Nasdaq have been on a tear.
+The crypto funds have all pivoted into AI funds or shut down altogether.
+Technically, A16Z is still launching new crypto funds because you know there's there's some people who won't give it up, right?
+Who are still holdling.
+But is it fair to conclude, you know, stick a fork in it, the crypto dream is kind of dead.
+Well, I mean, uh at the risk of talking too much about crypto on an on an AI podcast, uh, I would say I think as with anything, I think there's an incredible amount of subtlety that needs to be appreciated.
+I think that certainly the hypsters of that era, they were wrong.
+But that's not the same thing as saying there isn't like technologies don't simply die just because they had one failed push, right?
+Or in crypto two failed pushes, you might say, because there was one kind of an earlier one than that.
+And uh I think that uh there's still underlying goals to cryptocurrency that do make sense and that I disagree with them about the best way to solve those things, but I don't think that's the same as saying that it's just like that someone was right and someone was wrong.
+Like I I don't see it, I don't see it as black and white as that.
+I wouldn't use the phrase I came out of that looking good as if I had this like specific point to make, right?
+What I would say is I think maybe I was right about what I think are the ways in which society actually processes these kinds of transitions.
+And I think they were maybe a little bit more they were thinking of it from a much more abstract standpoint that didn't deal with some of the on-the-ground realities.
+But I don't think that means that there isn't a future for different kinds of digital payment, right?
+I don't think that means that like all of the dreams of cryptocurrency are dead and we've proved it, and they're here is their gravestone.
+I think that would be premature.
+So I'm I'm not willing to I'm not only not willing to put a fork in it, I'm also not, I wouldn't also say that that there's nothing to learn from or nothing, no path forward, right?
+I didn't, I didn't see it that way.
+And so it's a I just always want to make that separation because yeah, there are some hypsters, there's some bad actors, and those people are as bad as you think they were.
+But that's not everybody, and I think it's important to point that out.
+God, got it.
+Okay, so my own position, uh, I don't know if some viewers remember this, but back in 2022, before the Chat GPT breakthrough and before people like me really perked up and started being obsessed with AI, I was spending a lot of time pointing out how dumb crypto was, and I liked Casey's channel during that time.
+Maybe he wasn't as opinionated as I was, but I just saw so many in insane pitches, you know, like A16Z and Chris Dixon being like, listen, you're not gonna have to rent things in your life.
+You're gonna be able to own things you can finally own instead of just renting.
+And I'm like, uh, couldn't I already own like a house and a car?
+Like what specifically am I going to own?
+He's like, tokens, man.
+Tokens are going to revolutionize.
+Uh so from my perspective, uh, I thought it was interesting also on an epistemological level.
+Like it told me this meta insight about people's knowledge state, specifically that I can basically debug why something is dumb and publish like a simple proof.
+And yet the dumbness will continue and billions of dollars will be thrown at it.
+And when I talk about a simple proof, my proof that crypto is dumb is this.
+Blockchain is just a really elaborate double spend decentralization prevent like decentralized double spend prevention.
+That's all Satoshi's paper was.
+And we've just never mapped decentralized double spend prevention to any useful applications.
+So everything else is just hype.
+Yeah, I mean, like I said, I don't disagree with the fundamental take that the technology itself is largely useless.
+I I do think that blockchain is not particularly interesting for a number of reasons, right?
+Um but again, it doesn't mean that it's the end, right?
+It's like there's there's a certain amount of I mean, there's no question in my mind that if you look at the arc of history, it tends to look like having systems which hit a peak and then sort of have a slow decline and eventually are replaced by other systems, right?
+And if you think about how do we how do we deal with things like allocating human effort, which is largely what, you know, or or scarce resources, which is largely what money is about, right?
+Um I don't know that the one we have today is the final one, right?
+It's very possible, like there's so many things you could look at in our current system and say this is not optimal, that it's easy to imagine that at some point we will have some evolutionary process that replaces the current system with a better system, just like the system we have today replaced earlier systems that were less good, right?
+And so the reason that I say that I don't like to think of cryptocurrency as just one thing that failed and someone was right and someone was wrong.
+That is something you could say about specifics, but it's not something that we might say about what the future of digital currency and cryptography's involvement in currency is.
+And so I just I don't think it's fair to count it entirely out.
+That's what I would say.
+Although I obviously agree that I don't think Bitcoin solves a real problem personally.
+But that's that's separate from dismissing the entire thing or thinking that it might never evolve into something eventually.
+Aaron Powell Okay.
+Well, I think you've just pulled a high ground maneuver.
+That's a term coined by the late Scott Adams, right?
+So that I'll be like, wow, this is the whole idea.
+Well, again, decentralized ledgers, yeah, yeah.
+This is why I say that I I like talking to people about things and having um and having like an earnest conversation about what's going on because I feel like if they're not trying to debate you directly, if they're if they're actually having a conversation with you, right?
+Then you can find out what the common goals are that you have or the common problems that you see are.
+And I definitely talked to some people who I felt like had a very sane opinion about what the technology actually did and saw it as sort of like a stepping stone towards things that we could do in the future.
+And so I don't want to throw those people under the bus just because there are tons of people who I might throw under the bus who are also in that movement, right?
+Um that's all.
+So it's not really a high ground maneuver.
+And like I said, I don't really disagree with your point on from a technological standpoint.
+It's just I think there um, there's always something to be gained for thinking about what was trying to be done, and is there are there avenues for pursuing that in the future that that maybe look a little different from what we have currently, right?
+So that's all.
+Yeah, no, sounds good.
+Well, we're just gonna make the point too strong.
+No, no, you're you're good.
+Uh we're gonna when we get into AI doom, we'll see who can take the higher ground on the other person.
+I think we're we're both we both have the ability to be gracious and open-minded.
+Okay, okay.
+Let's get a little background on AI.
+Obviously, you've got a rich career in software engineering, and you are somebody who really loves the craft, right?
+It's kind of like your identity and you just like you even like doing it for the sake of it, even though you you do it and you get results.
+You get great results, but you also love the craft.
+Is that a good characterization?
+Aaron Powell Uh, yeah, I mean, it's I um I think I said in previous interviews uh where people ask about this topic, because obviously it's the hot topic today, so everyone's always asking about AI.
+What I've said many times there is just that like it's it's sort of an accident that I get paid to do this, right?
+Like I could imagine a different world in which this was more like you know, something I had to do for a hobby because it wasn't big business, right?
+Uh so it it's kind of just an a question of when I was born happened to land in like a time frame when people were paying a lot of money for people to do computer programming.
+And so this is also how I try to explain to people why I don't really care about LLM code generation very much.
+It's just because it's like I I don't really think of I'm I'm not someone who just does this to try and get the paycheck as fast as possible, right?
+And so I don't really care that much about speeding up a task that I wanted to do.
+And so it's less usually about me assessing their claims about whether it really would speed me up or not, and more just about I'm like, I this is what I like doing.
+So, you know, if it has to become a hobby for me instead, that's fine too.
+But it doesn't, you know, it doesn't really affect my opinion of this thing.
+Uh it's I've likened it before to things like a drum machine.
+If I enjoyed playing the drums, what would be the point of a drum machine?
+Nothing, really.
+Uh so I've heard you talk, you seem to be on the really high end of having a hundred percent of your job be enjoyable to you or like very close to it, because I I've also been a lifelong programmer.
+And if you caught me at age nine, I'd be writing basic programs uh on on my computer, you know, and my console, uh just printing out you know, numbers in the shape of a triangle, like stuff like that.
+I got into programming really young, and I wasn't getting paid to do that, right?
+So I I got to do a career that was the same thing as my childhood hobby.
+But after a few years, I did get to the point in my career where the majority of the code I was writing was like, uh, I don't like this part.
+I'm uh you know, I this is not worth my time.
+I wish I had a junior programmer, but the junior programmer would still cost like six figures, so I might as well just do it myself.
+I don't have like that much work.
+So I felt like I was spending a lot of time doing stuff that I'd prefer to skip over.
+And then in this year, 2026, I actually am able to skip over it, which feels pretty crazy.
+But from your perspective, it's like, uh, why skip over anything, right?
+Aaron Ross Powell Well, I guess I would say it a little bit differently than that.
+I guess what I would say is if you find that there's something that you would prefer to skip over, that's just a good example of the fact that that part of the job was done very poorly.
+Because uh and and this is also uh one way that I've described the current use of LLMs is that people created a terrible software ecosystem and now are trying to solve the problem that they created by making something that deals with the terrible software ecosystem for them.
+And while I don't disagree with that approach from a purely pragmatic standpoint, it's like, well, we created a huge mess that we don't want to clean up, so we're just gonna paper it over with these LLMs.
+I certainly wouldn't want anything to do with that, right?
+I think the last thing you want to do when you've created an absolute disaster is then to say that the solution to that disaster is to build another pile on top of it, right?
+Which is basically like LLEM.
+LLM created code to deal with the garbage human code that we created beforehand is not that does not sound like a solution to me at all, right?
+And so that part I would state a little bit more strongly against.
+That is separate from I'm using LLM to create code, period, which means I'm doing it to create code that I would have enjoyed writing by hand instead.
+Right.
+And so what I'm saying is that the latter is the one that I think a lot of people now just they just they maybe never liked programming at all, for all I know, because they would rather just have the LLM create code for them, even if it was something that is not a um, I guess what I what I would describe as janitorial work or whatever the you know, whatever the thing is that you were describing.
+Right.
+Uh you know, th there's this idea of uh like inherent versus uh incidental complexity, or I don't know what's your uh preferred like essential versus accidental complexity, right?
+Yeah.
+The way you're framing things, you're kind of uh you're you're saying all complexity must be incidental complexity, but don't you think there's also plenty of essential complexity, which is just uh annoying to deal with.
+So I guess what I would say is if you don't like dealing with inherent complexity, then you don't like programming.
+Yeah, yeah.
+Well, I'll give you an example.
+Okay, so today I whipped up a dashboard and it was just like a random dashboard, like, hey, I would like to see things this way.
+Can you make me a user interface where you present, you pull the week-to-week data of this particular aggregation?
+Can you do that?
+And if it weren't for AI, maybe I would have manually run a couple SQL queries and be like, okay, that's good enough for now, right?
+I'm not going to go make a whole dashboard complete with like progress bars, and I had it like color code, and like, oh, can you render it like this?
+Uh so do you really think that me waiting through the code to make that particular dashboard would have been a good use of time?
+Well, again, I would ask why would it be anything more than just typing in a couple lines that are basically APIs that look exactly like what you described.
+Most people, when they type in the prompt for what they wanted their AI to do, that's what the code normally looks like for a properly written library, right?
+If what you wanted was show this button, show this button, when you push this button, do this, that's what the code should look like.
+If your code instead looks like 3,000 lines, then that just meant you did a really crappy job on everything below it, right?
+And so to me, I not only do I not like want that papered over, I actually want specifically myself to have to experience that because that lets me know, oh crap, this library sucks.
+It's massively overcomplicated.
+I should go make a much better version of that thing first before I go forwards, because otherwise all I'm doing is multiplying the size and complexity of the layer above it because the underlying abstraction was bad.
+And so to me, again, none of that holds water, what you're saying, right?
+Inherent complexity to me is like the simplex algorithm, right?
+Or uh or a linear complementarity problem.
+That is an example of inherent complexity, because it's like this is the only known way to do this kind of optimization.
+And if the qu if the answer is I don't want to do that, then I would say that person must not like programming.
+Because to me, that is programming.
+It's like learning about this type of problem, figuring out the ways in which we can solve it, and then making a nice like minimal, you know, program that does this thing well and efficiently.
+To me, that is what programming is.
+And so suggesting that I would want a machine to do it just means I don't want to do it, which again is fine if all you want is the end product.
+But if you're talking to someone who is literally telling you that they like this procedure, hopefully you can see why having an LLM do the part they wanted to do is not a very compelling argument to them because that you're basically just taking it, you're you're telling them to use a drum machine because it's faster than learning to play the drums, but they're telling you that what they want to do is play the drums.
+I totally understand what you're saying.
+And I've internalized that message uh pretty young.
+Uh when I was a cocky 21-year-old junior engineer, I remember my LinkedIn bio used to say something like, I don't write code for machines.
+I just write the most expressive possible code for other people and for myself to read.
+And it's just a bonus that the machines can read it, right?
+Because code, good code is just intent, right?
+So I I know where you're coming from.
+That's what I think.
+Maybe I'd disagree with that too, but okay.
+Oh, yeah.
+Okay, how's that?
+Well, to me, uh programming is is intimately tied to the machine, right?
+It's like the idea of programming is telling a machine what to do, right?
+It's telling a machine what to do in the you're trying to have a minimal description that maps to the minimal set of things the machine does to solve that problem, right?
+So those things are intimately coupled, and they can't really be separated to me.
+Yeah.
+So I I guess uh there's this concept of like programming by spec document, right?
+And that's kind of what I've moved to, and plus I have the additional bonus that I don't even really write the spec document.
+It's more like I just write a little kernel of the spec document, and then the spec document appears before me, and then I just press yes or no, and most often it's yes.
+So do you really think that this kind of spec language, which is like human English, do you really think that machines, like there is some machine readable language?
+And when I say machine readable, I mean like using a compiler, right, with an old-style uh grammatically parsable syntax, right?
+Like uh the you know, much more constrained than English.
+Do you really think there's like a one-to-one mapping where everything I want to express as a spec document has like a programming language representation that's as expressive to a human?
+So I guess I'm not sure I understand the question.
+Again, I will say a spec document to me is not programming, right?
+A spec document is something that a manager does, right?
+So a spec document, if I want to be a manager, then what you're saying makes perfect sense.
+I'm gonna write a spec document.
+I'm gonna go to my clients or the customer, whoever, you know, however you want to describe it.
+I'm gonna have discussions with them.
+I'm gonna say, hey, uh, you know, what sort of stuff do you need from this dashboard like that you were talking about?
+You know, what do you want to see?
+How do you, you know, what kind of stuff does it run on?
+Okay, I gather my requirements, I make uh a little document that says, all right, here's sort of the stuff that we need, and then I hand it off to somebody and they make it happen, right?
+And that's what you're describing.
+If that's what you like doing, again, great.
+Totally fine with me.
+Um, you know, I may complain if the thing that comes out the other end as it often does today with LLMs is really buggy or slow or whatever, right?
+So I may complain about the current quality level of that thing, but that can be improved, right?
+Like in other words, as as AI coding improves, that hopefully gets better.
+Or I mean, maybe it, you know, maybe it doesn't, and then we're all in trouble.
+But assuming that it continues to get better, that will get solved at some point.
+For someone who likes to program, meaning I like to make the machine do things by telling the machine what to do, like literally telling the machine what the machine should do.
+None of that is interesting to me.
+I have literally no interest whatsoever in writing a spec document for anything.
+I've never written one in my life, I don't think, and I don't intend to start, right?
+So you say you've never written a spec document, but you haven't written an assembly, correct?
+All the time, yeah.
+I write a s I wrote an assembly last week.
+Okay, okay, but most of your programming isn't assembly, right?
+I don't mostly program assembly, but I know the assembly for everything.
+So when I like I always am in the debugger with the assembly view up, and I often am one of the people who complains because I'm like the compiler did not generate what it should have generated here.
+So the only thing that I look at in that, you know, in those standpoints is the same kind of thing that I'm looking for when I create a uh library.
+I want the thing that I type in to map directly to something that I know what it will be before I type it in.
+I never want it filled in with things I didn't anticipate.
+I've talked about this with Dimitri on the podcast.
+It's why I don't think AI currently is a tool, quote unquote, because tools to me, uh, or at least my definition of a tool.
+So people can define tool however they want, it's an ambiguous term, right?
+My definition of a good tool is one that I know exactly what it will do.
+It just does that thing faster.
+There's no ambiguity.
+So when I say do this, I will get exactly this behavior out, is what I would prefer the most.
+And the degree to which I think that's true extends so far down the stack.
+Like I kind of get annoyed.
+Like if you gave me the option of having a completely in-order processor, for example, I would take that.
+Like I would take one that I could microcontrol.
+And if you look at the kinds of things I like to do in programming, they're about avoiding those things, avoiding things like, oh, I don't know, sometimes there's this frame hitch, or I don't know why the computer did that thing, but it's rare, so I don't care about it.
+It's like, yeah, I'm not that guy.
+I'm the guy who's like, hmm, let's go investigate why there is this little anomaly.
+I want to know exactly why it happened and so on.
+Exactly, which is why I have a great channel.
+Uh, do you avoid JavaScript because the compilation is so uh non-deterministic, or rather just like complicated?
+I mean, I wouldn't say that I avoid it because of that.
+I don't really use JavaScript, but it's it's less of a conscious decision and more that like I just have avoided web development in general, like so it doesn't really come up that much.
+Um I'm happy to program in JavaScript if I have to to get something done.
+But by the same token, like, you know, if I was in that space a lot, I would have less concerns about using something like an LLM because to me at that point I'm not really doing the kind of like if we're talking about literally just programming JavaScript script, like we were just going to take literally the act of programming JavaScript.
+You certainly can do things if you know like that, okay, this is going to be JavaScript run through V8.
+I certainly could predict what it was going to do.
+But if we're talking about like the broader scope of like, I'm using JavaScript to write some code that does like a Stripe transaction, right?
+Then to me, I'm not really programming.
+To me, that is the same, that is basically the same as using an LLM or writing the spec document because it's so grotesque, poorly designed, and just it's a mess.
+So there, and there is no possibility of me bringing order to that chaos.
+It's just a lost cause, right?
+And so when I look at something like that, I'm like, yeah, if this was my job all day, absolutely, because there's no way there's nothing, nothing I'm going to do is going to be any different than effectively the same process fed through English to an LLM.
+It's that far removed and that divorced from the act of programming that I wouldn't bother, you know, I wouldn't bother drawing a line myself about that.
+I just fortunately don't have to do that kind of code very often.
+Interesting.
+You know, I was gonna try to trap you in the argument.
+I was gonna try to say, do you really hate compilers if you're used to compilers and you're used to high-level languages?
+I that's this is just another high-level language, but you bit the bullet and you're like, no, I always unpack what my compiler is doing.
+I do hate compilers.
+Uh that's uh that's that's strong.
+It's not really true.
+Um I struggle with compilers a lot more today than I used to.
+And the reason for that is that it's it's common to be going through a compiler where the series of transformations it will do to the code are less predictable.
+Um there's many reasons for that.
+One is that they've decided to try to squeeze like every last little ounce of you know performance out of what they can to try and take, you know, various benchmarks and get better on them or whatever else it is.
+So, you know, just kind of the march of progress, just adding more things and more things to try and do it.
+But the other one is they're revved very frequently now.
+And so one thing that I will find is that a compiler will generate a particular piece of code on this particular point release, and then in some other point release, it will generate a different thing for that same piece of code, and the different thing is like very wrong.
+And that annoys me a lot because it's like I want, I want guarantees at at this level where I can know that once I've inspected something and it's being done properly that I don't have to look at it again.
+And so, yeah, compilers do piss me off a lot these days.
+And it's I don't get mad at the developers of this because they have a very hard problem.
+And also uh what they're trying to do is in a sense, like noble, right?
+They're trying to improve the generation of of code over time.
+But if it were up to me and compilers were somehow written only for me, which is never gonna happen because I'm in the vast minority of people, I would much prefer a far more direct idea of what compilation is.
+Because I know what I want to tell the compiler to do, and I know what I want it to generate for assembly language code.
+So I would much prefer a direct translation layer, right?
+Much like assembly language is direct translation, I would prefer like a higher-level language that's basically still direct translation, and I'll go ahead and in that high-level language, I will mark up for you how I wanted you.
+And I'll go ahead and in that high-level language, I will mark up for you how I wanted you to produce these.
+I don't want you to perform the transformations of your own accord.
+And I think I'm in relatively good company there.
+If you go back and read any of sort of the forefathers of computer science, so you know, your Tony Hoore, your Dykstra, your uh your neuth, like all the those people.
+If you looked at what they talked about, sort of getting to eventually.
+It was not, oh, we'll have this compiler that magically optimizes everything and we have no idea what it did.
+It was always like, oh, there'll be a high-level language that lets us specify what we wanted the good code to be, and then it will do sort of the menial work that is just the automated process we were going to do anyway, right?
+And so I feel like to me, that is what I would have preferred.
+It's just not what we ended up with.
+For obvious reasons, is because people like would that they want the thing that you're talking about.
+They wanted the spec-based programming.
+So that's what high-level languages is consistently move towards, uh, not the we're trying to program the computer more directly.
+For a number of reasons, like I said, possibly very good reasons, but again, remember, I'm coming at it from I like telling the machine what to do.
+Yeah, maybe a good boundary between what you personally like and dislike is you're okay with the idea of compilation, right?
+You're okay with not writing ones and zeros that go straight into the microprocessor.
+But you really want the compilation to be very simple and predictable as opposed to compilation as constraint satisfaction, right?
+Like you have to solve a hard puzzle to optimally compile your program.
+Uh the biggest thing I just want is predictability, right?
+What I want is when I type in this thing in the high-level language that I know what it will turn into in machine code.
+And if I can't do that, we have a problem, right?
+Now, I'm willing to accept some wiggle room, right?
+Because it's like, well, there's probably some amount of flexibility where I wouldn't complain, right?
+It's like, okay, you know, is this going to be an ad or a sub here, right?
+Because I could add negative one or I could subtract what, right?
+Those are two different instructions technically or something like that, right?
+Maybe there are some things that we consider equivalent down at the hardware level, more or less, when we look at what is actually going on there.
+If like we boil it down and like, you know, in this circumstance, it doesn't matter which one is used.
+We could sort of take those out.
+So there is room.
+I'm willing to concede that there is a uh that the space is not literally a point.
+But the the difference between the relatively small point that I the relatively small area that I would be willing to draw the line around and the utterly massive one that I wrote a spec document goes around is is really just too far to span, right?
+Uh in in terms of me getting on board with with the other kind of thing.
+Understood.
+Which again, just to reiterate, it's not that I don't see the value in it, right?
+Like I'm not suggesting other people can't or shouldn't do this.
+I'm just saying for me, not very much fun.
+Okay, yeah.
+So with with the AI future, I'm envisioning where we're going, is that the code will just be a big comment with no code.
+It'll just be the comments.
+Or you can imagine comments with code next to it.
+And today, the computer skips the comments and it only executes the code.
+But ironically, I think we're moving into a future where the comments stay, and then maybe every day at the beginning of the day, the code just gets wiped out and regenerated according to the latest AI on what satisfies all of those comments and constraints the best, which I know is your nightmare.
+That's the bad kind of compiler.
+But I think that's where we're headed because it's incredibly efficient.
+Well, define efficient.
+It's efficient for the human to write.
+Yes.
+Uh so I guess what I would say is if I were to categorize the current arc of software, even prior, so I would take AI out of the equation entirely because I don't even think we need it to make this statement.
+I would say that at least for the past 25 years or so, the ARC has been making less and less efficient software on almost every axis, meaning less efficient running on the computer, less efficient in terms of the amount of time it takes someone to actually do things, because like the wait times for the user have gotten incredibly large nowadays.
+People are waiting two, three seconds for things, pages to load when you know if you looked at the the old days before you started having everything go to a cloud, it would have just been instant, even on very old machines.
+I don't see AI as really that material of a change in that.
+They are just the latest way in which people are sacrificing efficiency of the outcome of the software for the efficiency of the people writing the software.
+Now that doesn't have to be the case.
+We could imagine a hypothetical improvement in AI where the AIs are focused a lot on trying to put back in the efficiency that the humans have forgotten about, right?
+Hey, you gave me this spec document, and boy, the way you kind of describe this was really bad.
+I'm gonna kind of re-architect it because I'm an AI that's been trained better than you, right?
+Uh and I'm going to go make this software much more efficient than it should have been.
+You said run this thing on the cloud.
+I know that that was dumb.
+I'm going to run it locally, right?
+Like whatever it is.
+Um I could imagine AI eventually reversing that trend.
+So I don't want to sound like an AI pessimist here, because that's why I wanted to take AI out of that equation.
+I don't think AI is to blame for the current terrible software experience I have when I use my computer.
+I think humans are to blame for that.
+And I could believe it hasn't happened yet, but I could believe that in the future AI could be part of the solution to that problem if people started taking that seriously.
+I have a the project I was telling you about, uh my small business, uh it was performing slowly for a long time because uh I was in the failure mode that you talked about of like I was prioritizing my own time, right?
+I was trying to get things shipped, and as a result, you know, it had memory leaks, it had slowness.
+And I did point to AI at the website, and I was like, okay, this is slow, this part loads slowly.
+And it's actually done like massive optimizations, like rewritten big parts of the code.
+It's like, look, you can do like one big SQL query instead of like 10 SQL queries in a row, stuff like that.
+And I'm a programmer, so I actually understand this stuff, but I wouldn't allocate my own time to do it because it wouldn't quite be worth it.
+And the AI does it, and I can code review it, and I'm like, this is great.
+What do you think about it?
+My hope would be that eventually the AI is in general just going to output performant code to begin with, hopefully, right?
+And then that I think would be an improvement over what we had, because most code that I saw being written was not performant.
+So if the AI can reverse that trend, that would be a nice positive contribution, in my opinion, because otherwise, other than that, it's been a like I said, it's been a pretty unbroken 20-year streak of just things getting slower.
+Right, right, right.
+Yeah, no, I I'm telling you, you're gonna you're gonna see some fast software.
+I can I can tell you firsthand the performance of my software is far better than it ever would be if I didn't have this AI assistant.
+Well, that's good, right?
+Uh that's that's a plus.
+Totally.
+Um let's move into the future, right?
+Because that's really what we focus on here on Doom Debates, right?
+Is this idea of like where are things going?
+Where's the human species going, right?
+These are big questions.
+Okay.
+So a good starting point is where do you see AI's powers in 10 years?
+And for context, you know, there are uh super forecasters out there, uh, you know, the different AI companies, they've been surveyed, and it does seem like the median prediction about people who one would think would know what they're talking about.
+The median prediction is like, hey, sometime in the next five years, likely AI is going to be able to literally drop in and replace most white-collar workers at their jobs, even software engineers.
+That's like the likely prediction for five years from now.
+So without as context, what's your prediction?
+Well, I don't really have a prediction because it's not my field, right?
+Uh and I think in order to have an accurate prediction about what AI will or won't do later as opposed to what it's doing today, uh, you kind of have to be working with it day to day.
+And I don't mean working with it, meaning using it.
+I mean working with it as in like doing the actual training steps, to, you know, coming up with new sort of uh I guess for lack of better term, architecture diagrams for it, or even just, you know, I mean, one of the things that they're trying very hard to do, right, is to try and close the loop so that it can improve itself faster than they can improve it, right?
+And so, in order to know how close various, you know, improvements are, what their likelihood of failure is, um, what the cost will be to achieve them, all that sort of thing.
+I think if you're not actually working on it literally, I don't think your prediction's worth anything.
+And that includes myself.
+I just, I think it would just literally be pulled out of a out of a hat.
+And the reason I say that is because having worked on lots of technical problems in the past, you never can, you can never know, like it, we we have a saying interpolation works and extrapolation doesn't, right?
+Uh if I know a couple points in time and you want me to tell you where you probably were in between those points, sometimes that's okay.
+Like, you know, we probably won't be too far off.
+Uh if you want to know where we'll be outside of that range, it's really hard.
+And sometimes uh things progress in a smooth way, so they just look like they have been looking, and then your extrapolation will be okay.
+Other times you hit unexpected accelerants or unexpected decelerance.
+Really hard problems you didn't think were there, um, or uh really like fortuitous things that you weren't expecting to have happen, like serendipitously, uh, that make things go much further.
+And so I think the reason why I don't think people outside of the people literally working on frontier models uh day to day trying to get them improved, really have a chance of getting an accurate prediction is just because the only people who could really have a good guess on those things, and even their guesses aren't going to be great, but they'll at least be better are the people who can actually talk look at the specifics and try to think about what the specifics, what they're going to hit.
+Like each specific thing that we're doing and all the things that we will need to do, they might have guesses about where the gotchas might be or where the serendipitous parts might be.
+So they're at least in a better position than I would be.
+I mean, if your methodology is deferring to these experts, and these experts are saying median prediction, yep, five years.
+I mean, that is the official line from OpenAI anthropic, you know, Dario's warning everybody mass unemployment.
+So do you personally then assign, let's say, a greater than 20% chance that they're correct?
+Well, I think a greater than 20% is not very high.
+So I would say, yeah, it could easily be a greater than 20%.
+I mean, let's just say 20%, since it's a number that you threw out.
+Um, is there a 20% chance that it replaces all white collar work?
+Absolutely, there is.
+And I mean, just to give you some context for why I would say that that wouldn't surprise me.
+So there's two possible things that can happen other than just we have a completely smooth interpolation from where we are now, right?
+A completely smooth interpolation from where we are now would suggest that maybe five years from now won't necessarily be all white collar work, right?
+So maybe it's a little bit aggressive if we're just going completely smooth interpolation from where we are now and what we see in the past, right?
+But with any new technology like this, we simply have not tried that hard yet to find all of the things about it and all of the ways it works and all of the new ideas.
+We're just starting to throw all the horsepower we have at it.
+It's been like 10 years of people trying this stuff.
+That's it, right?
+The possibility of a breakthrough that has not yet been harnessed is still high, in my opinion.
+That is an actual opinion that I have, not deferring to experts.
+I'm just talking about the nature of technologies, right?
+So I completely agree.
+There's rich ground for break there.
+Yeah, go ahead.
+So if you're talking about a field which obviously goes back further than 10 years, but having trillions of dollars poured onto it, that only goes back a few years, right?
+And having this many people spend this much time trying to make it work, that's all very new.
+So in such an early time period, I think it would be very naive to assume that all of the breakthroughs have already been found.
+And so is the time between now and 2030 or 2031, whatever I think it's was it five years was the thing.
+Uh so 2031.
+Um suggesting that we know for certain that no breakthroughs that give us a like just a little discontinuous jump that's enough to to do white collar work in general.
+Um that sounds very presumptuous to me.
+I would definitely not say that that's you know, is 20% the right number?
+Well, okay, then I go back to the thing where I say that would be something you would need an expert to quantify, and they're still going to be wrong.
+Nobody knows that percentage chance.
+But I certainly can't give you a percentage chance because I simply don't know where we're at on all of the little things.
+So nobody outside of the various frontier labs necessarily knows all those things either, right?
+So you're only looking at your window into it and so on.
+So I think trying to put a specific number on that, I think would be hard even for somebody who's on the deep mind team or somebody who's on the, you know, Claude Code team or whatever.
+Uh it'd be hard even for them, but it'd be impossible for someone like me who isn't spending all of their time thinking about these things.
+Okay.
+I agree with you.
+Let's look a hundred years out or like the end of the century, just to get a time with plenty of tech progress can happen, okay?
+Is your default expectation when that amount of time happens, you know, enough time for plenty of iterations of progress and plenty of capital to be poured in and you know improvements building on improvements.
+By that point, what do you think the human brain will still be able to do that a software-based system won't be able to, if anything?
+Well, I guess that's kind of uh of a difficult question.
+Let me ask for a clarification in your hypothetical.
+So you are assuming that it's not like Mad Max at that point.
+Like you're assuming technological progress continues, or what?
+Maybe it is, maybe it is.
+Uh I mean, let's just say it continues enough that nothing stops software development.
+The problem is I would argue that it becomes a hellscape once the tech becomes too advanced.
+But like sometime in the next uh century, kind of it works kind of like buying an option.
+Right.
+You just have to you just has to hit your price.
+I mean, the price is like an intelligence level.
+So at some point in the next century, will it hit an intelligence level?
+That's just very cleanly beyond humans.
+I would even argue beyond the whole human species.
+Does that seem like a plausible outcome to you?
+I guess I would say that it's a two-pronged question, and I think you are collapsing them into one prong.
+I would like to split them.
+So there are two things that a human is doing, broadly speaking, when they are, well, I guess we could say doing anything, but working certainly.
+Um, but even when they're just doing recreational activities or hobbies.
+One is taking a series of steps designed to produce a specific outcome.
+And this would be things uh, as we sort of talked about with the the drum machine versus drumming, where it's like, okay, we are trying to do something where we are placing this, you know, this drum beat at this particular place, right?
+Those are things that I think eventually, given enough computing power that you can do.
+And so whatever they are, um, you know, we we wanted you to frame this movie shot so that it followed, you know, Hitchcock's rule or something like that, right?
+Then there's another thing, which is discovering something that a human finds pleasing, distasteful, emotional, upsetting, etc.
+That I have yet to see any progress in at all with AI.
+And the reason for that is because currently AIs are based on looking at what humans have previously described as being those things, and then basing their understanding on that.
+So given that, if you had not ever had the invention of rock and roll, let's say, right?
+So kick on one snare on three.
+How does an AI come up with the fact that that is pleasing to a human?
+And the answer is, as far as I can tell, that it can't.
+And the reason for that is we have never built anything that attempts to simulate how humans determine that something that's never been seen before and never been done before is pleasing to them.
+So that prong, I don't know because no one's tried it yet.
+And as far as I know, no one cares, because in general, right?
+Like what most people are talking about AI doing these days on the creative side of things, still has a human on the other side of it.
+So I just say generate lots of random drum beats, and I'll pick one that I think sounds good.
+That's an implicit assumption in all AI work today, right?
+That the detector for did I like it is still in the human, right?
+So the problem there is I don't know where we'll get on that.
+It's not impossible, because if you assume that humans are a biological process, right, that can be simulated in some way given enough compute.
+Then in theory, eventually maybe we can make a thing that models that, that before anyone has ever in the history of time determined that rock and roll could even exist, that when a you know, a rant a stochastic process generates the drumbeat of kick on one snare on three, right?
+This other detector thing, which is simulating a human's biological response, will go, okay, I liked that.
+That work I have not seen done.
+I've not seen anyone even try so far to do that thing.
+So that's prong one or sorry, prong two.
+Prong one, I think in a hundred years I could believe you.
+That's like we've got something that can do all of the like things that a human brain is doing based on things we already knew that humans liked.
+Um the second prong, I haven't heard anyone attempt yet.
+So I could see uh I could see going a hundred years without ever anyone even ever bothering, because uh literally you might just argue what's the point.
+We're the humans, we're sitting around.
+This thing can generate a bunch of stuff, and I just listen to some of them and I pick one and that's the one I liked.
+Uh why do I need the thing to right?
+You know.
+I see your construction here with, you know, I asked about being better than human, and you said, well, what about pleasing humans?
+It's one of those scenarios where like you kind of you either have to like open the black box of the human brain or have sufficient uh insight into like what makes humans tick, and maybe you have an advantage of that if you are human.
+Okay.
+Yeah.
+Once once you know something, so once you know the rules, right?
+Like once you've determined for a particular thing, like we've defined rock and roll as the space of things that is this, then the AI can generate things in that space, right?
+But until you knew that was a space, right?
+That's kind of the problem I'm talking about.
+And so far we've needed humans to do that.
+Right.
+Now, uh in principle, it would it be that shocking to you if you know 100 years of technology if it allows AI to just like scan the structure of the brain, perform many experiments on humans, right, have big focus groups, and using all of that uh data, in addition to super intelligent algorithms, can then do better than Rick Rubin.
+Rick Rubin, do I know who that is?
+Uh he's like a famous producer, right?
+He's behind like a lot of hits and in different genres.
+Uh right.
+So he he has taste, right?
+So suddenly it can out taste a really good human producer.
+Uh is that plausible to you.
+So again, it depends on what you're talking about.
+If what you mean by taste is producing something that people who are already listening to a particular genre of music will also listen to, then uh no, like certain certainly I think an AI could do that.
+Uh if what you're talking about is creating a new genre of music that is unlike any previous genre of music, then no.
+And I also don't think Rick Rubin could do that.
+Not that I know who he is.
+Okay.
+But another way to say it would be you can kind of look at this as just the AI from zero problem.
+So currently we have no examples of AI from zero who can do things.
+Well, I guess you might say we have no I examples of AI from zero that can do things at all.
+They always have to have something put in from the human world, right?
+Like even something like Alpha Zero did not invent chess, it took the rules of chess and then created extremely good ways of playing it, right?
+So if you were able to do the thing that I'm talking about, the AI could start from nothing.
+You have a blank computer, somehow, you know, and and some code that doesn't encode any preferences or any previous knowledge whatsoever.
+It's just a bare algorithm of some kind, right?
+And it goes from there to having language and thought and things like this, right?
+We don't have any examples of that currently, right?
+It all has to be based on previous human stuff.
+And so the reason that I'm concerned that the second prong will not be taken care of is because we're nowhere on that front right now.
+If we were somewhere on that front right now, then maybe I'd have more confidence in saying, sure, in 100 years, definitely.
+But when you're nowhere on something, that's much harder.
+Now, it's hard to define exactly what this thing means.
+And like you said, maybe the answer is just like eventually our scanning technology gets so good that we can just recreate a crap ton of human brains by scanning a bunch of humans and creating this like simulator that simulates lots of them, and then we just use that as our thing.
+I could believe that that would work, but we don't have that technology yet.
+So again, it's kind of just a crapshoot.
+It's it's you're asking me a Boolean.
+Will we have the ability to scan and simulate a human brain in 100 years?
+I don't know.
+I have no idea if we would have that or not.
+It's certainly not on the same trajectory as current AI research is, though.
+I can tell you that for sure, because that's not what AI currently does, right?
+I don't share your assessment that today we're nowhere on the path toward having AI create new things.
+I think we're definitely somewhere.
+Like I'll agree we're not all the way there, for sure.
+No, I said from nothing.
+From nothing.
+Yeah, yeah, from nothing.
+Yeah.
+I don't even think I mean, if you define nothing as like the LLM doesn't have any training data to bootstrap with, then okay, you win, right?
+But that's what I'm literally saying.
+That is literally what I'm saying.
+Okay, but it but that becomes trivial, right?
+Like I'm not allowed to train the LM.
+Like aside how I don't even have an LLM.
+Correct.
+And that's why I'm saying that I think that second prong becomes incredibly difficult to satisfy.
+Because if you required training data, you're a priori saying that you can't generate it the way humans generated it.
+The we're the way I know that a human can do this is because humans did it, right?
+In order to predict that an AI could do it, you need to see it.
+I'm picking a line of question then that I think is highly relevant to what you know, this is Doom debates, right?
+And where where I'm hoping to go with this time permitting is I do think that there's a series of arguments that one can accept.
+I call it the Doom Train.
+Um and it points toward humanity getting wiped out by computers very soon.
+So like you brought up this idea of like, hey, what if it didn't have any training data?
+What if it started from zero?
+And you're starting to ask a different question, but now you're getting off the path of questions that I concern myself with.
+I just look at questions that seem highly relevant toward whether we're imminently doomed.
+Oh, sure.
+Well, I don't think we need to talk about any of the things that we're talking about then if you're just asking it for imminently doomed, though, right?
+Like I don't see why it's even relevant if we have AIs that can do all the things the human brain can do.
+We can be doomed so much earlier than that that it doesn't seem necessary to consider whether or not an AI could have created rock and roll without hearing rock and roll.
+All right.
+Well, I guess this is a good time to ask you the big question of the show.
+You ready for it?
+Okay.
+P zoom, Peter, what's your pea doom?
+What's your pea doom?
+What's your pea doom?
+Casey Miratori, what is your P doom?
+Um I I I hate to disappoint you.
+Uh as with the things that I said before, I don't think I can actually put a probability on it because of the inability to know, you know, all of the specifics of what people are actually working on, right?
+I could, if I went and went to all the frontier labs and they showed me everything they were doing.
+So I had full knowledge of everything they were doing.
+I'm like, walk me through everything that you're doing.
+I maybe could come out with a P doom, but it could easily be way higher percentage chance or way lower percentage chance based on what I saw there, right?
+So you know, you have this uh uh you're used to being able to look at the system and imagine how it compiles and imagine stepping through it.
+But as you know, the whole thing about deep learning is that it's this really intense constraint satisfaction where the system emerges where all the humans can say about it, at least until they do a lot more study on it, like do signs on it.
+But all they can say about it on day one when it emerges from training is they say, okay, well, it's really good at predicting these tokens, right?
+Or like it's scored really high on this objective function, and it has a lot of innards that make it do these complex, you know, pass these tests in a very complex way.
+So that breaks your usual way of analyzing things, right?
+So you can expect to not be able to analyze it.
+Well, I mean, I think that's what I'm saying, right?
+Like what I'm saying effectively is that my P doom.
+So you're asking me to put a percentage number on how doomed I think or how likely we are to be doomed, I guess is how you would say it, right?
+Like what is the percentage chance that we get wiped out?
+Something like that, right?
+Exactly.
+And I get your uncertainty, but I'm saying maybe maybe the approach can be to reason from the fact that it's a black box that can hit these complex tests.
+Like maybe that still tells you something.
+It doesn't.
+Uh so maybe I can frame it this way.
+Consider the things that would have to happen for AI research even to continue.
+Right.
+So in order for AI research to continue, a lot of things have to continue to go right.
+So like a nuclear war tomorrow, right, would end like all the data centers circum, the electrical grids are wiped out, the satellites are destroyed, right?
+That would set it back a hundred years easy, right?
+The hundred-year horizon that you're talking about is just over in the blink of an eye.
+And so when we talk about putting P Doom on something, what we're by definition talking about is that A, that it was possible, meaning it is possible to build the AI that wipes out humanity.
+That's a gift, like you have to accept that premise, obviously, because if you didn't think that we could build an AI that wiped out humanity, then P Doom is zero by default, right?
+Right.
+Which I wanted to ask you about that as a factor in the equation.
+Aaron Powell Right.
+But let's let's say we accept that because I guess I could make a trivial argument for that where I don't see how it's arguable we couldn't.
+Literally all we need to do is hook a thing up to the nuclear weapons, right?
+And it's bad, so it launches them all and kills us, right?
+It'd be by accident.
+It's not smart.
+It's not doing anything, right?
+It's just war games.
+It's the movie war games from the 80s, right?
+So we don't, we like like forget intelligence, forget decision making, forget anything that we would have to actually argue about how good the thing is.
+We could just accidentally wipe ourselves out using computers.
+I don't think that's that ridiculous.
+It's not P0.
+It may not be high.
+I think, yeah, I think that's a good point that human uh civilization is more fragile than than I think some people realize.
+Uh so I agree with you there that it might only take a few nukes, at least to set us back the caveman era, and then maybe we can rebuild, but it's it's gonna be tough.
+Aaron Powell Yeah, and you and you split years on it.
+You didn't say for all eternity forward would might we get there, right?
+And then you have to start going, like, well, okay, will it always happen that we destroy the capability before finishing it?
+And you know.
+Um, my perspective on that is just if you wanted me to think that that P Doom was particularly high, you also have to convince me that the probability that we won't screw things up in some other catastrophic way earlier that doesn't completely wipe out humanity, but that does kind of halt technological progress, uh couldn't occur.
+And I guess what I'd say is so in my mind, the way I have to frame this problem is not so much let's look at what the percentage chance is of building an AI that can wipe out humanity in isolation.
+It's what is the horse race, what does the horse race look like between building that AI and actually spending the resources to build that AI and having enough people on building that AI and having enough um you know power and all this other stuff versus the probability that everything just goes to crap for some other reason before that, right?
+It's a horse race to me, right?
+And that's a hard horse race to evaluate.
+Totally.
+So just to lay my cards out on the table, I do think nuclear threat is underrated.
+I think something like 1% a year of like huge catastrophe, like at least a billion people dying.
+I literally think there's a uh a a chance, a more than 1% chance, or let's say roughly 1% chance per year that at least one billion people will die because of nuclear war, which is pretty crazy, right?
+Um but if you look at, let's say a 30-year period, okay, nuclear war, we're still still have better than even odds of surviving.
+You know, that's not too bad.
+Uh and then, you know, bioterror, probably probably the same order of magnitude as nuclear, maybe even worse.
+Okay.
+But AI, I think is coming up fast.
+I think it's coming to be super intelligent in less than a decade, more likely than not.
+And I even think that the chance that once it exists in less than a decade, the chances are actually better than even that once it exists, it will like run out of control and permanently disempower humanity.
+So even though you're right that there's other risks I'm worried about, AI seems really front and center in in the Doom equation for me.
+Um I don't know that I'd push back that hard on it for a couple reasons.
+Uh meaning I don't think I'm going to disagree with you particularly strongly here to the extent that I'm going to disagree with you at all.
+So I'll say reason number one, which is I would ask like let me talk to the to not you, let me talk to the people who would disagree with you instead first.
+So let me just agree with you, but agree with you to the audience as opposed to to you.
+For people out there who think that what you just said is stupid, or they're like, you just don't understand, or whatever, you got your facts wrong.
+You got your facts wrong.
+Whatever it is that they're going to say, right?
+Yeah.
+Um I guess what I would have to ask is what is the benefit of proceeding otherwise?
+Meaning, why wouldn't you just, out of an abundance of caution, say, let's take this concern very seriously.
+Because the kinds of benefits that people are talking about getting from AI, we don't need them in five years from now.
+Like, like humanity doesn't literally need to have superhuman intelligence in the next five years or the entire race is doomed.
+So it's unclear why you wouldn't take the possibility of doom extremely seriously, because the only thing it could do is help ensure that it doesn't happen, which seems like a good outcome, right?
+Aaron Ross Powell So just to be clear, your your actual position is that the doom risk is significant.
+And normally I would say significant as like 5% plus, let's say in the in the next 20 years, I feel like you it sounds like you're giving it 5% plus in the next 20 years.
+I know you don't tend to put numbers on things, but that's that's a pretty low, lower bound, no?
+Well, I I don't know that I can put a number on it, but what I'm saying is what is the point of putting a number on it?
+Why would like why wouldn't we just assume that this is a very the why wouldn't we just assume that it could happen and any percentage chance, 0.01% chance is still enough because it's complete annihilation.
+Like I believe I, you know, I hate to to to quote the 1% doctrine here because I know uh that uh that nobody likes Dick Cheney and I don't necessarily like Dick Cheney either, but he was rather right about this.
+If you have an incredibly catastrophic thing, it doesn't really matter how low you put that percentage chance unless you think it's literally impossible, then the only sane way to proceed is to be concerned about it because the because you can't really the only percentage chance you could put on it that you should make you feel comfortable is zero, and I certainly can't put zero on it.
+I can't prove it won't happen.
+Aaron Powell Well, the number matters a lot, right?
+I mean, if if the if the chance was one in a million and there's discernible benefits, then those do start to outweigh the cost.
+No.
+I I don't think that if you were to tell me that there's a one in a million chance that all of humanity is wiped out in the next uh few years, but here are some benefits, I'd be like, you'd never take that.
+All of humanity-1 in a million is uh is literally the death risk of every ride in a car that you take.
+Sure, but it's only one human.
+Okay, that that is true, but the benefits also will distribute to a large amount of humans, right?
+Just like the risks do.
+But we're like, we're still here, right?
+What you're talking about is a one in a million chance that literally we are gone.
+No one should take that chance.
+Right.
+I mean, I I agree.
+I agree that it's a bad idea to have all of humanity take a car rate together, but but the thing is we just already are, right?
+It's like every day we live in the shadow of nuclear war and biorisk and asteroids.
+We're already all on a on a car ride constantly.
+Uh well, okay, but I guess the way I would say that is those things are incredibly highly regulated and we all take them exactly as seriously as I'm suggesting.
+Like nobody goes, no one looks at nuclear war and goes, well, we don't need to do anything about that.
+Okay.
+Right?
+They're like like citizens aren't given access to nuclear weapons.
+Private companies aren't given access to nuclear weapons, they're highly controlled by the government under government regulation, and only DOD people are allowed to do anything with them.
+That is completely different from how we're approaching AI.
+If we were approaching AI like nuclear weapons, I wouldn't be that concerned, right?
+Aaron Powell But the reason we care so much about them is because we know with high confidence that they're at least catastrophically dangerous, right?
+If not existentially.
+And so that's that's what I'm saying is I do think that it's worth uh acknowledging or grappling with the the idea that I that I think is true that AI is also catastrophically dangerous.
+I'm just wondering if you personally are open to that claim, instead of instead of just going the 1% route, like can you just be open that it actually likely is catastrophically dangerous.
+No, because in my opinion, I can't assess that, right?
+So when I look at things, when I look at things, I feel like I don't I don't feel like there is a value in engaging in motivated reasoning to arrive at a false confidence.
+If I look at something and I go, I cannot assess this, then that does not mean that there is a percentage chance or something like what it means is I can't assess it.
+And so the way I like to make decisions in the face of complete uncertainty, meaning I have no way of assigning any probability to this whatsoever that I can have any confidence in, is to say, okay, what are the results of proceeding under the two different assumptions I would make were I able to make an assessment of it, right?
+Like if I was to assess it at some percentage risk, 5%, 1%, whatever it is, versus 0%, right?
+Those are the two bullies of me.
+Like meaning, if this were completely safe, how would I proceed?
+If this might have some chance of being catastrophic, how would I proceed?
+And to me, I see essentially zero downsides in going with the let's assume that there is a percentage chance that it's catastrophic.
+To clarify, would you be opposed to doing an expected value calculation, substituting 50% of the probability of good, 50% probability of bad, would that be consistent with your recommended uh decision theory here?
+Aaron Powell No, because to me, I think that uh catastrophic risk to humanity is not something that can be weighed against something that is uh doesn't have an equal weight there.
+No, no, for sure, but when you but when you're saying consider both possibilities, I'm just clarifying, is that isomorphic to a Bayesian who just plugs in 50-50.
+Uh no, I guess what I'm saying is tie goes to the catastrophe might be the right way to say it.
+If I cannot assess what is likely to occur, then that by default means I can't rule out the catastrophic possibility.
+Therefore, the next thing I'm going to consider is if I were to proceed, assuming the catastroph the catastrophe will happen without my intervention, which is what you would do if you can't rule it out.
+What are the downsides to that?
+AI proponents think there are huge downsides to that.
+I don't think there are very many downsides to that, actually, or at least I don't think the downsides to that are particularly important relative to avoiding a catastrophe, which if I can't rule it out, is still on the table.
+So decision theory isn't really what I would call it.
+It's being unable to assess because I don't have the information, right?
+And I'm not sure anyone really does, but you know, I certainly could have more information to make this decision on, in which case I might change my mind.
+Well, yeah, I think when you make decisions, you have to distinguish between I can't rule out this really low probability, obviously less than 1% thing.
+I can't rule that out.
+And I can't rule out this thing that seems like it has a tens of percentage probability.
+I think those are very uh different in practice cases of things you can't rule out.
+Aaron Powell They're not when it's the end of the human race.
+Yeah, I I I would argue it is, because you know, there's a slip-this is a slippery slope to Pascal's wager, right?
+Like you don't literally believe in Pascal's wager as an argument for Christianity, do you?
+Well, I guess what I would say is you don't believe me that if something is going to end the human race that I need that if I can't rule it out, I should take it seriously.
+Um I'm not really sure what to say.
+I don't feel like that's equivalent to Pascal's wager because if I'm saying I can't rule it out, I'm literally saying that, right?
+Like, I'm not talking about like I can't rule out the possibility that the world is, you know, held up on the back of a giant tortoise that swims around uh because you know I haven't been on a spaceship to look at it or something like that.
+I'm talking about an actual me thinking about this technology, knowing what I know about it, I can't rule it out.
+That's different than putting a percentage chance on it, because putting a percentage chance on it is doing an actual calculation that gives you a number.
+And I'm not doing that, and I can't do that.
+And anyone who says they're doing that, I don't know where they're getting that number, right?
+Aaron Powell The load-bearing part of Pascal's wager is can you rule out the Christian God or no?
+Again, that that's just talking about an abstract thing, right?
+That's saying of all the things that might exist in the world, can you prove that one of them doesn't exist, right?
+We're not talking about that.
+What we're saying is here is an actual thing that I have analyzed, right?
+I've analyzed it.
+I'm not considering hypothetically all the things in the universe.
+I'm talking about I've analyzed this one thing, and I cannot rule this thing out even after knowing how the thing works.
+That to me means that I, although I can't put a percentage chance on it, that doesn't imply that the percentage is zero, right?
+Okay.
+I think you'll find that the way you make decisions will have a lot in common that the way a Bayesian with tens of percents of probability makes decisions as opposed to having a lot in common with a Bayesian who gives a 0.1% probability to something, even though it can be said that the Bayesian with the 0.1% probability on something is also not able to rule it out.
+Well, you're welcome to try to assign a Bayesian to it.
+I guess all I would say is that if I was to think about trying to encode everything that I'm saying in terms of like some kind of the like Bayesian like node graph sort of a thing, I obviously haven't done that.
+So I clearly can't be making my decision that way actually, right?
+Uh like I'm definitely not really doing that.
+I'm doing some other process.
+If you want to try to put it into those terms, I guess if it really makes you feel comfortable, that's fine.
+But I don't stand understand what the point would be.
+Yeah, it makes me feel extremely comfortable to put things in Bayesian terms.
+Yeah.
+Then sure.
+I guess I'm not sure where what that would change, but go for it.
+Okay.
+I mean, because you get to plug it into decision theory, right?
+That talks about uh uh making decisions by multiplying probabilities of outcomes with the value of those outcomes.
+Aaron Powell But that implies that you know something about those probabilities, which I'm saying we don't.
+Well, knowing a probability is actually pretty easy.
+Like I claim that deep within you, you actually know that the probability is more than 5%.
+Or like, you know, like you would actually think there's some part of you that thinks that some based on what I've observed so far, I may be wrong.
+Obviously, you know you.
+Uh but there are people like Robin Hansen and Jan Lacoon who are openly saying, hey, the probability of AI doom is less than 0.1%.
+And I think there's some part of you who's looking at those people and being like, don't you think you're underestimating?
+Is that fair?
+No, I think that's totally uh it might be that 0.1% is the right number to put on it.
+And what I'm saying is 0.1% is unacceptable.
+All right.
+Uh I mean, fair enough.
+So so it's I'm in the weird position then of um I disagree with the part of your logic that says that 0.1% is unacceptable.
+If I thought because for me, it's like, okay, great, 0.1%.
+Again, I feel like I'm getting in a car and I'm taking a journey, which I'm which is giving me plenty of benefits.
+So maybe the other part of the disagreement between me and you is you might want to argue that the net benefit of AI in the next year, the next 10 years while we're building it, you might want to argue that the net near-term benefit is negative, in which case maybe your 0.1% risk avoidance holds better than that.
+Would you make that argument that there's no like immediate benefit on net?
+Well, let me ask you a question to see if you really believe what you're saying.
+If you were to if if you have a car and you know that when you get in the car, there's a 0.1% chance that you will crash the car.
+If crashing the car destroys all of humanity, the world earth is gone the instant you crash the car, are you going to drive the car to work every day?
+If there's a 0.1% and it's just me getting in the car and the only benefit is that one journey, uh okay, fair fair enough, I wouldn't.
+Okay.
+Then why are we talking about this car analogy?
+You keep bringing it up, but it's completely wrong.
+Right.
+Well, but if the journey leads to like a lifetime supply of free food for every human on earth at the end of the journey, then I might consider it.
+Like I probably wouldn't.
+One in a thousand is probably too expensive for that.
+But if it leads to like heaven for everybody on earth at that point, I'd be like, okay, well, you know, you just have to make it to the end of this journey once, then you get heaven for all time, that actually might be a pretty good deal.
+Aaron Powell All right, let me keep going on this train then, because uh if you're saying that you get in the car, you have a 0.1% chance uh that that's the end of the human race.
+But if you make it to the end of the journey, whatever you mean by heaven, human humanity all goes to heaven somehow.
+So you feel like it was okay for you to make that chance.
+Like, in other words, you're putting everyone in humanity's lives on the line and you're fine with that.
+You didn't have any compulsion, you weren't like I should probably ask some friends.
+No, no, I definitely have that compulsion, right?
+And if somebody else did that, I'd be like, wow, that person is really a jerk for like taking it upon themselves to make the decision.
+Yep.
+Now, if they were like put in a tough spot where they only have like a limited time window to make the decision, I mean, I think they should err on the side of like not robbing the boat, right?
+Because that's like such a consequential decision, and they should be like, man, I shouldn't rock the boat.
+Like I definitely think that's like a good deontological intuition that I would share as well.
+Um, but after humanity all convenes and considers it, I think I might not be in the minority here to be like, oh, permanent heaven, that's a pretty good deal for a 0.1% risk.
+And I guess what I would say is that, as an example, is something that would make me feel better about, you know, if we move the analogy back to AI.
+If all of humanity was making this decision collectively, well, you know, then it's like at least that was done in what I would consider a more proper and thorough way, right?
+Currently, it's not.
+It's much more like the actual analogy you described, which is that some people are just deciding to take this car ride for all of humanity.
+And to me, that seems completely unacceptable at 0.1%, which is why I keep saying that like you want me to ascribe a higher number to it, I don't see why it would matter.
+Even at 0.1%, it's a ridiculous thing to think about uh risking all of humanity for 0.1% at a 0.1% chance.
+That seems at a bare minimum at 0.1%, you have to have all of humanity's buy-in to do something that risks all of their lives.
+Okay, well, I agree that the buy-in aspect is a good aspect that we should definitely think about and that we're not getting from the AI companies, correct?
+Absolutely.
+I mean, you're not not only not getting any buy-in, you're getting pushback, and they're still doing it anyway, right?
+So humanity, a lot of humanity is actively telling them not to do this and they don't listen, right?
+So that's the opposite of buy-in, if you will.
+Aaron Powell Yes.
+All right, I'm glad you brought that up.
+Okay, so you personally in your life feel a good deal of concern about AI potentially uh taking over the world and disempowering humanity.
+Um I guess I wouldn't say I feel uh a very much concern about that particular like the fact that I can't put a percentage on it as we've talked about in the past is kind of saying that I'm not that concerned about it personally.
+If I may, um I feel like there are a lot of risks that AI brings with it that have nothing to do with complete doom.
+Um like I think even basic disregard for the way markets get disrupted, the IP theft that occurred, those sorts of things are harms that are happening right now.
+And so for me, I have a lot of concerns about AI companies about literally harms happening right now.
+So to me, those are more concerning than sort of the hypothetical future thing, in the sense that I would prefer these companies to be reined in now.
+Uh I don't need to wait to see if the artificial intelligence destroys the world.
+I'm already unhappy with what they're doing, right?
+Aaron Ross Powell What do you think is the most likely scenario that's going to happen over the next 10 or 20 years because of AI?
+Um I am a pessimist and I'm I'm generally pessimistic and I'm generally cynical.
+Uh and that is why I probably don't share your concerns at the percentages you share them.
+My feeling about what is the most likely outcome is AIs will get roughly good enough for the people who make them to make a lot of money, and then largely they will stagnate.
+And the reason that I say that is because that is seems to be what happens with basically every technology we make.
+As soon as people can extract all the money that they wanted from it, they don't seem very concerned anymore about all of the things that they previously said they were going to do.
+And it's not that there won't still be people with those particular goals creating artificial superintelligence or whatever it is.
+It's just they will no longer be the people who get to spend any of the money.
+Because the people who are spending the money will actually just be making this sort of like rent extraction intelligence service that you kind of use, it's designed to be used by everyone and produce results just good enough so that you pay for it, but not good enough that it disrupts the economy any more than necessary to extract the money that they wanted.
+That is my like because I am a pessimist and ascitic, that is where I expect us to go.
+Great news for you would mean it doesn't destroy the world.
+Uh bad news for people with a lot of hope for AI, because I'm also saying I don't think it's going to produce great results for humanity.
+But again, it's a cynic it's a cynical pessimistic take, and I acknowledge that.
+Exactly.
+So if you have to pick one scenario that could happen, of course, there's so many countless scenarios, it's a crazy exercise, but you just have to pick one.
+You know, it's it's no less likely than any other.
+Yeah, you're you're picking basically uh there people like uh anybody who's employed or at least an upper management or ownership of today's AI companies, maybe they get like a compounding advantage.
+Maybe the AI gets really powerful, but then the eventual equilibrium is like basically concentration of wealth, a bunch of people getting like screwed somehow, like no access to wealth, maybe no jobs, that's kind of your mainline scenario.
+Aaron Powell Yeah, and you know, I I don't have a again, because you know, I don't spend a tremendous amount of time trying to model these sorts of things.
+I don't have an exact scenario, and I'm not claiming that it's like, oh, it's perfectly reasoned, and here's why I'm just saying like cynically my brain goes, well, somehow, somehow, this is what will happen, right?
+Like that's what uh that's what my brain defaults to.
+And so if I had to pick the most likely outcome, I would say that in 10 years from now, what we will see is AI is shoved into everything.
+There are some positive uses for it.
+Like people are getting some benefits from it.
+There are a bunch of negative things from it as well.
+Like a bunch of software got crappier because it has AI jammed in it now and it didn't work that well, whatever.
+Um a bunch of companies make a lot of money off of it, and that's it.
+Right?
+And that's basically what what it is.
+And and all the same things that we have today, they happen again.
+So there's all sorts of problems with AI is telling people to do bad things, and then there's lawsuits about it, and then there's regulation about it.
+Okay, but don't you think we also like cure a bunch of disease?
+Aaron Ross Powell It might.
+Uh it it might.
+Uh like I think we could say that computers and probably the internet have certainly had a lot of positive benefits that we could find along those lines.
+So I think AI probably will do some, but it won't it won't be insane, right?
+You know, a lower bound for heaven is curing a vast majority of disease.
+Let's say curing cancer as a shorthand, okay?
+So when you say, hey, do you really want to put all humanity in the car?
+Well, my assumption is that the car also involves a cure for cancer.
+So, you know, that's the kind of thing that gives me the confidence if I have to make the decision unilaterally.
+I'm not saying I have to.
+I would love to consult everybody.
+But if it's a genie saying, look, Leon, it's you in this moment, man.
+Humanity's on your back, you're not allowed to phone a friend, decide or not.
+But you know, getting in this car, yeah, it might crash one in a thousand, but I'm telling you cancer is cured forever.
+I'm like, oh, that's so many lives, right?
+That's like more than one one thousandth of the human population who now doesn't have to suffer, right?
+So it's it that's why I think uh, you know, that is actually my mainline scenario.
+As long as humanity still has some power over the AI.
+I literally think AI is going to cure cancer, but you're not so optimistic about that.
+Um, I'll say a couple things.
+One, I think we could have cured cancer without AI.
+I don't think maybe it accelerates the timeline.
+I don't think that it's like if we don't have AI, we don't cure cancer.
+I think that's a ridiculous thing.
+I think the reason we haven't cured cancer is because we don't spend that much money on curing cancer.
+Despite what people may claim, we don't spend trillions of dollars over your curing cancer.
+We're spending trillions of dollars on AI.
+If you wanted to cure cancer, you could have done that.
+Probably.
+I'll accept that there's a significant probability that with enough money and and human effort with zero AI, we might cure cancel cancer, or at least take a giant chunk out of it.
+I think that's very fair.
+Um and uh and so what I would say is I don't think that it's like I think that it is likely that AI will have some positive benefits.
+I just don't think that they will end up being all that much different from the kinds of benefits we've had from prior technologies, and we will suffer all the same kinds of downsides that we've seen that we have suffered because of other technologies as well.
+Like I think it will go basically like the internet went.
+And I think it's pretty obvious that we can point to positive things about what happened to the internet.
+It's also obvious we can point to a bunch of negative things that happened because of the internet.
+And I think that AI will look kind of similar to that.
+It won't look my my and this is only because I'm cynical.
+This is only because I'm cynical, right?
+That the only reason is because I'm cynical, it's a cynical take for sure to assume it's always a cynical take to assume that any new technology will go as about as well as the the most recent one that was bad, that wasn't that good, right?
+It was kind of But hold on.
+Don't you love the internet?
+No, uh I don't love the internet.
+Um if I could snap my fingers and go back to uh the 80s, I absolutely would.
+Uh I hate to say it.
+So you're such a good YouTuber.
+Um I you can and this is not just me saying this.
+Uh you can actually just ask people who are close to me, and uh it it absolutely kills me that this is what I do for a significant part of my time instead of spending time uh typing on my computer.
+Uh that's just the reality of how uh our business works these days.
+But if if I could have uninterneted, um I would absolutely take that bargain.
+Now, to be fair, when I say I would take that bargain, what I mean is I would take it if you're talking about just for me.
+I as I just said, if I was in the car and you're asking me, I have to reverse the internet for all of humanity, that is not a decision I feel I should make myself.
+So the rest of the world would have to wait.
+I'm just curious.
+I was just curious.
+You're waiting.
+Can't you just go find a job today where somebody will employ you at a pretty lucrative salary to go down into the basement and sit at a computer all day that doesn't have internet access and you know maintain some old uh bank software or or something, and then you don't have to do a stream, right?
+Isn't that still possible today?
+I think that if there was, I don't know exactly where it would be, because any bank that I can think of today is going to say, like, well, you got to do this with AI, right?
+Or whatever.
+Like I haven't heard anyone saying that the current way you could go get a job is by saying, I would like to sit at a computer that is not connected to the internet and program it.
+I don't know any job that that where I don't know where that exists.
+Yeah, yeah, yeah.
+Let's go back.
+Well, today, okay, today AI is taking over anything.
+Okay, but technically, sorry, I meant, but I'm trying to make a point about how you love the internet.
+So what if we go back five years, right, before AI was helping with coding.
+And let's say it's like some old computer where reference manuals tell you everything you need to know, like Stack Overflow doesn't even help.
+So don't you think there used to be plenty of jobs in the internet age where you didn't have to live stream?
+So it's kind of weird to me for you to be saying, like, yeah, I don't like the internet because I'm like trapped here live streaming.
+Uh no, I mean, well, if I knew about those jobs, probably, but unfortunately you also have to remember that it's a path-dependent question, right?
+So one of the reasons that I do the kind of content that I do is because it does allow me, it allows me that flexibility, right?
+I can spend 50% of my time recording videos, and then I could spend 50% of my time doing the kind of program that I want on the problems I want.
+If I was to get a job in the sort of bank basement that you're talking about, that would be a very unfulfilling problem to be solving.
+In fact, I'd probably solve it fairly quickly and be done and just sitting around in the basement doing nothing, right?
+And so uh the the kind of the if if you're suggesting that there was some job I could have had that was not connected to the internet where I'm just programming things all day that are interesting, I I absolutely would have taken that job.
+I have no idea where that job would be.
+I certainly was never offered that job.
+Got it, got it.
+Okay, fascinating.
+Um last scenario for you.
+Uh kind of riding my Doom train.
+Now to blow the whistle.
+Oh, I love it.
+So that the there's a next stop that talks about uh what a truly super intelligent AI would want to do, because you can factor the whole Doom train into what can superintelligent AI do and what will superintelligent AI do.
+So my premise is that it can do quite a lot.
+Like a single data center can kind of make a blueprint for how all the atoms and the earth should be rearranged and then go and execute that blueprint using the nano machines.
+Like that's my impression.
+That that's my best guess as to what a truly super intelligent algorithm can do.
+Uh you can just humor my premise.
+Uh, I I think your position on that is that it's uh it's like maybe, right?
+You don't know.
+Is that a good characterization?
+Aaron Powell Well, uh, could we use a better example?
+Because assuming that it can make a plan for all of the atoms in the universe, are you assuming that the superintelligence is able to determine because that presupposes that there's something about the universe that allows you to represent the state of all atoms in less than No, no, I okay.
+I didn't I didn't mean fully, yeah, I didn't mean fully literally.
+I just meant like a spec for like, hey, I want you to, you know, the Earth has to satisfy these properties.
+You know, here's here's like here's a grid, right?
+Like this land has to be used for this, and it has to be these structures.
+You got that, yeah.
+Okay, yeah.
+Um, with like pretty high precision, but not atom level.
+Okay.
+Okay, yeah.
+So yeah, you're like a maybe on that, right?
+Okay.
+Um let's say, just to make sure we I understand, because I want to make sure I answer your question properly.
+So a data center, a single data center was what you started with, is able to create a plan for like how Earth is run.
+That's what we're talking about, roughly like all the things that people should be doing and machines should be doing, like what all the what all the robots should do, what all the people should do.
+Yeah, like kind of take over the planet and kind of have its way with it with a pretty with a lot of control, basically.
+Aaron Powell Understood.
+Okay, sure.
+I but that's plausible, I guess.
+Nice.
+Okay, so we'll put a maybe on that.
+And then accepting that premise, we go to the second half of the Doom train, which is like, okay, so it can do it, but then what will it actually do?
+So my question for you goes by the name orthogonality thesis, right?
+Do you do you think an AI in that situation is then likely to realize that helping humans is good, right?
+And it should be nice, or do you think there's a good possibility that it just sees humans as like random things in the environment?
+Or not random things, but like just not its priority.
+Its priority could just be, look, I'm all about copying myself, just like most life forms on Earth are, right?
+And I'm just gonna do that.
+And the humans are irrelevant to me in that sense.
+Well, this is one of those ones where I think it depends a lot on what AI developers do in the next few years.
+I think this is uh this is also why I think it's something worth talking about, uh, because I think it depends a lot on the way AI is created.
+So currently uh with the way that AI is work, I would say that it's highly likely that if you were to just keep going exactly the way that we're going right now, without fundamentally changing which algorithms we're using, how training works, like you know, without significant deviation from the current path that say uh frontier models um like mythos or something like that.
+If what we're positing is something like that is eventually this thing that's the overlord, then my assumption is that it would feel a lot like very little has changed.
+And I know that's a very strange thing to say, but my experience with how these sorts of systems work and how they are made suggests that they are based very, very much on prior things.
+So a lot of what they do is based on things that have been done.
+And there are often a lot of pretty bad uh, sometimes hilarious, sometimes not so hilarious, weird holes or like artifacts of the representation or how it's executing, which is kind of how it feels like when you live under a current government, right?
+It's a lot of stuff that's based on things that were done previously that got codified in various ways that are kind of weird and diffuse.
+There's a lot of truly sometimes even horrific things that occur as byproducts of that creation.
+And so what I would expect the AI overlord to be like is a more science fiction version of that thing.
+Um, you know, because you're saying there's robots and things like this doing that, right?
+So now like it's the I I expect it to be kind of like, yeah, there's a robot that helps me across the street as because I'm gonna be older at this point, or I'm getting pretty old now.
+So there's a robot that helps me cross the street.
+Uh and and sometime, you know, for for whatever reason, one time it just beat the crap out of me or kills me or something, right?
+And I have no idea why that happened.
+All of that stuff seems completely plausible to me.
+Um that is sort of where I see it, right?
+Aaron Powell Yeah.
+Well, what about the idea of optimizing for reproducing itself, right?
+What if it just gets a desire to reproduce itself or its programming says it should reproduce itself, and it's better at that than we are at not getting stomped by it.
+You know what I mean?
+Like, isn't that a plausible scenario for you that it just kind of harvests the earth to reproduce itself throughout the galaxy?
+Um I think it'd be a more plausible scenario if the if the way that these were constructed changes more.
+Uh that's why I say it depends a lot.
+I I don't want to dismiss that concern because I totally see where it's coming from, and I don't disagree that there are definitely ways that you could um construct the AIs now that as the as you follow that to its logical conclusion, it will do exactly what you're saying.
+So I wouldn't I wouldn't dismiss that possibility at all.
+That to me is not as likely because a lot of the current ways that AIs are made and improved don't involve a lot of um for lack of a better term, hard constraint satisfaction or hard optimization, the kinds of uh what we would call operations research in computer science, they seem to have strayed away from that a lot.
+And so while I don't disagree that there are parts of AI research that look like that, and that if those became more dominant and central in the way these models evolve, that you have a totally legitimate concern.
+So I really don't want to dismiss it or sound like I'm downplaying it.
+However, modern AI development seems to be deviating from that a lot.
+And so I would expect something much less predictable, much less consistent than what you're describing.
+Okay, fair enough.
+Yeah, that that's a great uh place to wrap it.
+Uh viewers, uh, if you want to see my position, which is that we will actually see AI that has that kind of flavor.
+Uh that's more of like the reinforcement learning uh you know optimizer.
+I've got a recent conversation with Dr.
+Steven Burns, where that's kind of the focus of the conversation.
+And there's an older conversation I had.
+I'll stick up a link in the show notes with uh Jim Babcock, where we also talk about this kind of phase shift that we think is coming, where we basically think the kind of AI that's like winning at Go, right?
+Like that flavor of AI is going to play the universe like a video game and win against you there too.
+That's consistent with what you're saying.
+Very consistent.
+And that's why I say I think well, it's why I say both things.
+It's why I say I think this is something that's important to talk about.
+So I would never tell someone like you to stop saying what you're saying, because I'm like, this has to be talked about.
+And also why I said the thing, uh, it depends on how AI research goes, because the more it goes towards operations research and goes away from just, you know, more of a like, let's try to encode the way humans think about things as large stochastic networks.
+Um the more I think you run the risk of creating the kind of thing that you're talking about, right?
+So what path you take and what the AIs are mostly built out of, I think I think changes, you know, you always want to put that P doom on things, right?
+I think that P doom number, while I can't say much about what its absolute value is, I could say its relative number, I think changes dramatically depending on that approach.
+Like decisions about approaches like that, I think could make a pretty big difference in what that P doom actually ends up being at the end of the day when we finally know what it is, right?
+So awesome.
+All right.
+Yeah, this was such a great conversation.
+I wish I could get you to have Doom as an even more salient mainline scenario in your worldview, because it seems like it's coming fast and hard from my perspective.
+But that said, I find you super reasonable at you know, dignifying the question, uh being modest about what you know and don't know, and pointing out that a lot of these stops on the Doom train aren't really compelling stops to get off on, that it is plausible to ride the train all the way to the end to Doomtown.
+So yeah, I appreciate the conversation.
+Casey Muratori, thanks for coming on Doom Debates.
+Uh, thank you so much.
+And uh yeah, I hope that I could contribute something.
+Like I said, this is not my area of expertise.
+So I apologize for the uh I apologize for anywhere that that really I could have given a much better answer if this was my if this was my domain.
+No, fair enough, fair enough.
+Well, you know, that's what we're all about.
+We always get the cross-domain guests, and I can honestly tell you you are definitely nowhere near the worst.
+Okay, good.
+There we go.
+That's my goal.
+Just be I just want to be a little bit above baseline, like like whatever the minimum bar for the show is.
+If I can just be if I just be a little bit above that, we're good.
+Mission accomplished.
